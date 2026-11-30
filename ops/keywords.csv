@@ -114,3 +114,4 @@ priority,type,keyword,model,brand,status,url,note,slug,naver_volume,competition,
 2,upcoming,아이폰18e 출시일,아이폰18e,애플,todo,,"출시 예정 글 · 17e 실제 일정(2026-03-11) 참고 · 보도 2곳 미만이면 보류 · 검색수 미확인",iphone-18e-release-date,,,아이폰18e,upcoming
 2,upcoming,갤럭시 Z폴드9 출시일,갤럭시 Z폴드9,삼성,todo,,"출시 예정 글 · 폴드8 실제 일정 참고 · 보도 2곳 미만이면 보류 · 검색수 미확인",galaxy-z-fold9-release-date,,,갤럭시Z폴드9,upcoming
 2,upcoming,갤럭시 Z플립9 출시일,갤럭시 Z플립9,삼성,todo,,"출시 예정 글 · 플립8 실제 일정 참고 · 보도 2곳 미만이면 보류 · 검색수 미확인",galaxy-z-flip9-release-date,,,갤럭시Z플립9,upcoming
+2,upcoming,아이폰19 출시일,아이폰19,애플,todo,,"출시 예정 글 · 알림 사이트에 모집 모델 있음 · 보도 2곳 미만이면 보류(2027년 가을 예상 모델이라 자료가 적을 수 있음) · 검색수 미확인",iphone-19-release-date,,,아이폰19,upcoming

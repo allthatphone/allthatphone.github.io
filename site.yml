@@ -15,3 +15,11 @@ indexnow_key: "45eb579e85240a4bde9cb5cc5edee2b0"
 brand_sentence: "올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다."
 alert_url: https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/
 alert_note: 알림 신청 페이지는 올댓폰 카페 운영 측이 운영합니다(이 사이트 운영자와 관련). 이름·휴대폰번호를 받으며 수집·수신 동의 내용은 신청 페이지에서 확인하세요.
+# 출시 예정 글별 알림 신청 링크(알림 사이트 관리자 '광고 링크 만들기'로 만든 것 — 모델별 신청 페이지 + 유입 집계). slug가 없으면 alert_url 기본 페이지로 간다.
+alert_links:
+  galaxy-s27-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=galaxy-s27&ad=94708d882dc249fd&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=galaxy-s27-release-date"
+  iphone-18-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=model-1e6d5261-9240-4f05-b1f0-6b136c67a5a8&ad=c91e2878b9274588&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=iphone-18-release-date"
+  galaxy-s27-ultra-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=galaxy-s27&ad=e686fa391ce44d3d&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=galaxy-s27-ultra-release-date"
+  galaxy-z-fold9-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=foldable9-series&ad=088f7b0f40894d77&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=galaxy-z-fold9-release-date"
+  galaxy-z-flip9-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=foldable9-series&ad=1d5879718ab94434&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=galaxy-z-flip9-release-date"
+  iphone-19-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=iphone19&ad=451626d232a446b9&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=iphone-19-release-date"

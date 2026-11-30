@@ -136,7 +136,7 @@ def render_post(p, posts):
                      f'<p class="note">가격은 매주 바뀝니다. 다른 모델과 지난 기록, 표를 읽는 법은 <a href="{BASE}/group-buy-prices/">택배 공동구매 실구매가 표</a>에서 확인하세요. 개통 후 6개월 요금제 유지는 통신사의 지원금 규정이며, 필수 부가서비스는 없습니다.</p>')
     if p.get("upcoming"):
         # 출시 예정 모델 글: 카페 공구 CTA 대신 출시·사전예약 무료 문자알림 신청 CTA (2026-11-30 사장님 지시)
-        _au = SITE["alert_url"] + ("&" if "?" in SITE["alert_url"] else "?") + "utm_source=pricenote&utm_medium=post&utm_campaign=" + p["slug"]
+        _au = (SITE.get("alert_links") or {}).get(p["slug"]) or (SITE["alert_url"] + ("&" if "?" in SITE["alert_url"] else "?") + "utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=" + p["slug"])
         parts.append(f"""<div class="cta"><strong>{esc(p['model'])} 사전예약이 시작되면 조건을 문자로 받아 보세요</strong><br>
 아직 출시 전이라 가격과 지원금은 정해지지 않았습니다. 올댓폰은 사전예약이 시작될 때 일정과 구매 조건을 무료 문자로 알려 주는 알림 신청을 받고 있습니다. 알림 비용은 0원이고 신청해도 구매 의무는 없습니다.
 <br><a class="btn" href="{esc(_au)}" rel="noopener">무료 문자알림 신청하기</a>
