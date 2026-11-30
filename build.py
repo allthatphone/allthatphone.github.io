@@ -134,7 +134,15 @@ def render_post(p, posts):
         parts.append(f'<h2 id="group-buy">{esc(p["model"])} 올댓폰 택배 공동구매 실구매가 ({esc(_latest["date"])} 기준)</h2>'
                      f'<p>올댓폰 카페 택배 공동구매 가격표에서 확인한 값입니다(올댓폰 카페 운영 측 작성). 통신사마다 할부원금이 가장 낮은 조건 한 줄씩이며, 적힌 요금제로 개통할 때의 기기값입니다. 표의 출고가는 카페 가격표에 적힌 통신사 출고가라서 위에 정리한 제조사 판매가와 다를 수 있습니다.</p>{_t}'
                      f'<p class="note">가격은 매주 바뀝니다. 다른 모델과 지난 기록, 표를 읽는 법은 <a href="{BASE}/group-buy-prices/">택배 공동구매 실구매가 표</a>에서 확인하세요. 개통 후 6개월 요금제 유지는 통신사의 지원금 규정이며, 필수 부가서비스는 없습니다.</p>')
-    parts.append(f"""<div class="cta"><strong>{esc(p['model'])} 실제 구매가가 궁금하다면</strong><br>
+    if p.get("upcoming"):
+        # 출시 예정 모델 글: 카페 공구 CTA 대신 출시·사전예약 무료 문자알림 신청 CTA (2026-11-30 사장님 지시)
+        _au = SITE["alert_url"] + ("&" if "?" in SITE["alert_url"] else "?") + "utm_source=pricenote&utm_medium=post&utm_campaign=" + p["slug"]
+        parts.append(f"""<div class="cta"><strong>{esc(p['model'])} 사전예약이 시작되면 조건을 문자로 받아 보세요</strong><br>
+아직 출시 전이라 가격과 지원금은 정해지지 않았습니다. 올댓폰은 사전예약이 시작될 때 일정과 구매 조건을 무료 문자로 알려 주는 알림 신청을 받고 있습니다. 알림 비용은 0원이고 신청해도 구매 의무는 없습니다.
+<br><a class="btn" href="{esc(_au)}" rel="noopener">무료 문자알림 신청하기</a>
+<small>{esc(SITE['alert_note'])} 지금 살 수 있는 모델의 공동구매 가격은 <a href="{esc(SITE['cafe_url'])}" rel="noopener">{esc(SITE['cafe_name'])}</a>에서 볼 수 있습니다.</small></div>""")
+    else:
+      parts.append(f"""<div class="cta"><strong>{esc(p['model'])} 실제 구매가가 궁금하다면</strong><br>
 출고가는 시작점일 뿐이고, 실제로 내는 돈은 통신사·가입 방법(번호이동/기기변경)·요금제 조건에 따라 달라집니다.
 {esc(SITE['cafe_name'])}에서는 요금제·부가서비스를 강제하지 않는 SKT·KT·LG U+ 온라인 공동구매 가격을 모델별로 공개합니다.
 <br><a class="btn" href="{esc(SITE['cafe_url'])}" rel="noopener">{esc(p['model'])} 공동구매 가격 보기</a>
