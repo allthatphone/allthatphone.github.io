@@ -2,7 +2,7 @@
 title: 아이폰 듀오 가격·출고가·스펙 — 256GB 329만원, 용량별 가격과 폴드8·프로맥스 비교
 slug: iphone-duo-price-spec
 date: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-30
 model: 아이폰 듀오
 brand: 애플
 keyword: 아이폰 듀오 가격
@@ -123,3 +123,5 @@ sources:
 - **판매처 조건**: 고가 요금제 유지 기간, 부가서비스, 카드·인터넷 결합 조건이 붙었는지
 
 아이폰18 프로 라인업 가격은 [아이폰18 프로 가격 총정리](https://allthatphone.github.io/iphone-18-pro-price-spec/)에서 함께 비교할 수 있습니다.
+
+용량을 정하기 전에는 [핸드폰 용량 고르는 법](/phone-storage-guide/)의 기준표로 지금 쓰는 양부터 계산해 보세요. 공시지원금과 선택약정 중 어느 쪽이 나은지는 [공시지원금 vs 선택약정 기준선 계산](/subsidy-vs-discount/), 통신사를 옮길지 말지는 [번호이동 vs 기기변경 차이](/mnp-vs-upgrade/)에서 손익 계산법으로 정리했습니다.
