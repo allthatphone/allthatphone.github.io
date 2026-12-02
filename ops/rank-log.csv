@@ -425,3 +425,13 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-01 20:15,websearch,갤럭시 S26 울트라 가격 출고가,https://allthatphone.github.io/galaxy-s26-ultra-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+28 · 상위 inews24·kukinews·wikidocs·삼성 뉴스룸·hankyung·newsis·moyoplan·삼성닷컴 (네이버 site: 노출 글)
 2026-12-01 20:15,websearch-ai,갤럭시 Z폴드8과 폴드7 256GB 출고가 차이 얼마? 폴드7에서 폴드8로 바꿀 만할까,https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-fold7/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 moyoplan·daum·wikidocs·inews24·wikitree·danawa
 2026-12-01 20:15,websearch-ai,갤럭시 S26 울트라 256GB 출고가 얼마? 10월 인상 후 용량별 가격,https://allthatphone.github.io/galaxy-s26-ultra-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+28 · 상위 wikidocs(@openwiki)·insight·SBS Biz·inews24·삼성닷컴
+2026-12-02 20:10,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(94편 게시)
+2026-12-02 20:10,websearch,아이폰18 출시일,https://allthatphone.github.io/iphone-18-release-date/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 wikitree·quasarzone·zeerawireless·choicemon·macrumors·phonearena
+2026-12-02 20:10,websearch,핸드폰 성지,https://allthatphone.github.io/phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 moyoplan Q&A·kmong·pickle.plus·daangn·ajd·삼성 커뮤니티·daum
+2026-12-02 20:10,websearch,아이폰 크기 비교,https://allthatphone.github.io/iphone-size-compare-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 mynavi·choicemon·mobiles.co.uk·seahawkmedia·5g.co.uk 등
+2026-12-02 20:10,websearch,아이폰18 프로 가격 출고가,https://allthatphone.github.io/iphone-18-pro-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+30 · 상위 ddaily·SBS Biz·wikitree·eyesmag·pickle.plus·애플 지원·daum·itworld
+2026-12-02 20:10,websearch-ai,아이폰18 일반 모델 한국 출시일 언제? 내년 봄 출시 맞나 가격은 공식 발표됐나,https://allthatphone.github.io/iphone-18-release-date/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 wikitree·SBS Biz·daum·choicemon·ajd·moyoplan
+2026-12-02 20:10,websearch-ai,아이폰18 프로 256GB 국내 출고가 얼마? 아이폰17 프로보다 얼마나 올랐나,https://allthatphone.github.io/iphone-18-pro-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+30 · 상위 ddaily·daum·wikitree·SBS Biz·wikidocs·pickle.plus
+2026-12-02 20:10,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/02 12:55 · 보고서 색인3·미색인9(11/27 갱신) · 사이트맵 3종 가져올 수 없음·발견0 · 7일 노출20·클릭0 · URL검사 용량 초과 · 출처 GPT
+2026-12-02 20:10,naver,(콘솔),(사이트),색인7,,GPT R-016 12/02 · 사이트 진단 색인7·수집제한1 · site: 검색 홈1+글6 · 출처 GPT
+2026-12-02 20:10,bing,(콘솔),(사이트),색인25,,GPT R-016 12/02 12:26~12:35 · 93주소 색인25·발견미수집61·검사오류7 · sitemap.xml 12/2 재제출 Processing(마지막 읽기 11/3) · 백링크 No data · 출처 GPT
