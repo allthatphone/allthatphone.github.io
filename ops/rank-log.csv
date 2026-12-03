@@ -435,3 +435,10 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-02 20:10,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/02 12:55 · 보고서 색인3·미색인9(11/27 갱신) · 사이트맵 3종 가져올 수 없음·발견0 · 7일 노출20·클릭0 · URL검사 용량 초과 · 출처 GPT
 2026-12-02 20:10,naver,(콘솔),(사이트),색인7,,GPT R-016 12/02 · 사이트 진단 색인7·수집제한1 · site: 검색 홈1+글6 · 출처 GPT
 2026-12-02 20:10,bing,(콘솔),(사이트),색인25,,GPT R-016 12/02 12:26~12:35 · 93주소 색인25·발견미수집61·검사오류7 · sitemap.xml 12/2 재제출 Processing(마지막 읽기 11/3) · 백링크 No data · 출처 GPT
+2026-12-03 20:15,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(97편 게시)
+2026-12-03 20:15,websearch,휴대폰 성지 좌표,https://allthatphone.github.io/phone-seongji-jwapyo-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 teamblind·daum·ajd·moyoplan Q&A·삼성 커뮤니티·damoang·daangn
+2026-12-03 20:15,websearch,부산 휴대폰 성지,https://allthatphone.github.io/busan-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 daangn·moyoplan Q&A 2·samsungsvc·ajd 후기 2
+2026-12-03 20:15,websearch,아이폰 에어 vs 아이폰17,https://allthatphone.github.io/iphone-air-vs-iphone-17/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 mozillion·freewellgear·vodafone·macrumors·phonearena·tomsguide·techradar 등
+2026-12-03 20:15,websearch,갤럭시 Z플립8 가격 출고가,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+31 · 상위 daum·inews24·삼성 뉴스룸·wikitree·SBS Biz·wikidocs·pickle.plus·mt
+2026-12-03 20:15,websearch-ai,아이폰 에어와 아이폰17 256GB 국내 가격 차이 얼마? 에어가 더 얇은 대신 뭐가 빠지나,https://allthatphone.github.io/iphone-air-vs-iphone-17/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 the-edit·hankyung·daum·danawa·moyoplan·esquire·pickle.plus·wikidocs·ajd
+2026-12-03 20:15,websearch-ai,갤럭시 Z플립8 256GB 국내 출고가 얼마? 플립7보다 얼마나 올랐나,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+31 · 상위 wikitree·daum·inews24·segye·pickle.plus·quasarzone·danawa
