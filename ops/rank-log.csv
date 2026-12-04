@@ -442,3 +442,16 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-03 20:15,websearch,갤럭시 Z플립8 가격 출고가,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+31 · 상위 daum·inews24·삼성 뉴스룸·wikitree·SBS Biz·wikidocs·pickle.plus·mt
 2026-12-03 20:15,websearch-ai,아이폰 에어와 아이폰17 256GB 국내 가격 차이 얼마? 에어가 더 얇은 대신 뭐가 빠지나,https://allthatphone.github.io/iphone-air-vs-iphone-17/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 the-edit·hankyung·daum·danawa·moyoplan·esquire·pickle.plus·wikidocs·ajd
 2026-12-03 20:15,websearch-ai,갤럭시 Z플립8 256GB 국내 출고가 얼마? 플립7보다 얼마나 올랐나,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+31 · 상위 wikitree·daum·inews24·segye·pickle.plus·quasarzone·danawa
+2026-12-04 20:00,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(99편 게시)
+2026-12-04 20:00,websearch,휴대폰 성지 시세,https://allthatphone.github.io/phone-seongji-price-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 ajd 2·moyoplan Q&A 2·daangn·teamblind·damoang 2·daum
+2026-12-04 20:00,websearch,아이폰 수능 할인,https://allthatphone.github.io/iphone-student-discount-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 moyoplan Q&A 2·SBS Biz·foxcg 2·dcinside·accio·wikitree·samsung.com
+2026-12-04 20:00,websearch,아이폰 듀오 가격 출고가,https://allthatphone.github.io/iphone-duo-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+32 · 상위 hankyung·SBS Biz 2·wikidocs·itworld·danawa·pickle.plus·inews24·bizwatch
+2026-12-04 20:00,websearch-ai,수능 끝난 수험생 아이폰 할인 받을 수 있나? 애플 교육 할인에 아이폰 포함되나 통신사 수능 할인은 얼마,https://allthatphone.github.io/iphone-student-discount-guide/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 moyoplan Q&A 3·SBS Biz·dcinside·foxcg 2·khan·애플 커뮤니티
+2026-12-04 20:00,websearch-ai,아이폰 듀오 256GB 국내 출고가 얼마? 갤럭시 Z폴드8과 가격 차이,https://allthatphone.github.io/iphone-duo-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+32 · 상위 hankyung·newdaily·inews24 2·SBS Biz 5·wikidocs·metroseoul·wikitree 2·fnnews·moyoplan·tf
+2026-12-04 20:00,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/04 11:54~12:20 · 보고서 색인3·미색인9(11/30 갱신) · 글별 URL검사 99주소 전부 확인: 색인1(FAQ)·알려지지 않은 URL 89·크롤링됨-미색인 9 · 사이트맵 3종 가져올 수 없음·발견0 · 7일(11/25~12/01) 노출17·클릭0(쿼리 올댓폰 노출7·평균11.6 / about 14·faq 3) · 출처 GPT
+2026-12-04 20:00,naver,(콘솔),(사이트),색인7,,GPT R-016 12/04 · 사이트 진단 색인7·수집제한1(12/02 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
+2026-12-04 20:00,bing,(콘솔),(사이트),색인29,,GPT R-016 12/04 · 99주소 색인29·발견미수집70·미발견0 · 12/02(25) 대비 새 색인 4: mnp-vs-upgrade·galaxy-unlocked-buy-guide·carrier-upgrade-guide·carrier-mnp-guide · 출처 GPT
+2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/mnp-vs-upgrade/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
+2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/galaxy-unlocked-buy-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
+2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/carrier-upgrade-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
+2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/carrier-mnp-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
