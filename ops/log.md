@@ -432,3 +432,9 @@
 시트 기록: main 푸시 19:45 · 노출점검 213행 추가·2·3행 갱신 · 「가격노트 키워드」 J열 생략(vs 키워드 시트에 없음) · GPT요청 새 행 없음
 남은 항목: head todo 5(사용 가능 3 — 플립8 vs 플립7·아이폰18 프로 vs 프로맥스·아이폰17 vs 16)·longtail 6(사용 가능 5)·upcoming 5 · 공동구매 할부원금 비교는 12/2 하루 값이라 다음 deals.yml 갱신 때 이 글 표 갱신 검토
 다음 조치: 12/05 08:41 longtail — 대구 휴대폰 성지 시세표(p2)·김해(p2) 중 · 19:41 head — 플립8 vs 플립7 또는 아이폰18 프로 vs 프로맥스
+
+## 2026-12-04 19:55 IndexNow 대기분 제출 (가격노트·GEO 채팅)
+- 업무명: IndexNow 제출 / 대상: 4개 주소(iphone-air-vs-iphone-17, phone-seongji-price-guide, iphone-student-discount-guide, galaxy-s26-vs-galaxy-s25) / 기준 자료시각: 12/04 19:55
+- 실제 변경내용: 회사 PC 앱 브라우저에서 api.indexnow.org POST 1회, ops/indexnow-pending.txt 비움
+- 검증 결과: 응답 200 / 남은 항목: 없음 / 다음 조치: 12/7 저녁 점검 때 다시 확인
+- 예약 작업 정리(12/4): 일일 노출점검은 GEO 전달함 확인 작업의 19:37 실행 2부로, 월간 키워드 요청은 주간 노출분석의 매월 첫 월요일 실행 2부로 합침. 12/4 19:42 합친 뒤 첫 일일 점검 커밋 확인(290d146).
