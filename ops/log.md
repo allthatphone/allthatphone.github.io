@@ -476,5 +476,6 @@ lane: head
 새 키워드 판단: 시트 「가격노트 키워드」 새 자료 0건(C열 2047행까지 모두 keyword-labels에 있음)
 검증 결과: build 103편·check 페이지 107개 오류 0 · 본문 내부 링크 11개 대상 존재 · 할부(8만 8,108/9만 6,963원)·지원금 후 차이(39/40/42만원)·기준선(26만÷6=4만 3,333원) python 재계산 일치 · robots.txt·확인 태그·IndexNow 키 변경 없음
 적용한 시험: 제목 기본 형식(12/01 — head_keyword '아이폰18 프로 vs 프로맥스' 맨 앞, 보조 '아이폰18 프로맥스 가격' FAQ), 성지 키워드 규칙(12/02 — 소제목 '통신사·성지에서 견적받을 때'·FAQ 1개, 매장 이름·시세 지어내기 없음, 금액은 deals.yml만 기준일과 함께), T8 시험 중 규칙(대조 5편·처치 5편 본문 링크 0 — subsidy-vs-discount·phone-storage-guide 대신 subsidy-lookup·selective-discount-apply·iphone-storage-guide로, 네이버 노출 6편 본문 수정 없음)
+시트 기록: main 푸시 20:01 · 노출점검 216행 추가·2·3행 갱신 · 「가격노트 키워드」 J열 생략(vs 키워드 시트에 없음) · GPT요청 새 행 없음
 남은 항목: head todo 5(사용 가능 3 — 플립8 vs 플립7·아이폰17 vs 16·폴드8 울트라 vs 폴드8)·longtail 4(사용 가능 3)·upcoming 5 · 프로맥스 공동구매 가격 자료 없음(deals.yml에 들어오면 이 글 견적 문단 갱신)
 다음 조치: 12/06 08:41 longtail — 김해 휴대폰 성지(p2) · 19:41 head — 아이폰17 vs 16 또는 플립8 vs 플립7
