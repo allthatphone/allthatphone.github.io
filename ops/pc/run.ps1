@@ -1,13 +1,16 @@
 # Allthatphone pricenote publisher (company PC, runs "claude -p" with an API key).
 # ASCII only on purpose (Windows PowerShell 5.1 reads scripts without BOM as ANSI).
 # Usage:  powershell -NoProfile -ExecutionPolicy Bypass -File run.ps1 [-DryRun]
-#   -DryRun : write the post, build and check, but do NOT commit, push or publish.
-param([switch]$DryRun)
+#   -DryRun    : write the post, build and check, but do NOT commit, push or publish.
+#   -CheckOnly : only verify that git, python, claude, the API key and the GitHub login work in this environment (costs a few cents).
+param([switch]$DryRun, [switch]$CheckOnly)
 
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $env:PYTHONUTF8 = '1'
 $env:PYTHONIOENCODING = 'utf-8'
+$env:GIT_TERMINAL_PROMPT = '0'      # never wait for a typed password in an unattended run
+$env:GCM_INTERACTIVE = 'never'
 
 # ---- settings -------------------------------------------------------------
 $Model      = 'claude-opus-5-5'   # same model as the old scheduled task
@@ -54,8 +57,34 @@ Set-Content -Path $Lock -Value $Stamp -Encoding ASCII
 if (-not $env:ANTHROPIC_API_KEY) {
     Finish 'FAIL' 'ANTHROPIC_API_KEY is not set for this Windows user. Nothing was run (the plan login is never used by this script).'
 }
+# git may be missing from the normal Windows PATH (2026-12-07: only the Codex bundled git exists on this PC)
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) {
+    $cands = @('C:\Program Files\Git\cmd\git.exe', (Join-Path $env:LOCALAPPDATA 'Programs\Git\cmd\git.exe'))
+    $codex = Join-Path $env:USERPROFILE '.cache\codex-runtimes'
+    if (Test-Path $codex) {
+        $cands += @(Get-ChildItem -Path $codex -Filter git.exe -Recurse -Depth 8 -ErrorAction SilentlyContinue | Where-Object { $_.FullName -like '*\git\cmd\git.exe' } | ForEach-Object { $_.FullName })
+    }
+    foreach ($c in $cands) {
+        if ($c -and (Test-Path $c)) { $env:PATH = (Split-Path $c) + ';' + $env:PATH; Say ('git not in PATH - using ' + $c); break }
+    }
+}
 foreach ($cmd in 'git', 'python', 'claude') {
     if (-not (Get-Command $cmd -ErrorAction SilentlyContinue)) { Finish 'FAIL' ($cmd + ' was not found in PATH') }
+}
+
+if ($CheckOnly) {
+    $cv = (& claude --version | Out-String).Trim()
+    Say ('claude version: ' + $cv)
+    $pushOk = 'repo not cloned yet - push login not tested'
+    if (Test-Path (Join-Path $Repo '.git')) {
+        $pd = (& git -C $Repo push --dry-run origin source 2>&1 | Out-String)
+        if (($LASTEXITCODE -eq 0) -or ($pd -match 'rejected')) { $pushOk = 'github login ok' } else { Finish 'FAIL' ('github push login failed in this environment: ' + $pd.Trim()) }
+    }
+    Say $pushOk
+    $t = (& claude -p 'Reply with the single word OK.' --model $Model --permission-mode dontAsk --max-turns 1 --max-budget-usd '0.5' | Out-String).Trim()
+    if ($LASTEXITCODE -ne 0) { Finish 'FAIL' ('claude test call failed: ' + $t) }
+    Say ('claude test reply: ' + $t)
+    Finish 'CHECK-OK' ('git, python, claude, API key work here; ' + $pushOk)
 }
 
 # ---- 1. repository --------------------------------------------------------
