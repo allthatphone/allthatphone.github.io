@@ -141,3 +141,7 @@ sources:
 | 10만 9,000원 | 65만 4,000원 | 선택약정이 유리 |
 
 실제 공시지원금은 요금제마다 다르게 붙으므로, 내가 쓸 요금제의 지원금 금액을 먼저 확인하고 위 기준선과 비교하세요. 자세한 판단법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+
+## 아이폰18 프로를 성지에서 살 때
+
+성지 시세표에 적힌 아이폰18 프로 금액은 통신사·번호이동/기기변경·요금제·의무 유지 기간이 정해진 값이라, 출고가 199만원과 바로 비교하면 안 됩니다. 시세표 칸을 같은 조건으로 맞춰 읽는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에, '성지'라는 말의 뜻과 방문 전 확인 순서는 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에 정리했습니다.

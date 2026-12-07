@@ -141,3 +141,7 @@ sources:
 | 출시 직후가 아니어도 됨 | 사전예약 경쟁을 피하고 출시 후 지원금·시세 변화를 보고 구매 |
 
 사전예약 기간이 지나도 출고가와 공시지원금은 그대로이고, 판매처 조건만 바뀝니다. 출시 뒤 통신사 가입 조건을 비교하며 사고 싶다면 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)과 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)을 함께 보세요.
+
+## 사전예약 대신 성지에서 살 때
+
+출시 뒤 성지에서 사려면 사전예약 쿠폰 대신 시세표 조건(통신사·가입 유형·요금제 유지 기간)을 맞춰 비교해야 합니다. 지역에서 견적 받는 순서는 [부산 휴대폰 성지 찾는 순서](https://allthatphone.github.io/busan-phone-seongji-guide/)와 [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/)에 있습니다.

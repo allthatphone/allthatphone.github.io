@@ -130,3 +130,7 @@ sources:
 | 부모님·학생용 최신 저가폰 | [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 참고 |
 
 신형은 출고가가 같아도 통신사·가입 유형에 따라 실제로 내는 돈이 달라집니다. 개통 전 준비물과 순서는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+
+## 삼성 신형을 성지에서 살 때
+
+신형은 출시 직후 성지 시세가 자주 바뀌므로, 견적을 받은 날짜와 요금제 유지 조건을 함께 적어 두고 비교해야 합니다. 성지가 무엇이고 방문 전에 무엇을 확인하는지는 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에, 김해·부산처럼 원정 구매를 고민한다면 [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/)에 정리했습니다.
