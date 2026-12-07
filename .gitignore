@@ -1,2 +1,7 @@
 dist/
 __pycache__/
+
+# 회사 PC 발행 프로그램이 쓰는 임시 파일
+ops/.commit-msg.txt
+ops/.skip-reason.txt
+ops/.check-output.txt
