@@ -455,3 +455,13 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/galaxy-unlocked-buy-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
 2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/carrier-upgrade-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
 2026-12-04 20:00,bing,(콘솔 URL검사),https://allthatphone.github.io/carrier-mnp-guide/,색인됨,,GPT R-016 12/04 글별 검사 · Bing 첫 색인 확인(12/02까지 미색인) · 출처 GPT
+2026-12-07 19:50,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(109편 게시)
+2026-12-07 19:50,websearch,마포 휴대폰 성지,https://allthatphone.github.io/mapo-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 daangn 2·ajd 2·m-economynews·samsungsvc 2·newspim·moyoplan Q&A
+2026-12-07 19:50,websearch,샤오미 17T 가격,https://allthatphone.github.io/xiaomi-17t-price-spec/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 mi.com/kr 2·gsmarena·notebookcheck 2·unbox.ph·wikipedia·phonearena(국내 글 거의 없음)
+2026-12-07 19:50,websearch,아이폰17 vs 아이폰16,https://allthatphone.github.io/iphone-17-vs-iphone-16/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 tomsguide 2·macrumors·9to5mac·macworld·gsmarena·vodafone(영문 위주)·zeerawireless
+2026-12-07 19:50,websearch,갤럭시 S26 울트라 가격 출고가,https://allthatphone.github.io/galaxy-s26-ultra-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+34 · 상위 inews24 2·yellowit·kukinews·삼성 뉴스룸·ddaily·samsung.com 5·pickle.plus·wikidocs·moyoplan
+2026-12-07 19:50,websearch-ai,아이폰17과 아이폰16 국내 공식 가격 차이 얼마? 아이폰16 사도 되나 120Hz 화면·배터리 차이,https://allthatphone.github.io/iphone-17-vs-iphone-16/,미인용,,웹검색 기준 AI 인용 점검(최신 글) · D+0 · 상위 freewellgear·aol·apple.com/kr·tomsguide·insight·wps·macworld·techradar·itworld·wikidocs·zeerawireless
+2026-12-07 19:50,websearch-ai,2026년 12월 가격대별 스마트폰 추천 출고가 100만원 이하 최신폰 비교,https://allthatphone.github.io/phone-by-budget/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+34 · 상위 daum 2·vortexgaming·tali.kr·danawa·tilnote·lifeinformations·ajd
+2026-12-07 19:50,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/06 20:50~21:15(12/07 회차 전) · 보고서 색인3·미색인9(11/30 갱신) · 글별 URL검사 107주소 중 101 확인: 색인1(FAQ)·알려지지 않은 URL 91·크롤링됨-미색인 9·용량 초과 미확인 6 · 사이트맵 3종 가져올 수 없음·발견0 · 7일(11/28~12/04) 노출7·클릭0(쿼리 올댓폰 노출1 / about 6·faq 1) · 출처 GPT
+2026-12-07 19:50,naver,(콘솔),(사이트),색인7,,GPT R-016 12/06 · 사이트 진단 색인7·수집제한0(12/05 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
+2026-12-07 19:50,bing,(콘솔),(사이트),색인32,,GPT R-016 12/06 · 107주소 색인32·발견미수집73·미발견1·검사오류 1 · 12/04(29) 대비 새 색인 3: galaxy-z-fold8-price-spec(12/05)·galaxy-s26-price-spec·galaxy-s25-plus-price-spec(12/06) · 출처 GPT
