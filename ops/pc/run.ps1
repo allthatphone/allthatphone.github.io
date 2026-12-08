@@ -177,8 +177,15 @@ if ($LASTEXITCODE -ne 0) { ResetRepo; Finish 'FAIL' 'git commit failed' }
 & git -C $Repo push origin source
 if ($LASTEXITCODE -ne 0) {
     Say 'push rejected - pull --rebase and retry once'
-    & git -C $Repo pull --rebase origin source
-    if ($LASTEXITCODE -ne 0) { & git -C $Repo rebase --abort; ResetRepo; Finish 'FAIL' 'rebase conflict - nothing was published' }
+    # 2026-12-08: the rebase needs a committer identity too (the commit above passes one inline; a missing global git user would make the rebase fail), and its output is logged.
+    $pr = & git -C $Repo -c user.name='Claude (company PC)' -c user.email='noreply@anthropic.com' pull --rebase origin source 2>&1 | Out-String
+    $prc = $LASTEXITCODE
+    if ($prc -ne 0) {
+        Say ('pull --rebase failed: ' + (($pr -replace '\s+', ' ').Trim()))
+        & git -C $Repo rebase --abort 2>&1 | Out-Null
+        ResetRepo
+        Finish 'FAIL' 'pull --rebase failed - nothing was published (see the log line above)'
+    }
     $r = BuildAndCheck
     if (-not $r.ok) { ResetRepo; Finish 'FAIL' 'check failed after rebase - nothing was published' }
     & git -C $Repo push origin source
