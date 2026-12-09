@@ -668,3 +668,15 @@ lane: longtail
 검증 결과: robots.txt·sitemap.xml(117주소, 새 글 2편 포함)·sitemap.txt(117줄)·canonical·확인 태그를 main 브랜치 파일로 확인 — 문제 없음, 고친 것 없음(공개 응답 헤더는 클라우드에서 사이트 연결이 막혀 미확인)
 남은 항목: IndexNow 대기 2건(sillim·chungnam — api.indexnow.org 연결 거부 403, indexnow-pending.txt에 이미 있음) · 구글 사이트맵 '가져올 수 없음' 그대로(11/26·11/30 재점검에서 파일 결함 없음) · 새 글 구글 색인 요청은 하지 않음(11/16 결정·URL 검사 일일 용량이 R-016 조회에 이미 모자람)
 다음 조치: 12/10 일일 점검 — R-016 12/09 회차 값, 미확인 11주소
+
+## 2026-12-09 19:41 (PC 프로그램)
+업무명: 자동 발행 1편(수요일 출시 예정 글) / 대상 모델: 갤럭시 S27 울트라(upcoming, head_keyword 갤럭시S27울트라 18,690) — 확인·보도·모르는 것 8행 표, 울트라 3대(S24·S25·S26) 공개·사전판매·출시 표, 울트라 3대 용량별 출고가 흐름 표, 지난 S26 시리즈 사전예약 올댓폰 조건 표, 기다릴까·살까 조건표, 준비 5단계, FAQ 7
+lane: upcoming
+선택 사유: 수요일 19:41 → upcoming. todo 5개 중 priority 1·검색수 가장 큰 S27 울트라. 직전 upcoming(12/02 아이폰18)과 다른 모델·브랜드. 시리즈 글(galaxy-s27-release-date)과 겹치지 않게 울트라 단독 일정·출고가 흐름 중심
+기준 자료시각: 2026-12-09 19:41~20:05 KST(웹 열람 — 샘모바일 2026-10-19(팁스터 란축, 2027년 1월 초), 위키트리 2026-10-21(1월 가능·늦어도 2월, 프로·울트라 부품 미정), 위키트리 2026-09-27(4종 구성·폰아레나 전망), Tech-ish 2026-12-04(삼성 1/4 라스베이거스 행사 초대, 제품명 미공개) / 사이트 확인값: S24·S25·S26 울트라 가격 글 일정·출고가, ops/preorder-history.md S26 시리즈 행)
+실제 변경내용: content/posts/2026-12-09-galaxy-s27-ultra-release-date.md 추가(upcoming: true, 표 6·FAQ 7) · keywords.csv 해당 행 done·url · sheet-pending.csv·indexnow-pending.txt 1줄씩
+사실 처리: 유출 스펙 숫자·가격 추정액(유럽·미국 유출가 포함) 넣지 않음 · 1/4 행사는 '제품명 미공개, S27 공개 행사로 확인된 것 아님'으로만 · S24 울트라 공개일은 사이트 확인값이 없어 '2024년 1월(언팩)'로만 · S26 울트라 조합별 사전예약 구매금액은 자료(preorder-history '플러스·울트라 표는 R-039')를 PC에서 못 읽어 쓰지 않고 시리즈 공통 조건만 · deals.yml 값은 쓰지 않음
+검증 결과: PC 프로그램 실행 — 빌드·검사는 run.ps1 · 눈 검사: 머리말 YAML(specs 줄 안 쉼표 1곳 정리), slug 겹침 없음, 본문 내부 링크 9개(galaxy-s27-release-date·galaxy-release-date-guide·galaxy-s26-ultra-price-spec·galaxy-s26-ultra-vs-galaxy-s25-ultra·subsidy-vs-discount·galaxy-s26-vs-galaxy-s26-ultra·phone-penalty-check-guide·galaxy-buy-cheap-guide + sources의 s25·s24 울트라) 모두 있는 글, 표 줄 수 확인 · alert_links에 이 slug 있음(모델별 페이지 CTA)
+적용한 시험: 출시 예정 글 규칙(11/30 — 요약·제목·FAQ 첫 문장 '12월 9일 기준 공식 발표 없음', 보도(비공식) 매체·날짜 표시, upcoming: true), 제목 기본 형식(T6 12/07 판정 — 모델명 맨 앞), 성지 키워드 규칙(12/02 — FAQ·조건표에 성지, 시세는 인증 시세표 안내), T8 시험 중 규칙(대조 5편 링크 0, 네이버 노출 6편 수정 없음), T9 시험 중 규칙(대조 성지 3편 링크 없음)
+남은 항목: GPT에 사전예약 기록 요청 필요: 갤럭시 S26 울트라(R-039 플러스·울트라 KT 가격표를 preorder-history.md로 옮기기) · upcoming todo 4(아이폰18e·폴드9·플립9·아이폰19) · head todo 5(사용 가능 3)·longtail todo 4(사용 가능 3)
+다음 조치: 12/10 08:41 longtail — 경기도 광주 성지 · 삼성 언팩 초대장(S27) 나오면 이 글과 galaxy-s27-release-date 같은 주소 갱신 · 12/16(수) 19:41 upcoming — 아이폰18e 출시일(보도 2곳 확인 후)
