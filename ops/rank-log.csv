@@ -474,3 +474,12 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-08 19:50,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/07 20:53(12/08 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 글별 URL검사는 일일 용량 초과로 110주소 미확인 · 사이트맵 4항목 가져올 수 없음·발견0 · 7일(11/29~12/05) 노출8·클릭0(쿼리 올댓폰 노출1 / about 7·faq 1) · 출처 GPT
 2026-12-08 19:50,naver,(콘솔),(사이트),색인7,,GPT R-016 12/07 · 사이트 진단 색인7·수집제한0(12/06 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
 2026-12-08 19:50,bing,(콘솔),(사이트),색인34,,GPT R-016 12/07 · 110주소 색인34·발견미수집76·미발견0 · 12/06(32) 대비 새 색인 2: galaxy-s25-edge-price-spec·iphone-upgrade-guide · 출처 GPT
+2026-12-09 19:45,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(113편 게시)
+2026-12-09 19:45,websearch,신림 휴대폰 성지,https://allthatphone.github.io/sillim-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 daangn 2·ajd 2·etnews 2·newspim 2·moyoplan Q&A
+2026-12-09 19:45,websearch,충남 휴대폰 성지,https://allthatphone.github.io/chungnam-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 ajd 2·daangn 2·앱스토어 OK휴대폰·samsung community·keyzard
+2026-12-09 19:45,websearch,아이폰17 가격 출고가,https://allthatphone.github.io/iphone-17-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+35 · 상위 ajd·insight 2·moyoplan 2·pickle.plus 2·newsis·apple.com·harpersbazaar·itworld·tokenpost
+2026-12-09 19:45,websearch-ai,충남 휴대폰 성지 찾는 법 멀리 가기 전에 문자로 견적 받을 때 물어볼 것과 문제 생기면 1372 소비자원 피해구제 순서,https://allthatphone.github.io/chungnam-phone-seongji-guide/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 daum·ajd 4·moyoplan Q&A 5
+2026-12-09 19:45,websearch-ai,아이폰17 256GB 국내 출고가 얼마? 9월 가격 인상 후 용량별 가격과 아이폰18 프로 차이,https://allthatphone.github.io/iphone-17-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+35 · 상위 ddaily 2·wikidocs·mt 2·itworld·supple·quasarzone·wikitree 3·pickle.plus
+2026-12-09 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/08 22:31(12/09 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 글별 URL검사 112주소 중 101 확인 — 색인1(FAQ)·미색인100(알려지지 않은 URL 91·크롤링됨 미색인 9)·11주소 일일 용량 초과로 미확인 · 사이트맵 4항목 가져올 수 없음·발견0 · 최근7일(11/30~12/06) 노출7·클릭0 · R-044 성지 카페 글 색인 재요청 1회 접수 · 출처 GPT
+2026-12-09 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/08 · 사이트 진단 색인7·수집제한0(12/06 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
+2026-12-09 19:45,bing,(콘솔),(사이트),색인38,,GPT R-016 12/08 · 112주소 색인38·발견미수집74·미발견0 · 12/07(34) 대비 새 색인 4: galaxy-s25-price-spec·iphone-16-pro-price-spec·phone-group-buy·iphone-15-price-spec · 출처 GPT
