@@ -680,3 +680,12 @@ lane: upcoming
 적용한 시험: 출시 예정 글 규칙(11/30 — 요약·제목·FAQ 첫 문장 '12월 9일 기준 공식 발표 없음', 보도(비공식) 매체·날짜 표시, upcoming: true), 제목 기본 형식(T6 12/07 판정 — 모델명 맨 앞), 성지 키워드 규칙(12/02 — FAQ·조건표에 성지, 시세는 인증 시세표 안내), T8 시험 중 규칙(대조 5편 링크 0, 네이버 노출 6편 수정 없음), T9 시험 중 규칙(대조 성지 3편 링크 없음)
 남은 항목: GPT에 사전예약 기록 요청 필요: 갤럭시 S26 울트라(R-039 플러스·울트라 KT 가격표를 preorder-history.md로 옮기기) · upcoming todo 4(아이폰18e·폴드9·플립9·아이폰19) · head todo 5(사용 가능 3)·longtail todo 4(사용 가능 3)
 다음 조치: 12/10 08:41 longtail — 경기도 광주 성지 · 삼성 언팩 초대장(S27) 나오면 이 글과 galaxy-s27-release-date 같은 주소 갱신 · 12/16(수) 19:41 upcoming — 아이폰18e 출시일(보도 2곳 확인 후)
+
+## 2026-12-09 19:53 저녁 점검 (가격노트·GEO 채팅)
+업무명: 회사 PC 19:41 발행 확인·IndexNow 3건 제출 / 대상: galaxy-s27-ultra-release-date(PC, upcoming) · sillim·chungnam 성지 글
+기준 자료시각: 2026-12-09 19:50~19:53 KST(회사 PC LAST_STATUS.txt·logs\20261209-1941.log, 저장소 git log, 회사 PC 앱 브라우저)
+확인한 사실: LAST_STATUS `OK 20261209-1941 post published (source and main pushed)` — 19:45:27 source 푸시, 19:45:40 게시 완료, 커밋 a48ed5c 'Claude (company PC)'. 자동 실행으로 게시까지 된 첫 회. 오늘은 저녁 노출점검이 19:40에 먼저 올려 push가 한 번에 됨 — 12/9 교체한 run.ps1의 pull --rebase 수정 구간은 아직 실제로 돌지 않음(다음에 push가 겹치는 날 확인)
+글 확인: S27 울트라 글 — '공식 발표 없음·비공식 보도' 표기 있음, '최저가'·'공짜' 없음
+실제 변경내용: IndexNow 3건 제출 · ops/indexnow-pending.txt 비움
+검증 결과: 세 주소 모두 응답 200
+남은 항목: ops/sheet-pending.csv 1줄(S27 울트라) — 다음 노출점검 실행이 시트로 옮김 · 문자알림 통계 방문 59·신청 6
