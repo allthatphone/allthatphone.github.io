@@ -87,6 +87,15 @@ if ($CheckOnly) {
     Finish 'CHECK-OK' ('git, python, claude, API key work here; ' + $pushOk)
 }
 
+# 2026-12-10: on weekdays the cloud daily check pushes to the same repository at about 19:40-19:45
+# (ops/log.md, ops/sheet-pending.csv). A run started at 19:41 collided with it on 12/08 and 12/10 and the
+# post was thrown away. So a run that starts between 19:30 and 19:52 waits until 19:52 before it syncs.
+$t0 = Get-Date
+if ((-not $DryRun) -and ($t0.Hour -eq 19) -and ($t0.Minute -ge 30) -and ($t0.Minute -lt 52)) {
+    $waitSec = [int](($t0.Date.AddHours(19).AddMinutes(52) - $t0).TotalSeconds)
+    if ($waitSec -gt 0) { Say ('waiting ' + $waitSec + ' seconds for the cloud daily check to finish'); Start-Sleep -Seconds $waitSec }
+}
+
 # ---- 1. repository --------------------------------------------------------
 if (-not (Test-Path (Join-Path $Repo '.git'))) {
     Say 'cloning repository (first run)'

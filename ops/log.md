@@ -725,3 +725,11 @@ IndexNow: guri·gwangju-gyeonggi 2건 제출 시도 — api.indexnow.org 연결 
 점검: main의 robots.txt(Sitemap 3줄·#DaumWebMasterTool 줄 그대로)·sitemap.xml(120주소, 오늘 글 포함) 파일 결함 없음 — 수정·재게시 없음
 새 구글 색인 요청: 쓰지 않음(11/16 주간 결정 — 새 글 구글 색인 요청 중단, URL검사 일일 용량도 초과 상태)
 남은 항목: IndexNow 대기 2건 · 12/14 주간: T7·T8 확정, H13 판정
+
+## 2026-12-10 19:58 저녁 점검 — 회사 PC 19:41 발행 실패·원인 확정·수정 (가격노트·GEO 채팅)
+업무명: 12/10 19:41 PC 자동 발행 결과 확인 / 대상: 폴드8 울트라 vs 폴드8 비교(head) — 게시 안 됨
+기준 자료시각: 2026-12-10 19:50~19:58 KST(회사 PC LAST_STATUS.txt·logs\20261210-1941.log 직접 읽음)
+확인한 사실: LAST_STATUS `FAIL 20261210-1941 pull --rebase failed`. 로그: 19:45:02 push 거절 → 리베이스에서 `CONFLICT (content): Merge conflict in ops/log.md`, `ops/sheet-pending.csv`. 저녁 노출점검(39e0f72, 19:42)이 log.md에 덧붙이고 sheet-pending의 S27 줄을 옮겨 지운 것과 PC 글의 같은 파일 변경이 부딪힘. 12/8에 추정한 '작성자 설정 없음'은 원인이 아니었음(작성자 설정을 넘긴 뒤에도 실패, 실제 충돌)
+실제 변경내용: ① ops/pc/run.ps1 — 19:30~19:52에 시작한 실행은 19:52까지 기다린 뒤 저장소를 맞춤(저녁 노출점검이 끝난 뒤 시작). 회사 PC run.ps1도 같은 내용으로 교체(옛 파일 run.ps1.bak-1210) ② .gitattributes 추가 — ops/log.md·rank-log.csv·indexnow-pending.txt는 양쪽이 덧붙여도 자동으로 합침(merge=union). sheet-pending.csv는 줄을 지우는 쪽이 있어 넣지 않음 ③ IndexNow 2건(guri·gwangju-gyeonggi) 제출·pending 비움
+검증 결과: IndexNow 응답 200 두 건 · union 합치기는 임시 저장소에서 리베이스로 시험(양쪽 줄 모두 남음) · run.ps1은 PowerShell 실행 시험 못 함(ASCII·괄호 짝만 확인) — 12/11 19:41 실행 로그의 'waiting … seconds' 줄과 결과로 확인
+남은 항목: 오늘 head 글 미게시(키워드 todo 그대로) · 저녁 점검 알림은 PC 실행(19:52~19:58)과 겹치지 않게 20:10으로 옮김

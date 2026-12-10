@@ -1,0 +1,3 @@
+ops/log.md merge=union
+ops/rank-log.csv merge=union
+ops/indexnow-pending.txt merge=union
