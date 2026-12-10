@@ -483,3 +483,13 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-09 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/08 22:31(12/09 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 글별 URL검사 112주소 중 101 확인 — 색인1(FAQ)·미색인100(알려지지 않은 URL 91·크롤링됨 미색인 9)·11주소 일일 용량 초과로 미확인 · 사이트맵 4항목 가져올 수 없음·발견0 · 최근7일(11/30~12/06) 노출7·클릭0 · R-044 성지 카페 글 색인 재요청 1회 접수 · 출처 GPT
 2026-12-09 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/08 · 사이트 진단 색인7·수집제한0(12/06 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
 2026-12-09 19:45,bing,(콘솔),(사이트),색인38,,GPT R-016 12/08 · 112주소 색인38·발견미수집74·미발견0 · 12/07(34) 대비 새 색인 4: galaxy-s25-price-spec·iphone-16-pro-price-spec·phone-group-buy·iphone-15-price-spec · 출처 GPT
+2026-12-10 19:45,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(116편 게시)
+2026-12-10 19:45,websearch,구리 휴대폰 성지,https://allthatphone.github.io/guri-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 ajd 2·daangn 2·samsungsvc·moyoplan Q&A 2·kyeonggi·guri.go.kr
+2026-12-10 19:45,websearch,경기도 광주 휴대폰 성지,https://allthatphone.github.io/gwangju-gyeonggi-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 daangn·ajd 7·moyoplan Q&A
+2026-12-10 19:45,websearch,갤럭시 S27 울트라 출시일,https://allthatphone.github.io/galaxy-s27-ultra-release-date/,미노출,,웹검색 기준 · head_keyword · D+1 · 상위 wikitree·sammobile 5·samsungmagazine·phonearena 3·sammyfans·pcwelt·notebookcheck·techadvisor·digit·ibtimes·androidheadlines(영문 위주)
+2026-12-10 19:45,websearch,갤럭시 Z폴드8 가격 출고가,https://allthatphone.github.io/galaxy-z-fold8-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+35 · 상위 daum 3·inews24 2·삼성 뉴스룸 2·fnnews·asiae·wikidocs 2·mt·wikitree 2·moyoplan
+2026-12-10 19:45,websearch-ai,경기도 광주 휴대폰 성지에서 폰보험 가입 조건 개통 후 며칠 안에 가입해야 하고 해지하면 다시 가입할 수 있나,https://allthatphone.github.io/gwangju-gyeonggi-phone-seongji-guide/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 tworld FAQ 3·lg.co.kr 보도자료·easylaw 2·tworld 상품·kt 상품·moyoplan Q&A
+2026-12-10 19:45,websearch-ai,갤럭시 Z폴드8 256GB 출고가 얼마? 폴드8 울트라와 가격 차이 용량별 가격,https://allthatphone.github.io/galaxy-z-fold8-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+35 · 상위 daum 5·wikidocs 2·삼성 뉴스룸 2·wikitree 2·inews24·newsis·SBS Biz·asiae·ddaily
+2026-12-10 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/09 20:40(12/10 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 글별 URL검사는 첫 주소에서 일일 용량 초과로 114주소 미확인 · 사이트맵 4항목 가져올 수 없음·발견0 · 최근7일(12/01~12/07) 노출5·클릭0(쿼리 핸드폰 공동구매 노출1 / about 4·faq 1) · 출처 GPT
+2026-12-10 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/09 · 사이트 진단 색인7·수집제한0(12/08 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
+2026-12-10 19:45,bing,(콘솔),(사이트),색인44,,GPT R-016 12/09 · 114주소 색인44·발견미수집70·미발견0 · 12/08(38) 대비 새 색인 6: iphone-compare-lineup·kt-mnp-guide·iphone-duo-vs-galaxy-z-fold8·galaxy-z-fold8-vs-galaxy-z-flip8·galaxy-s26-vs-galaxy-s26-ultra·iphone-17-vs-iphone-17-pro · 출처 GPT
