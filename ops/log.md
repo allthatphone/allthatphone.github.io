@@ -772,3 +772,12 @@ lane: head
 적용한 시험: 제목 기본 형식(T6 12/07 판정 — head_keyword '폴드8 울트라 vs 폴드8' 맨 앞), 성지 키워드 규칙(12/02 — 소제목 '성지·통신사에서 두 모델 견적받을 때'·FAQ 1개, brand_sentence 그대로, 입점 매장 시세는 인증 시세표 안내), T8 시험 중 규칙(대조 5편 링크 0, 네이버 노출 6편 수정 없음 — galaxy-z-fold8-price-spec으로는 새 글에서 링크만), T9 시험 중 규칙(대조 성지 3편 링크 0)
 남은 항목: head todo 5(사용 가능 3 — S26 vs S26 플러스·S26 FE vs S26·폴드8 울트라 vs 아이폰 듀오(이번 보충), 아이폰18·트라이폴드 보류) · longtail todo 2(사용 가능 1 — 인천 성지, A57 보류) · upcoming 4 · head 보충은 기존 모델 간 비교뿐이라 12/14 주간 분석에서 head 새 시드(검색수 있는 vs 키워드) 필요
 다음 조치: 12/12 08:41 longtail — 인천 성지 · 12/12 19:41 head — S26 vs S26 플러스
+
+## 2026-12-11 20:12 저녁 점검 (가격노트·GEO 채팅)
+업무명: 회사 PC 19:41 발행 확인·IndexNow 3건 제출 / 대상: galaxy-z-fold8-ultra-vs-galaxy-z-fold8(PC, head) · seoul-phone-seongji-price-guide · changwon-phone-seongji-guide
+기준 자료시각: 2026-12-11 20:10~20:12 KST(회사 PC LAST_STATUS.txt·logs\20261211-1941.log, 저장소 git log, 회사 PC 앱 브라우저)
+확인한 사실: LAST_STATUS `OK 20261211-1941 post published (source and main pushed)`. 로그: 19:41:04 'waiting 656 seconds' → 19:52:08 실행 → 19:57:43 source pushed → 19:58:00 게시. 커밋 956656e 'Claude (company PC)'. 12/10 판 run.ps1(19:52까지 대기)이 처음 돌아 정상 — 저녁 노출점검(b885f9e 19:40)과 겹치지 않음
+글 확인: 폴드8 울트라 vs 폴드8 — '최저가'·'공짜'·'1위'·'무조건' 없음
+실제 변경내용: IndexNow 3건 제출 · ops/indexnow-pending.txt 비움
+검증 결과: 세 주소 모두 응답 200
+남은 항목: ops/sheet-pending.csv 1줄(폴드8 비교) — 다음 노출점검 실행(월 19:37)이 시트로 옮김
