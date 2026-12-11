@@ -493,3 +493,12 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-10 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/09 20:40(12/10 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 글별 URL검사는 첫 주소에서 일일 용량 초과로 114주소 미확인 · 사이트맵 4항목 가져올 수 없음·발견0 · 최근7일(12/01~12/07) 노출5·클릭0(쿼리 핸드폰 공동구매 노출1 / about 4·faq 1) · 출처 GPT
 2026-12-10 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/09 · 사이트 진단 색인7·수집제한0(12/08 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
 2026-12-10 19:45,bing,(콘솔),(사이트),색인44,,GPT R-016 12/09 · 114주소 색인44·발견미수집70·미발견0 · 12/08(38) 대비 새 색인 6: iphone-compare-lineup·kt-mnp-guide·iphone-duo-vs-galaxy-z-fold8·galaxy-z-fold8-vs-galaxy-z-flip8·galaxy-s26-vs-galaxy-s26-ultra·iphone-17-vs-iphone-17-pro · 출처 GPT
+2026-12-11 19:45,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(118편 게시)
+2026-12-11 19:45,websearch,서울 휴대폰 성지 시세표,https://allthatphone.github.io/seoul-phone-seongji-price-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 moyoplan Q&A 5·ajd 2·damoang 2·daangn
+2026-12-11 19:45,websearch,창원 휴대폰 성지,https://allthatphone.github.io/changwon-phone-seongji-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 daangn 2·ajd 2·samsungsvc 2·knnews·keyzard·삼성 커뮤니티
+2026-12-11 19:45,websearch,아이폰17 프로 가격 출고가,https://allthatphone.github.io/iphone-17-pro-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+37 · 상위 insight 2·ajd·pickle.plus·apple.com/kr 4·11st·itworld·harpersbazaar·zeerawireless
+2026-12-11 19:45,websearch-ai,창원 휴대폰 성지에서 번호이동할 때 쓰던 폰 반납 보상 프로그램 가입자는 반납해야 하나 반납·중고 판매·세컨폰 중 뭐가 유리한가,https://allthatphone.github.io/changwon-phone-seongji-guide/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 daangn 2·knnews·zdnet·ajd 4·lguplus 중고폰 가격보장
+2026-12-11 19:45,websearch-ai,아이폰17 프로 256GB 국내 출고가 얼마? 용량별 가격과 아이폰18 프로와 가격 차이,https://allthatphone.github.io/iphone-17-pro-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+37 · 상위 ddaily 2·wikidocs·insight·danawa 3·supple·apple.com/kr·SBS Biz·choicemon·wikitree 2·macrumors
+2026-12-11 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/09 20:40 값 그대로(12/10 회차 기록 없음·12/11 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-11 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/09 값 그대로(12/10 회차 기록 없음) · 사이트 진단 색인7·site: 홈1+글6 · 로그인 상태 참고값 · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-11 19:45,bing,(콘솔),(사이트),색인44,,GPT R-016 12/09 값 그대로(12/10 회차 기록 없음) · 114주소 색인44·발견미수집70 · 오늘 새로 잰 값 아님 · 출처 GPT
