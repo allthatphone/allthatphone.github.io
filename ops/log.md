@@ -876,3 +876,11 @@ lane: head
 적용한 시험: 제목 기본 형식(T6 12/07 판정 — head_keyword '아이폰 듀오 vs 아이폰18 프로맥스' 맨 앞), 성지 키워드 규칙(12/02 — 소제목 '성지·통신사에서 두 모델 견적받을 때'·FAQ 1개, brand_sentence 그대로, 입점 매장 시세는 인증 시세표 안내), T8 시험 중 규칙(대조 5편 링크 0, 네이버 노출 6편 수정 없음 — iphone-duo-price-spec으로는 새 글에서 링크만), T9 시험 중 규칙(대조 성지 3편 링크 0)
 남은 항목: head todo 4(사용 가능 2 — 폴드8 vs S26 울트라·아이폰 에어 vs S25 엣지, 아이폰18·트라이폴드 보류) · longtail 사용 가능 0(A57 국내 미출시·아이폰16e 단종) · upcoming 4 · sheet-pending 3줄(12/11·12/12·12/13 PC 글)
 다음 조치: 12/14 08:41 longtail 없음 → head(폴드8 vs S26 울트라) · 12/14 주간 분석에서 longtail 시드 보충('휴대폰 할부'·'제외(보상판매)' 재검토)·H13·T7·T8 판정
+
+## 2026-12-13 20:14 저녁 점검 (가격노트·GEO 채팅)
+업무명: 회사 PC 19:41 발행 확인·IndexNow 3건 제출 / 대상: iphone-duo-vs-iphone-18-pro-max(PC, head) · galaxy-z-flip8-vs-iphone-17 · galaxy-s26-fe-vs-galaxy-s26
+기준 자료시각: 2026-12-13 20:11~20:14 KST(회사 PC LAST_STATUS.txt·logs\20261213-1941.log, 저장소 git log, 회사 PC 앱 브라우저)
+확인한 사실: LAST_STATUS `OK 20261213-1941 post published (source and main pushed)`. 로그: 'waiting 656 seconds' → 19:52:04 실행 → 19:56:02 source pushed → 19:56:10 게시. 커밋 5d8e2c8. 금지 표현 검색: S26 FE 글에서 2건 걸렸으나 FAQ 질문 문장('무조건 싼가요?')과 인용 기사 제목('공짜폰')이라 문제 아님, 나머지 2편 0건
+실제 변경내용: IndexNow 3건 제출 · ops/indexnow-pending.txt 비움 · (시트) 전달함 H-074·H-075 답, 우편함 R-047에 티스토리 /21 추가
+검증 결과: 세 주소 모두 응답 200
+남은 항목: ops/sheet-pending.csv 3줄(12/11~12/13 PC 글) — 월요일 노출점검 실행이 시트로 옮김
