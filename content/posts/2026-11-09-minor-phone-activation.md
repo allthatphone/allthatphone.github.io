@@ -2,7 +2,7 @@
 title: 미성년자 핸드폰 개통 방법 — 만 19세 미만은 법정대리인 동의 필수, 서류 3가지·동의 필요한 업무·개통 후 할 일 정리
 slug: minor-phone-activation
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-14
 model: 자녀 휴대폰
 brand: 개통 가이드
 keyword: 미성년자 핸드폰 개통 방법
@@ -25,6 +25,8 @@ faq:
     a: 서류는 같고, 개인정보 동의를 부모가 대신 합니다. 개인정보 보호법 제22조의2는 만 14세 미만 아동의 개인정보를 처리할 때 법정대리인 동의를 받도록 해, 초등학생 개통은 부모가 직접 신청서와 개인정보 동의 절차를 진행하는 경우가 많습니다. 키즈폰 가격·보호 기능은 키즈폰 글에 정리했습니다.
   - q: 자급제폰을 사서 미성년자 개통해도 되나요?
     a: 됩니다. 단말은 자급제로 사고 통신사 유심 신규가입만 하면 되는데, 이때도 신규가입이라 법정대리인 동의·서류는 똑같이 필요합니다. 자급제는 할부가 없어서 이후 통신사를 옮기거나 기기변경할 때 동의가 필요한 업무가 줄어드는 장점이 있습니다.
+  - q: 미성년자도 성지에서 개통할 수 있나요?
+    a: 됩니다. 다만 매장 종류와 상관없이 만 19세 미만 명의로 가입·번호이동·기기변경을 하려면 법정대리인 동의와 서류가 똑같이 필요합니다. 부모가 함께 가거나 동의 서류를 갖춰 가고, 올댓폰 입점 매장(성지) 시세는 올댓폰 카페 인증 시세표에서 확인한 뒤 견적의 요금제 유지 기간·부가서비스 조건을 함께 물어보세요.
 sources:
   - title: SK텔레콤 T world — 휴대폰 가입/변경 안내(청소년 신규가입 법정대리인 동의 필수, 동의 필요 업무, 법정대리인 동의서 내용)
     url: https://m.tworld.co.kr/customer/svc-info/service/detail?code=C00015
@@ -132,3 +134,13 @@ SK텔레콤 법정대리인 동의서에는 아래 내용이 들어 있습니다
 | 폴더폰으로 시작 | 서류는 같음, 모델·가격은 [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) |
 
 미성년자 개통도 공동구매로 진행할 수 있으며, 서류와 동의 절차는 매장 개통과 같습니다. 공동구매 구조와 안전하게 확인할 점은 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에 정리해 두었습니다.
+
+## 자녀 폰 고를 때 함께 보면 좋은 글
+
+| 궁금한 것 | 글 |
+|---|---|
+| 초등학생용 키즈폰 가격 | [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) |
+| 중·고등학생 폰 고르기 | [학생폰 가격](https://allthatphone.github.io/student-phone-price-spec/) |
+| 공부용 공신폰 | [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) |
+| 아이폰 학생 할인 | [아이폰 학생 할인](https://allthatphone.github.io/iphone-student-discount-guide/) |
+| 폴더폰으로 시작 | [폴더폰 개통 방법](https://allthatphone.github.io/folder-phone-activation-guide/) |

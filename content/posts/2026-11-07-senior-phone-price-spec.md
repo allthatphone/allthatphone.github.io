@@ -2,7 +2,7 @@
 title: 효도폰 가격 2026 — 스마트폰형은 갤럭시 A17 LTE 31만 9,000원부터, 통신사 전용 모델 46만~55만원대
 slug: senior-phone-price-spec
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-14
 model: 효도폰
 brand: 효도폰
 keyword: 효도폰 가격
@@ -50,6 +50,8 @@ faq:
     a: 쓰던 기기가 아이폰이면 '보조 접근'을 켜는 방법이 있습니다. 설정 → 손쉬운 사용 → 보조 접근에서 설정하면 통화·카메라·메시지·사진 등이 큰 버튼 화면으로 바뀌고, 나갈 때는 측면 버튼(또는 홈 버튼)을 세 번 누른 뒤 보조 접근 암호를 입력합니다. 다만 출고가는 갤럭시 저가 모델보다 크게 높습니다.
   - q: 갤럭시 퀀텀7도 효도폰으로 괜찮나요?
     a: SKT 갤럭시 퀀텀7은 71만 7,200원(2026년 8월 25일)으로 준플래그십급 SKT 전용 모델입니다. 화면·성능이 더 필요하면 고를 수 있지만, 전화·카톡·사진 위주라면 31만~55만원대 모델로 충분해 효도폰 가격표에서는 뺐습니다.
+  - q: 효도폰도 성지에서 사면 더 싼가요?
+    a: 모델과 시기에 따라 다르므로 같은 조건으로 견적을 맞춰 보는 것이 먼저입니다. 효도폰은 요금제를 낮게 쓰는 경우가 많아, 지원금을 받으려고 비싼 요금제를 일정 기간 유지해야 하는 조건이 붙으면 총액이 오히려 커질 수 있습니다. 올댓폰 입점 매장(성지) 시세는 올댓폰 카페 인증 시세표에서 확인하고, 요금제 유지 기간·부가서비스 조건을 함께 물어보세요.
 sources:
   - title: 삼성전자 뉴스룸 — 갤럭시 A17 LTE 국내 출시
     url: https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%ed%83%91%ec%9e%ac%ed%95%9c-%ec%8b%a4%ec%86%8d%ed%98%95-%ec%8a%a4%eb%a7%88%ed%8a%b8%ed%8f%b0-%ea%b0%a4%eb%9f%ad%ec%8b%9c-a17-lte-%ea%b5%ad%eb%82%b4
@@ -144,3 +146,13 @@ sources:
 | 원래 아이폰을 쓰심 | 쓰던 아이폰 + 보조 접근 | 새로 사지 않고 화면만 단순하게 |
 
 같은 저가 갤럭시를 자녀용으로 쓰는 방법은 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)에, 예산을 더 넓혀 비교하려면 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)에 정리했습니다.
+
+## 부모님 폰 바꿀 때 함께 보면 좋은 글
+
+| 궁금한 것 | 글 |
+|---|---|
+| 큰 화면 폰만 모아 보기 | [큰 화면 휴대폰 추천](https://allthatphone.github.io/big-screen-phone-guide/) |
+| 가성비 폰 고르기 | [가성비 휴대폰 추천](https://allthatphone.github.io/value-phone-guide/) |
+| 스마트폰형 효도폰 대표 모델 | [갤럭시 A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/) |
+| 통신사 전용 모델 세대별 가격 | [갤럭시 와이드](https://allthatphone.github.io/galaxy-wide-price-spec/) · [갤럭시 버디](https://allthatphone.github.io/galaxy-buddy-price-spec/) · [갤럭시 퀀텀](https://allthatphone.github.io/galaxy-quantum-price-spec/) |
+| 부모님 명의 그대로 바꿀 때 | [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/) |
