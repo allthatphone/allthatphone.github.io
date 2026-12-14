@@ -502,3 +502,12 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-11 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/09 20:40 값 그대로(12/10 회차 기록 없음·12/11 회차 전) · 보고서 색인3·미색인9(12/04 갱신) · 오늘 새로 잰 값 아님 · 출처 GPT
 2026-12-11 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/09 값 그대로(12/10 회차 기록 없음) · 사이트 진단 색인7·site: 홈1+글6 · 로그인 상태 참고값 · 오늘 새로 잰 값 아님 · 출처 GPT
 2026-12-11 19:45,bing,(콘솔),(사이트),색인44,,GPT R-016 12/09 값 그대로(12/10 회차 기록 없음) · 114주소 색인44·발견미수집70 · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-14 19:45,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(127편 게시)
+2026-12-14 19:45,websearch,폴드8 vs S26 울트라,https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-s26-ultra/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 quasarzone 2·engadget·tomsguide 2·gsmarena·samsung.com/uk·phonearena 5·slashgear·nanoreview·vodafone(영문 위주)
+2026-12-14 19:45,websearch,아이폰 보상판매,https://allthatphone.github.io/iphone-trade-in-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 discussionskorea.apple 2·moyoplan Q&A 2·lguplus 2·gola4u
+2026-12-14 19:45,websearch,아이폰18 프로 가격 출고가,https://allthatphone.github.io/iphone-18-pro-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+42 · 상위 ddaily 2·SBS Biz·wikitree 4·eyesmag·pickle.plus 2·apple 지원·itworld 3·daum·wikidocs·foxcg·news-wa·choicemon
+2026-12-14 19:45,websearch-ai,아이폰 보상판매 방법 Apple Trade In과 통신사 반납 직접 판매 중 뭐가 유리한가 새 아이폰 어디서 사느냐에 따라 달라지나,https://allthatphone.github.io/iphone-trade-in-guide/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 discussionskorea.apple 15·apple.com/kr trade-in 3
+2026-12-14 19:45,websearch-ai,아이폰18 프로 256GB 국내 출고가 얼마? 용량별 가격과 프로맥스 가격 차이,https://allthatphone.github.io/iphone-18-pro-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+42 · 상위 ddaily 2·wikitree 3·SBS Biz·daum·pickle.plus·apple 지원·danawa·moyoplan Q&A·costco 3·macrumors 3
+2026-12-14 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/12 20:30~20:53 값 그대로(12/13 회차 '막힘'·12/14 회차 전) · 보고서 색인3·미색인9(12/07 갱신) · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-14 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/12 값 그대로(12/13 '막힘'·12/14 회차 전) · 사이트 진단 색인7·site: 홈1+글6 · 로그인 상태 참고값 · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-14 19:45,bing,(콘솔),(사이트),색인45,,GPT R-016 12/12 값 그대로(12/13 '막힘'·12/14 회차 전) · 121주소 색인45·발견미수집76 · 오늘 새로 잰 값 아님 · 출처 GPT
