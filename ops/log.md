@@ -985,3 +985,12 @@ lane: longtail
 남은 항목: longtail todo 5(사용 가능 3 — 휴대폰 할부 p2·A37 vs S26 FE p2·A17 vs A37 p3; A57·아이폰16e 보류) · head todo 5(사용 가능 3) · upcoming 4 · IndexNow 대기 2(저녁 점검 몫)
 다음 조치: 19:41 head(아이폰 에어 vs S25 엣지 — S25 엣지 판매 여부 재확인) · 12/16 08:41 longtail 휴대폰 할부 또는 A37 vs S26 FE(같은 p2 — 대표 검색수 기준이면 A37 vs S26 FE, T10 guide 3·compare 3 균형은 둘 다 남음) · 12/16(수) 19:41 upcoming
 시트 기록: 「가격노트 노출점검」 266행 새 글·2행 요약·3행 최종 반영 갱신 · 「가격노트 키워드」 대표 행 없음(T10 보충 longtail, 시트에 vs 키워드 없음) · GPT요청 새 행 없음
+
+## 2026-12-15 19:45 (일일 노출점검 예약 실행)
+업무명: 일일 노출점검(측정·기록) / 대상: 게시 130편
+측정(웹검색 기준): site: 0/130 · 키워드 노출 0/3(갤럭시 보상판매 D+0·아이폰17e vs 아이폰17 D+0·갤럭시 Z플립8 가격 출고가 D+41) · AI 인용 0/2(17e vs 17·플립8)
+콘솔(GPT R-016 12/14 20:33~21:04 값, 12/15 회차 전): 구글 색인 3·미색인 9, 사이트맵 4항목 가져올 수 없음 · 네이버 7(site: 홈1+글6) · Bing 48/128(+3)
+파일 점검: robots.txt 3줄 사이트맵·Daum 줄 그대로, sitemap.xml 134주소(오늘 글 2편 포함)·sitemap.txt 134줄·sitemap_index.xml, canonical·네이버/구글 확인 태그 정상 — 고친 것 없음
+IndexNow: 제출 실패 — api.indexnow.org 연결이 이 실행의 네트워크 설정에서 거부됨(403). ops/indexnow-pending.txt 2건 그대로(galaxy-trade-in-guide · iphone-17e-vs-iphone-17)
+우편함: R-016·R-038·R-048 J열 확인 기록 · 새 요청 없음(새 글 구글 색인 요청 중단 규칙 그대로) · R-049에 티스토리 /23 더함(GEO 전달함 H-079)
+실제 변경내용: ops/rank-log.csv 9줄 · 이 기록 · (시트) 노출점검 131행 F·J·K열, I열 2행, 2·3행

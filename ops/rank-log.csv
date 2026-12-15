@@ -511,3 +511,12 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-14 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/12 20:30~20:53 값 그대로(12/13 회차 '막힘'·12/14 회차 전) · 보고서 색인3·미색인9(12/07 갱신) · 오늘 새로 잰 값 아님 · 출처 GPT
 2026-12-14 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/12 값 그대로(12/13 '막힘'·12/14 회차 전) · 사이트 진단 색인7·site: 홈1+글6 · 로그인 상태 참고값 · 오늘 새로 잰 값 아님 · 출처 GPT
 2026-12-14 19:45,bing,(콘솔),(사이트),색인45,,GPT R-016 12/12 값 그대로(12/13 '막힘'·12/14 회차 전) · 121주소 색인45·발견미수집76 · 오늘 새로 잰 값 아님 · 출처 GPT
+2026-12-15 19:45,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · site: 결과에 이 사이트 0건(130편 게시)
+2026-12-15 19:45,websearch,갤럭시 보상판매,https://allthatphone.github.io/galaxy-trade-in-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 samsung community·samsung.com·ytn·tilnote·newspim·gola4u 2·insight·lguplus·moyoplan Q&A
+2026-12-15 19:45,websearch,아이폰17e vs 아이폰17,https://allthatphone.github.io/iphone-17e-vs-iphone-17/,미노출,,웹검색 기준 · head_keyword · D+0 · 상위 9to5mac 2·itworld 2·techradar 2·wccftech·aol·macrumors·phonearena·appleinsider·tomsguide(영문 위주)
+2026-12-15 19:45,websearch,갤럭시 Z플립8 가격 출고가,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미노출,,웹검색 기준 · 모델명 가격 · D+41 · 상위 daum 2·inews24 2·삼성 뉴스룸 3·wikitree 3·mt·SBS Biz·wikidocs 2·pickle.plus
+2026-12-15 19:45,websearch-ai,아이폰17e와 아이폰17 차이 256GB 30만원 차이 120Hz 초광각 값어치 있나 어떤 사람이 17e 사도 되나,https://allthatphone.github.io/iphone-17e-vs-iphone-17/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 tomsguide·brunch·techradar 3·itworld 2·9to5mac 2·macrumors 2·gori.me·phonearena·esquirekorea
+2026-12-15 19:45,websearch-ai,갤럭시 Z플립8 256GB 출고가 얼마? 512GB 가격과 플립7 대비 가격 차이,https://allthatphone.github.io/galaxy-z-flip8-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+41 · 상위 wikitree·daum 4·inews24·quasarzone·segye 2·mt·wikidocs·SBS Biz·danawa 2·pickle.plus·newsis·asiae
+2026-12-15 19:45,gsc,(콘솔),(사이트),색인3,,GPT R-016 12/14 20:33~21:04(12/15 회차 전) · 보고서 색인3·미색인9(12/11 갱신) · 글별 URL검사 128주소 중 67 확인 — 색인1(FAQ)·미색인66(크롤링됨 미색인 9·알려지지 않은 URL 57)·61주소 일일 용량 초과로 미확인(12/15 11:51 추가 시도도 용량 초과 0건) · 사이트맵 4항목 가져올 수 없음·발견0 · 최근7일(12/06~12/12) 노출5·클릭0(쿼리 핸드폰 공동구매 노출1 / about 4·faq 1) · R-048 3편 색인 재요청 3/3 접수 · 출처 GPT
+2026-12-15 19:45,naver,(콘솔),(사이트),색인7,,GPT R-016 12/14 · 사이트 진단 색인7·수집제한0(12/12 갱신) · site: 검색 홈1+글6(같은 6편) · 로그인 상태 참고값 · 출처 GPT
+2026-12-15 19:45,bing,(콘솔),(사이트),색인48,,GPT R-016 12/14 · 128주소 색인48·발견미수집80·미발견0 · 12/12(45) 대비 새 색인 3: senior-phone-price-spec·skt-upgrade-guide·iphone-18-pro-vs-iphone-17-pro · 출처 GPT
