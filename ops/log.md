@@ -1007,3 +1007,11 @@ lane: head
 적용한 시험: T10은 longtail 칸 시험이라 해당 없음(이 글은 head compare — T10 판정 표본에 넣지 않음), 제목 기본 형식(T6 12/07 판정 — head_keyword 맨 앞), 성지 키워드 규칙(12/02 — 소제목 '성지에서 아이폰 에어·S25 엣지 견적 받을 때 확인할 칸'·FAQ 1개, 인증 시세표 안내), T9 시험 중 규칙(대조 성지 3편 링크 0)
 남은 항목: longtail todo 5(사용 가능 3 — 휴대폰 할부 p2·A37 vs S26 FE p2·A17 vs A37 p3; A57·아이폰16e 보류) · head todo 4(사용 가능 2 — 플립8 vs S26 p3·샤오미 18 프로맥스 vs S26 울트라 p3; 아이폰18·트라이폴드 보류 — 3개 미만이라 다음 head 실행 때 보충 필요) · upcoming 4 · IndexNow 대기 3(저녁 점검 몫) · S25 엣지 가격 글(galaxy-s25-edge-price-spec)의 '11/19 확인' 문구는 이번 실행에서 고치지 않음(관계없는 기존 글)
 다음 조치: 12/16 08:41 longtail 휴대폰 할부 또는 A37 vs S26 FE(p2) · 12/16(수) 19:41 upcoming(아이폰18e·폴드9·플립9 중) · head 대기열 보충(WebSearch로 최근 출시·인하 모델)
+
+## 2026-12-15 20:16 저녁 점검 (가격노트·GEO 채팅)
+업무명: 회사 PC 발행 확인 + IndexNow / 대상: iphone-air-vs-galaxy-s25-edge(PC) · iphone-17e-vs-iphone-17 · galaxy-trade-in-guide
+기준 자료시각: 2026-12-15 20:12~20:16 KST
+실제 변경내용: IndexNow 세 주소 제출(회사 PC 앱 브라우저) 뒤 ops/indexnow-pending.txt 비움. 글·설정 변경 없음.
+검증 결과: IndexNow 세 주소 모두 응답 200 · 12/15 새 글 3편 금지 표현 검색(최저가·공짜·좌표·1위·주소·매장명) 걸린 줄 없음
+회사 PC 19:41 발행: LAST_STATUS OK(19:57 build·check 통과, 19:58 게시, c789ec3) — 저녁 노출점검(c133003 19:43)과 겹치지 않음('waiting 656 seconds'), 5일 연속 OK
+남은 항목: ops/sheet-pending.csv 1줄(12/15 PC 글 — 다음 예약 몫) · 실구매가 시트 265행 이후 새 줄 없음
