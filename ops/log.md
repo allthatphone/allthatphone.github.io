@@ -994,3 +994,16 @@ lane: longtail
 IndexNow: 제출 실패 — api.indexnow.org 연결이 이 실행의 네트워크 설정에서 거부됨(403). ops/indexnow-pending.txt 2건 그대로(galaxy-trade-in-guide · iphone-17e-vs-iphone-17)
 우편함: R-016·R-038·R-048 J열 확인 기록 · 새 요청 없음(새 글 구글 색인 요청 중단 규칙 그대로) · R-049에 티스토리 /23 더함(GEO 전달함 H-079)
 실제 변경내용: ops/rank-log.csv 9줄 · 이 기록 · (시트) 노출점검 131행 F·J·K열, I열 2행, 2·3행
+
+## 2026-12-15 19:52 (자동 발행 — PC 프로그램 실행)
+업무명: 자동 발행 1편 / 대상 모델: 아이폰 에어 vs 갤럭시 S25 엣지(compare, head_keyword '아이폰 에어 vs 갤럭시 S25 엣지', vs 검색수 미확인 · 대표 모델 아이폰에어 32,330·S25 엣지 미확인) — 가격 차이 변화 3행(출시 9만 4,000원→29만 4,000원), 용량 5칸 가격 계단, 같은 것 7행, 갈리는 항목 11행, 할부 3행, 성지 견적 확인 칸 5행, 옆 선택지 4행, 조건별 결론 8행, FAQ 8
+lane: head
+선택 사유: 19:52 저녁(화요일) 실행 → head. 사용 가능 head todo 3개(에어 vs S25 엣지 p2 · 플립8 vs S26 p3 · 샤오미 18 프로맥스 vs S26 울트라 p3; 아이폰18·트라이폴드 보류) 중 priority 2 유일. 직전 발행(아이폰17e vs 아이폰17)과 모델 겹치지 않음
+기준 자료시각: 2026-12-15 19:55~20:10 KST(웹 열람 — 애플 대한민국 iPhone Air 구입하기(256GB 179만·512GB 209만·1TB 269만), 삼성닷컴 S25 엣지 자급제 페이지('상품 정보 확인만 가능'·가격 표시 없음), 삼성 영국 지원 S25 엣지 기능(QHD+ 3120×1440·동영상 재생 최대 24시간·3,900mAh·158.2×75.6×5.8mm·163g), 웹검색 S25 엣지 출고가 인하·단종 공식 발표 없음(2025-10 해외 매체의 S26 엣지 취소·재고 소진 보도뿐) / 사이트 확인값: S25 엣지 출고가 256GB 149만 6,000원(뉴스룸·SBS Biz)·512GB 174만 9,000원(헤럴드경제·뉴시스 2026-04-01), 에어 출시가 159만(뉴스룸·뉴시스), 에어 스펙(애플 사양 11/11), S26 플러스 160만 1,600원, S25 울트라 169만 8,400원, 아이폰17 145만 / content/deals.yml 12/14 — 두 모델 없음)
+실제 변경내용: content/posts/2026-12-15-iphone-air-vs-galaxy-s25-edge.md 추가(표 8·FAQ 8·본문 내부 링크 13) · keywords.csv 에어 vs S25 엣지 done·url·note · indexnow-pending.txt 1줄 · sheet-pending.csv 1줄
+사실 처리: S25 엣지는 삼성닷컴 구매 불가를 summary·FAQ·표에 명시(공식 단종 발표는 없음 — 판매처 재고로 안내) · 동영상 재생 27h vs 24h는 회사별 측정 조건이 달라 단정하지 않는다고 표기 · 칩 성능 숫자 비교 안 함 · S25 엣지 유심 구성은 GSMArena(해외 사양) 기준·국내판은 판매처 확인으로 spec_note 표기 · S25 엣지 밝기·상시표시, 에어 RAM은 비교에서 뺌 · 공동구매 금액 미기재(12/14 가격표에 두 모델 없음) · 매장 이름·'최저가·가장 싼' 0, brand_sentence 그대로
+계산: 24개월 계수 0.0442756 → 에어 1,790,000 월 79,253·이자 112,078 / 엣지 1,496,000 월 66,236·이자 93,669 · 차 월 13,017 · 36개월 계수 0.0303767 → 54,374·이자 167,475 / 45,443·이자 139,966 · 차 월 8,931 · 엣지 512 1,749,000 vs 에어 256 1,790,000 차 41,000 · 울트라 256 1,698,400 vs 엣지 512 차 50,600
+검증 결과: PC 프로그램 실행 — 빌드·검사는 run.ps1 · 자체 확인: 머리말 YAML 형식(같은 compare 최근 글 본뜸), slug 신규(기존 글과 겹침 없음), 본문 내부 링크 13개 대상(iphone-air-price-spec·galaxy-s25-edge-price-spec·iphone-air-vs-iphone-17·unlocked-iphone-activation·subsidy-vs-discount·group-buy-prices(빌드 페이지)·phone-seongji-guide·iphone-trade-in-guide·galaxy-trade-in-guide·galaxy-s26-plus-price-spec·iphone-17-price-spec·galaxy-unlocked-buy-guide·galaxy-s25-ultra-price-spec) 모두 존재 확인, 표 열 수 확인 · T9 대조 성지 3편 링크 0
+적용한 시험: T10은 longtail 칸 시험이라 해당 없음(이 글은 head compare — T10 판정 표본에 넣지 않음), 제목 기본 형식(T6 12/07 판정 — head_keyword 맨 앞), 성지 키워드 규칙(12/02 — 소제목 '성지에서 아이폰 에어·S25 엣지 견적 받을 때 확인할 칸'·FAQ 1개, 인증 시세표 안내), T9 시험 중 규칙(대조 성지 3편 링크 0)
+남은 항목: longtail todo 5(사용 가능 3 — 휴대폰 할부 p2·A37 vs S26 FE p2·A17 vs A37 p3; A57·아이폰16e 보류) · head todo 4(사용 가능 2 — 플립8 vs S26 p3·샤오미 18 프로맥스 vs S26 울트라 p3; 아이폰18·트라이폴드 보류 — 3개 미만이라 다음 head 실행 때 보충 필요) · upcoming 4 · IndexNow 대기 3(저녁 점검 몫) · S25 엣지 가격 글(galaxy-s25-edge-price-spec)의 '11/19 확인' 문구는 이번 실행에서 고치지 않음(관계없는 기존 글)
+다음 조치: 12/16 08:41 longtail 휴대폰 할부 또는 A37 vs S26 FE(p2) · 12/16(수) 19:41 upcoming(아이폰18e·폴드9·플립9 중) · head 대기열 보충(WebSearch로 최근 출시·인하 모델)
