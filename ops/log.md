@@ -1045,3 +1045,10 @@ lane: longtail
 남은 항목: longtail todo 5(사용 가능 3 — A17 vs A37 p3·S25 FE vs S26 FE p3·S24 vs S25 p3; A57·아이폰16e 보류) · head todo 5(사용 가능 3) · upcoming 4 · IndexNow 대기 2(저녁 점검 몫)
 다음 조치: 12/16(수) 19:41 upcoming(아이폰18e·폴드9·플립9 중) · 12/17 08:41 A17 vs A37(T10 compare 3편째)
 시트 기록: 「가격노트 노출점검」 274행 새 글(푸시 완료 13:51)·2행 요약·3행 최종 반영 13:53 · 「가격노트 키워드」 769행 I(채택(대표))·J(발행 12/16 + 주소) · GPT요청 새 행 없음 · main 게시 0485e22
+
+## 2026-12-16 19:45 (저녁 일일 노출점검)
+웹검색 기준: site:allthatphone.github.io 0건(133편 게시) · head_keyword '갤럭시 A37 vs 갤럭시 S26 FE'·'휴대폰 할부'·'아이폰 듀오 가격 출고가' 모두 미노출 · AI 인용 점검 2문항(휴대폰 할부 글·아이폰 듀오 글) 미인용
+콘솔(GPT R-016 12/15 20:30~20:45 값, 12/16 회차 전): 구글 색인 3·미색인 9, 글별 URL검사 용량 초과로 131주소 미확인, 사이트맵 4항목 가져올 수 없음, 7일 노출 6·클릭 0 · 네이버 7(site: 홈1+글6) · Bing 51/131(+3: galaxy-s24-price-spec·selective-discount-apply-guide·galaxy-s26-ultra-vs-galaxy-s25-ultra) → LEARNING 4절 3줄
+파일 점검(main): robots.txt 사이트맵 줄·Daum 줄 그대로, sitemap.xml 137주소(오늘 글 2편 포함)·sitemap.txt·sitemap_index.xml, canonical·확인 태그 정상 — 고친 것 없음
+IndexNow: api.indexnow.org 연결 거부(프록시 403) — 대기 2건 그대로(galaxy-a37-vs-galaxy-s26-fe·phone-installment-guide), ops/indexnow-pending.txt 유지
+GPT 우편함: 새 요청 없음(새 글 네이버 수집·구글 색인 요청 안 함 — 노출점검 4행 규칙), R-016 J열 12/16 확인 기록
