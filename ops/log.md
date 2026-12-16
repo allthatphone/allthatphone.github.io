@@ -1064,3 +1064,11 @@ lane: upcoming
 적용한 시험: 해당 시험 없음(T10은 longtail 칸만, T9는 Bing 색인 글 수정 때만 — 이번 새 글은 대조 성지 3편 링크 0으로 규칙 지킴) · 제목 기본 형식(T6 12/07 판정)·출시 예정 글 규칙(11/30) 적용
 남은 항목: GPT에 사전예약 기록 요청 필요: 아이폰17e(아이폰18e 글의 '직전 모델 사전예약 때 올댓폰 조건' 표용) · upcoming todo 3(폴드9·플립9·아이폰19) · longtail todo 5(사용 가능 3) · head todo 5(사용 가능 3) · IndexNow 대기 3 · sheet-pending 1줄
 다음 조치: 12/17 08:41 longtail A17 vs A37(T10 compare 3편째) · 애플 18e 발표·국내 출고가 발표 때 같은 주소 갱신 · 12/23(수) 19:41 upcoming(플립9·폴드9·아이폰19 중)
+
+## 2026-12-16 20:11 저녁 점검 (가격노트·GEO 채팅)
+업무명: 회사 PC 발행 확인 + IndexNow / 대상: iphone-18e-release-date(PC, upcoming) · phone-installment-guide · galaxy-a37-vs-galaxy-s26-fe
+기준 자료시각: 2026-12-16 20:11~20:11 KST
+실제 변경내용: IndexNow 세 주소 제출(회사 PC 앱 브라우저) 뒤 ops/indexnow-pending.txt 비움. 글·설정 변경 없음.
+검증 결과: IndexNow 세 주소 모두 응답 200 · 12/16 새 글 3편 금지 표현 검색 — 걸린 줄은 할부 글의 인용 기사 제목·'주의할 문구' 설명과 18e 글의 '발표하지 않았다' 문장뿐(문제 아님) · 18e 글은 출시일·가격을 '공식 발표 없음·비공식 보도'로만 적고 추정액 없음
+회사 PC 19:41 발행: LAST_STATUS OK(19:55 build·check 통과·게시, 5f246e6) — 저녁 노출점검(4ab6f42 19:40)과 겹치지 않음('waiting 656 seconds'), 6일 연속 OK
+남은 항목: ops/sheet-pending.csv 1줄(12/16 PC 글 — 다음 예약 몫) · 실구매가 시트 265행 이후 새 줄 없음
