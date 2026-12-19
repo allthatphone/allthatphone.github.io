@@ -1217,3 +1217,11 @@ lane: head
 적용한 시험: 제목 기본 형식(T6 12/07 판정), 성지 키워드 규칙(12/02 — 소제목 '성지에서 S26 플러스·아이폰17 견적 받을 때 확인할 칸'·FAQ 1개, 인증 시세표 안내), T9 시험 중 규칙(대조 성지 3편 링크 0), T10 대상 외(head lane — 판정 표본 아님)
 남은 항목: head todo 5(사용 가능 3 — 샤오미 18 프로맥스 vs S26 울트라·에어 vs S26 플러스·S26 플러스 vs S26 울트라(새 보충), 모두 p3; 아이폰18·트라이폴드 보류) · longtail todo 5(사용 가능 3) · upcoming 3 · IndexNow 대기(저녁 점검 몫) · sheet-pending 1줄
 다음 조치: 12/20 08:41 longtail S24 FE vs A37 · 12/20 19:41 head(에어 vs S26 플러스는 오늘 S26 플러스와 연달아 — 샤오미 vs S26 울트라 또는 S26 플러스 vs 울트라 중 직전과 겹치지 않는 쪽) · 12/21 주간 T9 판정 · 12/23(수) 19:41 upcoming
+
+## 2026-12-19 20:12 저녁 점검 (가격노트·GEO 채팅, 주말)
+업무명: 회사 PC 발행 확인 + IndexNow + 전달함 답 / 대상: galaxy-s26-plus-vs-iphone-17(PC, head) · iphone-15-vs-iphone-16 · galaxy-s24-ultra-vs-galaxy-s25-ultra
+기준 자료시각: 2026-12-19 20:11~20:12 KST
+실제 변경내용: IndexNow 세 주소 제출(회사 PC 앱 브라우저) 뒤 ops/indexnow-pending.txt 비움 · 전달함 H-085(97행) 답·'완료' · 우편함 R-052(58행) '할 일'에 티스토리 /27 더함. 글·설정 변경 없음.
+검증 결과: IndexNow 세 주소 모두 응답 200 · 12/19 새 글 3편 금지 표현 검색(최저가·공짜·좌표·1위·주소·매장명) 걸린 줄 없음
+회사 PC 19:41 발행: LAST_STATUS OK(19:55 build·check 통과, 19:56 게시, 03db6a5) — 주말에도 대기 구간 그대로('waiting 656 seconds'), 9일 연속 OK
+남은 항목: ops/sheet-pending.csv 1줄(12/19 PC 글 — 월요일 예약 몫) · 실구매가 시트 265행 이후 새 줄 없음
