@@ -2,7 +2,7 @@
 title: 갤럭시Z폴드7 가격·출고가·스펙 — 256GB 237만 9,300원, 4월 인상 후 512GB 263만 2,300원·1TB 312만 7,300원
 slug: galaxy-z-fold7-price-spec
 date: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-21
 model: 갤럭시 Z폴드7
 brand: 삼성
 keyword: 갤럭시 Z폴드7 가격
@@ -52,6 +52,8 @@ faq:
     a: 지원하지 않습니다. 폴드6까지 되던 S펜 지원이 폴드7에서 빠졌습니다. 펜 필기가 꼭 필요하면 S펜이 들어간 갤럭시 S26 울트라를 함께 비교해 보세요.
   - q: 지금 폴드7을 사도 업데이트를 오래 받을 수 있나요?
     a: 삼성은 폴드7에 OS 업데이트 7회와 보안 업데이트 7년을 약속했습니다. 출시가 2025년 7월이라 2026년 11월에 사도 보안 업데이트 기간이 5년 넘게 남습니다.
+  - q: 폴드7도 성지에서 사면 더 싼가요?
+    a: 출시 1년이 지난 모델이라 판매점 추가지원금이 붙는 경우가 있지만, 매장·날짜·통신사·가입 유형마다 달라 '성지라서 항상 싸다'고 말할 수는 없습니다. 견적을 받을 때는 256GB 출고가 237만 9,300원(4월 인상 후)을 기준으로 할부원금이 얼마나 내려갔는지, 그 대신 붙는 요금제 유지 기간·부가서비스 조건이 무엇인지 함께 적어 비교하세요. 올댓폰 입점 매장(성지) 시세는 올댓폰 카페 인증 시세표에서 확인할 수 있습니다.
 sources:
   - title: 뉴시스 — 갤폴드7 15일 사전 판매…237.9만원부터(용량별 출고가·색상·두께·무게)
     url: https://mobile.newsis.com/view/NISX20250709_0003245444
@@ -152,3 +154,13 @@ S펜 모델 가격은 [갤럭시 S26 울트라 가격](https://allthatphone.gith
 - **색상 재고:** 1TB는 블루 섀도우·제트 블랙 두 가지뿐이고, 민트는 삼성닷컴·삼성 강남 전용 자급제였습니다. 출시 1년이 지나 색상·용량별 재고는 판매처마다 다릅니다.
 - **자급제 vs 통신사:** 자급제로 사면 선택약정 25%를 받을 수 있습니다. 삼성닷컴·온라인몰 비교는 [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/)을 참고하세요.
 - **사전판매 혜택은 끝났습니다:** 출시 때 256GB→512GB 무상 업그레이드는 2025년 7월 사전 구매 혜택이었습니다. 지금은 용량별 출고가 그대로 비교해야 합니다.
+
+## 폴드7 고를 때 함께 보면 좋은 글
+
+| 궁금한 것 | 글 |
+|---|---|
+| 신작과 용량별로 나란히 비교 | [폴드8 vs 폴드7 가격·스펙 비교](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-fold7/) |
+| 신작 폴드8 출고가 | [갤럭시Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) · [폴드8 울트라 가격](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/) |
+| 같은 세대 플립 가격 | [갤럭시Z플립7 가격](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) |
+| 지원금과 선택약정 중 무엇이 나은지 | [갤럭시 공시지원금으로 싸게 사는 방법](https://allthatphone.github.io/galaxy-buy-cheap-guide/) |
+| 할부 이자 계산 | [휴대폰 할부](https://allthatphone.github.io/phone-installment-guide/) |

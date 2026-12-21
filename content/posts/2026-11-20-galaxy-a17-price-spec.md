@@ -2,7 +2,7 @@
 title: 갤럭시A17 가격·출고가·스펙 — LTE 31만 9,000원, A16 LTE와 같은 값에 초광각·OIS 추가
 slug: galaxy-a17-price-spec
 date: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-21
 model: 갤럭시 A17 LTE
 brand: 삼성
 keyword: 갤럭시 A17 가격
@@ -49,6 +49,8 @@ faq:
     a: 2026년 11월 2일 보도(뉴스토마토) 기준 KT는 3G 가입 중단과 함께 LTE 전환용 지정 단말로 클래식폴더·갤럭시 A17·모토로라 G77을 안내했습니다. 지정 단말의 구체적 지원 금액·조건은 KT 고객센터에서 회선별로 확인해야 하며, 2G·3G폰 개통 제한 전반은 2G폰 개통 글에 정리했습니다.
   - q: 갤럭시 A17 키즈폰은 일반 모델과 뭐가 다른가요?
     a: 통신 3사 최신 키즈폰(ZEM폰 포켓피스·폼폼푸린 키즈폰·무너 키즈폰2)은 모두 갤럭시 A17 LTE를 바탕으로 캐릭터 테마와 보호 앱을 더한 제품이라 34만 9,800원~36만 9,500원으로 일반 모델보다 3만~5만원 비쌉니다. 보호 앱 없이 Family Link로 직접 관리할 수 있으면 일반 모델이 더 쌉니다.
+  - q: 갤럭시 A17도 성지에서 사면 더 싼가요?
+    a: 출고가가 31만 9,000원으로 낮은 모델이라 공시지원금·추가지원금이 붙으면 할부원금이 크게 내려가는 경우가 있지만, 그 대신 일정 기간 높은 요금제를 유지하는 조건이 붙기도 합니다. 부모님·자녀 폰처럼 요금제를 낮게 쓸 예정이면 '할부원금 + 유지 기간 요금' 총액으로 비교하세요. 올댓폰 입점 매장(성지) 시세는 올댓폰 카페 인증 시세표에서 확인할 수 있습니다.
 sources:
   - title: 삼성전자 뉴스룸 — 삼성전자, AI 탑재한 실속형 스마트폰 '갤럭시 A17 LTE' 국내 출시
     url: https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%ed%83%91%ec%9e%ac%ed%95%9c-%ec%8b%a4%ec%86%8d%ed%98%95-%ec%8a%a4%eb%a7%88%ed%8a%b8%ed%8f%b0-%ea%b0%a4%eb%9f%ad%ec%8b%9c-a17-lte-%ea%b5%ad%eb%82%b4
@@ -162,3 +164,12 @@ sources:
 ## 실제 구매가는 어떻게 확인하나
 
 출고가 31만 9,000원은 정가이고, 통신사 지원금·카드 할인·공동구매 조건이 붙으면 실제로 내는 돈은 달라집니다. 현재 진행 중인 조건은 아래 올댓폰 카페 공동구매 안내에서 확인하고, 출고가와 비교해 얼마나 내려가는지 따져 보세요. 다른 저가폰과 함께 보려면 [스마트폰 추천(가격대별)](https://allthatphone.github.io/phone-by-budget/) 글을 참고하세요.
+
+## 갤럭시 A17 살 때 함께 보면 좋은 글
+
+| 궁금한 것 | 글 |
+|---|---|
+| 한 단계 위 모델과 비교 | [갤럭시 A17 vs A37 비교](https://allthatphone.github.io/galaxy-a17-vs-galaxy-a37/) · [갤럭시A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) |
+| 부모님 폰으로 살 때 | [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/) |
+| 학생·자녀 폰으로 살 때 | [학생폰 가격](https://allthatphone.github.io/student-phone-price-spec/) · [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) |
+| 싼 폰끼리 순위 | [스마트폰 가성비 순위](https://allthatphone.github.io/value-phone-guide/) |

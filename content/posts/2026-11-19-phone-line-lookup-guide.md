@@ -2,7 +2,7 @@
 title: 휴대폰개통조회 방법 — 엠세이퍼로 내 명의 회선 확인, 11월 20일부터 가입제한 기본 적용·해지 순서
 slug: phone-line-lookup-guide
 date: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-21
 model: 내 명의 휴대폰 개통 조회(엠세이퍼)
 brand: 개통 가이드
 keyword: 휴대폰 개통 조회 방법
@@ -25,6 +25,8 @@ faq:
     a: 안 됩니다. 가입제한이 걸린 상태에서는 신규가입·번호이동·명의변경이 막히므로 먼저 해지하고 개통한 뒤, 명의도용 예방을 위해 다시 신청하는 순서로 하세요. 11월 20일부터는 한 통신사에서 건 제한이 모든 통신사에 적용돼 통신사를 골라 일부만 푸는 방식은 없어집니다.
   - q: 내가 신청한 개통이 끝났는지는 어디서 보나요?
     a: 그건 엠세이퍼가 아니라 개통을 신청한 곳에서 봅니다. 통신사 공식 온라인몰은 주문·배송 조회 화면, 매장 개통은 판매처 안내 문자와 통신사 앱의 가입 정보에서 확인합니다. 엠세이퍼에서 보는 것은 '내 명의로 가입된 서비스 목록'입니다.
+  - q: 성지에서 개통한 뒤에도 개통 조회를 해 봐야 하나요?
+    a: 네. 성지 등 판매점에서 개통했다면 며칠 뒤 엠세이퍼 가입사실현황조회로 내 명의 회선 수가 안내받은 대로인지 확인하는 것이 좋습니다. 신분증을 맡기거나 여러 회선을 한꺼번에 개통한 경우 모르는 회선·부가서비스가 붙지 않았는지, 계약서의 할부원금·요금제와 첫 청구서가 맞는지도 함께 봅니다. 문제가 있으면 바로 통신사 고객센터와 판매점에 알리고, 명의도용이 의심되면 이 글의 '모르는 회선이 나왔을 때' 순서를 따르세요.
 sources:
   - title: 한국정보통신진흥협회 엠세이퍼 공지 — 가입제한서비스 기본 제공 시행 안내(11월 20일 시행, 이동통신 3사·알뜰폰, 신규가입·번호이동·명의변경, 개통 단계 거부 가능, 전 통신사 일괄 적용, 기존 가입자 미적용, 신청·해지 채널·09~22시, 본인만 해지)
     url: https://msafer.or.kr/notice/detail.do?serial=1245
@@ -135,3 +137,13 @@ sources:
 | 공기계를 사서 내 유심만 옮긴다 | 회선이 새로 생기지 않으면 조회 결과도 그대로. 절차는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/) |
 
 개통을 앞두고 단말을 고르는 중이라면 가격부터 비교하세요. 보급형은 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/), 아이폰은 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)에 출고가를 정리해 두었고, 출고가보다 낮게 사는 경로는 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)과 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에서 비교했습니다.
+
+## 개통 전후로 함께 보면 좋은 글
+
+| 궁금한 것 | 글 |
+|---|---|
+| 새 번호 개통 조건 | [휴대폰 신규개통 방법](https://allthatphone.github.io/phone-new-line-guide/) |
+| 번호이동 절차 | [SKT 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/) |
+| 개통 준비물·본인확인 | [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) |
+| 자녀 명의 개통 | [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/) |
+| 한 대 더 개통할 때 | [세컨폰 추천](https://allthatphone.github.io/second-phone/) |
