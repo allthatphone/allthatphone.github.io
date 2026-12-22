@@ -45,7 +45,7 @@ sources:
 
 **한 줄 결론:** LG번호이동은 **LG U+ 매장 또는 U+공식온라인스토어**에서 신청하고, 지금 쓰는 SKT·KT의 **미납 요금을 모두 낸 상태**여야 하며, 기기변경과 달리 **새 유심이 필요**합니다. 온라인으로 받은 폰은 **1644-7009**에 전화하면 개통됩니다(LG유플러스 FAQ, 2026년 11월 26일 확인).
 
-이 글은 SK텔레콤·KT에서 LG U+로 옮겨 오는 분, 그리고 반대로 LG U+를 떠나 다른 통신사로 가는 분을 위한 절차입니다. LG U+를 계속 쓰면서 폰만 바꾸는 경우는 [LGU+기기변경 방법](https://allthatphone.github.io/lguplus-upgrade-guide/)이 맞고, 다른 통신사로 가는 절차는 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/), [KT번호이동 방법](https://allthatphone.github.io/kt-mnp-guide/)에 정리했습니다. 이 글로 3사 번호이동 가이드가 모두 채워졌습니다.
+이 글은 SK텔레콤·KT에서 LG U+로 옮겨 오는 분, 그리고 반대로 LG U+를 떠나 다른 통신사로 가는 분을 위한 절차입니다. LG U+를 계속 쓰면서 폰만 바꾸는 경우는 [LGU+기기변경 방법](https://note.allthatphone.com/lguplus-upgrade-guide/)이 맞고, 다른 통신사로 가는 절차는 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/), [KT번호이동 방법](https://note.allthatphone.com/kt-mnp-guide/)에 정리했습니다. 이 글로 3사 번호이동 가이드가 모두 채워졌습니다.
 
 ## LG번호이동 신청 창구 — 매장 vs U+공식온라인스토어
 
@@ -72,7 +72,7 @@ LG유플러스 FAQ와 통신 3사 공통 번호이동 절차(사전동의)를 �
 | 5. 정산·개통 | SKT·KT 사용 요금 정산 뒤 LG U+ 개통 | LG U+ | 온라인 주문은 폰 받은 뒤 1644-7009 전화 |
 | 6. 유심 장착·확인 | 새 유심(또는 eSIM)으로 통화·문자·데이터 확인 | 나 | 쓰던 유심은 번호이동에 쓸 수 없음 |
 
-추가 본인확인은 안면인증·모바일 신분증·개통 당일 발급한 주민등록초본 중 하나입니다(SBS Biz·뉴시스 보도, 기기변경은 대상 아님). 자세한 흐름은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+추가 본인확인은 안면인증·모바일 신분증·개통 당일 발급한 주민등록초본 중 하나입니다(SBS Biz·뉴시스 보도, 기기변경은 대상 아님). 자세한 흐름은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 있습니다.
 
 ## 어디서 오느냐에 따라 — SKT에서 LG로 vs KT에서 LG로
 
@@ -95,11 +95,11 @@ ARS 번호는 SK텔레콤 T world 번호이동 안내에 적힌 값입니다. �
 |---|---|---|
 | 명의자 본인 | 명의자 신분증 | 같음(기변은 단말기도 지참) |
 | 대리인 | 명의자 위임장(인감날인), 인감증명서, 대리인 신분증 | 기변은 대리인·명의자 신분증 + 단말기 — 인감 서류 없음 |
-| 미성년자 명의 | 법정대리인 동의 서류 추가(세부 목록 매장 확인) | 기변 미성년자 서류는 [기기변경 글](https://allthatphone.github.io/lguplus-upgrade-guide/) 표 참고 |
+| 미성년자 명의 | 법정대리인 동의 서류 추가(세부 목록 매장 확인) | 기변 미성년자 서류는 [기기변경 글](https://note.allthatphone.com/lguplus-upgrade-guide/) 표 참고 |
 | 공통 | 2026년 7월부터 추가 본인확인 1가지 | 기변은 추가 확인 대상 아님 |
 | 보유 폰으로 가입 | 매장에 그 폰을 반드시 가져감 | 같음 |
 
-번호이동 대리인 서류는 인감증명서가 들어가 **기변보다 한 단계 까다롭습니다**. 부모님 번호이동을 자녀가 대신 하는 경우가 많은데, 인감증명서는 주민센터에서 본인이나 위임받은 사람이 떼야 하므로 매장 가기 전에 준비해 두세요. 자녀 명의 번호이동은 법정대리인 서류가 더 붙어 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/) 흐름을 먼저 확인하는 편이 빠릅니다.
+번호이동 대리인 서류는 인감증명서가 들어가 **기변보다 한 단계 까다롭습니다**. 부모님 번호이동을 자녀가 대신 하는 경우가 많은데, 인감증명서는 주민센터에서 본인이나 위임받은 사람이 떼야 하므로 매장 가기 전에 준비해 두세요. 자녀 명의 번호이동은 법정대리인 서류가 더 붙어 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/) 흐름을 먼저 확인하는 편이 빠릅니다.
 
 ## LG번호이동이 안 되는 경우 — 7가지
 
@@ -127,7 +127,7 @@ ARS 번호는 SK텔레콤 T world 번호이동 안내에 적힌 값입니다. �
 | LG U+ | 새 유심(또는 eSIM) | LG U+ 비용은 공식 화면 미확인 |
 | LG U+ | 새 폰 할부금 + 요금제 | 할부 이자는 통신사 할부 조건에 따름 |
 
-번호이동 수수료 800원은 SK텔레콤 안내에 적힌 값이고, LG U+ 화면에서는 같은 항목을 확인하지 못했습니다. 위약금 계산은 [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/), 지원금과 25% 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 같은 요금제로 비교할 수 있습니다.
+번호이동 수수료 800원은 SK텔레콤 안내에 적힌 값이고, LG U+ 화면에서는 같은 항목을 확인하지 못했습니다. 위약금 계산은 [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/), 지원금과 25% 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 같은 요금제로 비교할 수 있습니다.
 
 ## 반대로 LG U+에서 나갈 때 — 유플러스 번호이동(타사로)
 
@@ -137,7 +137,7 @@ ARS 번호는 SK텔레콤 T world 번호이동 안내에 적힌 값입니다. �
 |---|---|---|
 | 위약금·할인반환금 금액 확인 | 114(U+ 폰에서 무료)·1544-0010·매장 | U+one 앱 조회 메뉴 이름은 공식 화면 미확인 |
 | 결합할인 확인 | 114·매장 | 인터넷·가족 결합이 깨지면 남은 가족 요금이 오를 수 있음 |
-| 신청 | SKT·KT 매장·공식몰 | [SKT번호이동](https://allthatphone.github.io/carrier-mnp-guide/), [KT번호이동](https://allthatphone.github.io/kt-mnp-guide/) |
+| 신청 | SKT·KT 매장·공식몰 | [SKT번호이동](https://note.allthatphone.com/carrier-mnp-guide/), [KT번호이동](https://note.allthatphone.com/kt-mnp-guide/) |
 | 사전동의 | LG U+ 문자 링크 또는 ARS 1544-3553 | 동의해야 개통 진행 |
 | 마지막 요금 | LG U+가 해지일까지 정산해 청구 | 남은 할부금은 완납 또는 계속 분납 |
 
@@ -175,8 +175,8 @@ LG유플러스 공식 화면(2026년 11월 26일 받아 적기)에서 찾지 못
 | 집에서 받고 싶다 | U+공식온라인스토어 주문 → 수령 후 1644-7009 |
 | 지금 통신사 요금이 밀려 있다 | 미납부터 납부 — 정리 전에는 신청 불가 |
 | 부모님 번호를 대신 옮겨 드린다 | 인감 위임장 + 인감증명서 + 내 신분증 |
-| 자급제폰을 이미 샀다 | 매장에 그 폰을 들고 가서 번호이동 + 새 유심, 이후 [요금할인 신청](https://allthatphone.github.io/selective-discount-apply-guide/) |
+| 자급제폰을 이미 샀다 | 매장에 그 폰을 들고 가서 번호이동 + 새 유심, 이후 [요금할인 신청](https://note.allthatphone.com/selective-discount-apply-guide/) |
 | LG U+를 떠나 다른 통신사로 간다 | 114로 위약금 확인 → 옮길 통신사에서 신청 → 1544-3553 사전동의 |
-| 옮길지 말지부터 고민이다 | [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/), [통신사 이동 혜택](https://allthatphone.github.io/carrier-switch-benefits-guide/) |
+| 옮길지 말지부터 고민이다 | [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/), [통신사 이동 혜택](https://note.allthatphone.com/carrier-switch-benefits-guide/) |
 
-옮겨 가면서 바꿀 모델이 정해지지 않았다면 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/), [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [갤럭시 Z 플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/), [갤럭시A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/)에서 출고가부터 확인하세요. 번호이동 지원금은 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)으로 같은 요금제 기준 숫자를 먼저 보면 매장 견적을 비교하기 쉽습니다.
+옮겨 가면서 바꿀 모델이 정해지지 않았다면 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/), [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [갤럭시 Z 플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/), [갤럭시A17 가격](https://note.allthatphone.com/galaxy-a17-price-spec/)에서 출고가부터 확인하세요. 번호이동 지원금은 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)으로 같은 요금제 기준 숫자를 먼저 보면 매장 견적을 비교하기 쉽습니다.

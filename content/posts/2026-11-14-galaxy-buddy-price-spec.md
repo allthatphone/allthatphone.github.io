@@ -136,7 +136,7 @@ sources:
 | 갤럭시 점프5 | KT | 2026년 7월 3일 | 54만 5,600원 | +1만 7,600원 |
 | 갤럭시 A17 LTE (자급제) | 통신사 무관 | 2025년 11월 | 31만 9,000원 | -20만 9,000원 |
 
-버디5는 세 통신사 전용폰 가운데 가운데 가격입니다. 버디5와 자급제 A17 LTE는 같은 A17 계열이지만 **5G 여부에서 20만 9,000원 차이**가 납니다. LTE 요금제로 충분하다면 통신사를 묶지 않는 A17 LTE가 싸고, LG U+ 5G 요금제를 계속 쓸 계획이면 버디5가 맞습니다. 와이드9의 세대별 가격은 [갤럭시와이드 가격](https://allthatphone.github.io/galaxy-wide-price-spec/), 통신사 전용판과 일반판 A 시리즈의 이름 대응은 [갤럭시A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/) 글에 정리했습니다.
+버디5는 세 통신사 전용폰 가운데 가운데 가격입니다. 버디5와 자급제 A17 LTE는 같은 A17 계열이지만 **5G 여부에서 20만 9,000원 차이**가 납니다. LTE 요금제로 충분하다면 통신사를 묶지 않는 A17 LTE가 싸고, LG U+ 5G 요금제를 계속 쓸 계획이면 버디5가 맞습니다. 와이드9의 세대별 가격은 [갤럭시와이드 가격](https://note.allthatphone.com/galaxy-wide-price-spec/), 통신사 전용판과 일반판 A 시리즈의 이름 대응은 [갤럭시A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/) 글에 정리했습니다.
 
 ## LG U+ 전용폰 사는 순서 — 버디를 살 때만 따로 확인할 것
 
@@ -148,7 +148,7 @@ sources:
 | ④ 약정·위약 조건 확인 | 지원금 약정 기간, 요금제 유지 기간 | 중도 해지 시 지원금 반환 기준 |
 | ⑤ 개통 | 온라인은 택배 수령 후 개통, 매장은 현장 개통 | 2026년 7월부터 개통 때 추가 본인확인 절차가 있음 |
 
-번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)에서, 지원금과 선택약정 계산은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 따로 다뤘습니다. 개통 당일 준비물은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) 글을 보세요.
+번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)에서, 지원금과 선택약정 계산은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 따로 다뤘습니다. 개통 당일 준비물은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) 글을 보세요.
 
 ## 할부 기준 월 납부 — 버디5와 39만원대 버디
 
@@ -171,4 +171,4 @@ sources:
 | 초등 저학년 자녀 첫 폰 | LG U+ 무너 키즈폰2 | 36만 9,500원, A17 LTE 기반 보호 기능 |
 | 통신사 이동 계획 / 자급제 필요 | 갤럭시 A17 LTE | 31만 9,000원, 통신 3사 어디서나 |
 
-부모님폰으로 버디5와 와이드9·점프5를 함께 비교한 내용은 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)에, 통신 3사 키즈폰 가격은 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)에 있습니다.
+부모님폰으로 버디5와 와이드9·점프5를 함께 비교한 내용은 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)에, 통신 3사 키즈폰 가격은 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)에 있습니다.

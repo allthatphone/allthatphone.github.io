@@ -129,7 +129,7 @@ sources:
 | KT | 출시 통신사에 없음 → SKT·LG U+로 번호이동하거나, 공기계로 사서 KT 유심 사용 가능 여부를 판매처에 먼저 확인 | 통신 3사 출시라 KT 판매분 재고를 찾으면 됨 | 번호이동 시 기존 약정 위약금 |
 | 알뜰폰 | 공기계로 산 뒤 쓰는 알뜰폰 망(SKT·KT·LG U+)과 맞는지 확인 | 같음 | 알뜰폰은 단말 지원금이 거의 없어 단말값을 그대로 냄 |
 
-통신사 전용으로 나온 휴대폰은 다른 통신사 유심에서 일부 기능이 다르게 동작할 수 있어, **KT·알뜰폰에서 쓸 계획이면 '어느 통신사 판매분인지'와 '내 유심으로 개통 확인됐는지'를 사기 전에 꼭 물어보는 것**이 안전합니다. 번호이동과 기기변경 중 어느 쪽이 나은지는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/), 공기계 개통 순서는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 정리했습니다.
+통신사 전용으로 나온 휴대폰은 다른 통신사 유심에서 일부 기능이 다르게 동작할 수 있어, **KT·알뜰폰에서 쓸 계획이면 '어느 통신사 판매분인지'와 '내 유심으로 개통 확인됐는지'를 사기 전에 꼭 물어보는 것**이 안전합니다. 번호이동과 기기변경 중 어느 쪽이 나은지는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/), 공기계 개통 순서는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 정리했습니다.
 
 ## 출고가 23만 7,600원, 할부로 사면 한 달 얼마?
 
@@ -154,7 +154,7 @@ sources:
 | 위치 확인이 필요한 초등학생 | 통신사 키즈폰 | 보호자 앱·위치 조회는 키즈 전용폰 쪽이 갖춰져 있음 |
 | 카톡·사진·영상통화를 자주 하는 부모님 | 스마트폰형 효도폰 | 폴더폰 작은 화면보다 갤럭시 A17 LTE(31만 9,000원) 같은 바형이 편함 |
 
-다른 회사 폴더폰(폴더 에이원·LG 폴더2·갤럭시 폴더2)까지 출고가를 나란히 보려면 [폴더폰 가격 2026](https://allthatphone.github.io/folder-phone-price-spec/)을, 스마트폰형까지 넣어 부모님 폰을 고르려면 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)을 참고하세요. 수험생용은 [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/), 아이용은 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/), 업무용 두 번째 폰은 [세컨폰 추천](https://allthatphone.github.io/second-phone/)에 따로 정리했습니다.
+다른 회사 폴더폰(폴더 에이원·LG 폴더2·갤럭시 폴더2)까지 출고가를 나란히 보려면 [폴더폰 가격 2026](https://note.allthatphone.com/folder-phone-price-spec/)을, 스마트폰형까지 넣어 부모님 폰을 고르려면 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)을 참고하세요. 수험생용은 [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/), 아이용은 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/), 업무용 두 번째 폰은 [세컨폰 추천](https://note.allthatphone.com/second-phone/)에 따로 정리했습니다.
 
 ## 마이브 폴더폰 사기 전 체크 5가지
 

@@ -84,7 +84,7 @@ sources:
 
 **한 줄 결론: '스마트폰 가성비'를 출고가 ÷ 보안 업데이트 약속 연수로 재면 갤럭시 A17 LTE가 1년당 5만 3,167원으로 가장 싸고, 5G·방수까지 원하면 갤럭시 A37(1년당 9만 9,733원), 망원 카메라와 플래그십급 칩까지 원하면 갤럭시 S26 FE(1년당 14만 9,286원)가 각 구간의 답입니다.** 숫자 세 개만 기억하면 됩니다 — 31만 9,000원, 59만 8,400원, 104만 5,000원.
 
-"가성비"는 싼 폰이라는 뜻이 아니라 **낸 돈에 비해 얼마나 오래, 얼마나 잘 쓰느냐**입니다. 그래서 이 글은 가격대별 추천([스마트폰 추천 — 가격대별 출고가](https://allthatphone.github.io/phone-by-budget/))이나 싸게 사는 경로([휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/))와 달리, 두 가지 잣대로만 줄을 세웠습니다.
+"가성비"는 싼 폰이라는 뜻이 아니라 **낸 돈에 비해 얼마나 오래, 얼마나 잘 쓰느냐**입니다. 그래서 이 글은 가격대별 추천([스마트폰 추천 — 가격대별 출고가](https://note.allthatphone.com/phone-by-budget/))이나 싸게 사는 경로([휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/))와 달리, 두 가지 잣대로만 줄을 세웠습니다.
 
 1. **업데이트 1년당 비용** — 출고가를 제조사가 공식 발표한 보안 업데이트 연수로 나눈 값
 2. **한 단계 올라갈 때 추가 금액과, 그 돈으로 생기는 기능** — 더 낼 가치가 있는지 판단용
@@ -93,14 +93,14 @@ sources:
 
 | 순위 | 모델 (시작 용량) | 출고가 | 보안 업데이트 약속 | 1년당 비용 | 월로 환산 |
 |---|---|---|---|---|---|
-| 1 | [갤럭시 A17 LTE](https://allthatphone.github.io/galaxy-a17-price-spec/) (128GB) | 31만 9,000원 | 6년 (OS 최대 6회) | 5만 3,167원 | 4,431원 |
-| 2 | [갤럭시 A37 5G](https://allthatphone.github.io/galaxy-a37-price-spec/) (128GB) | 59만 8,400원 | 6년 (OS 최대 6회) | 9만 9,733원 | 8,311원 |
-| 3 | [갤럭시 S24 FE](https://allthatphone.github.io/galaxy-s24-fe-price-spec/) (256GB) | 94만 6,000원 | 7년 (2024년 공개 기준) | 13만 5,143원 | 1만 1,262원 |
-| 4 | [갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/) (256GB) | 104만 5,000원 | 7년 (OS 최대 7세대) | 14만 9,286원 | 1만 2,440원 |
-| 5 | [갤럭시 S26](https://allthatphone.github.io/galaxy-s26-price-spec/) (256GB) | 140만 3,600원 | 7년 (보안) | 20만 514원 | 1만 6,710원 |
-| — | [아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) (256GB) | 115만원 | 공식 연수 없음 | 계산 불가 | — |
-| — | [아이폰16](https://allthatphone.github.io/iphone-16-price-spec/) (128GB) | 129만원 | 공식 연수 없음 | 계산 불가 | — |
-| — | [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/) (256GB) | 145만원 | 공식 연수 없음 | 계산 불가 | — |
+| 1 | [갤럭시 A17 LTE](https://note.allthatphone.com/galaxy-a17-price-spec/) (128GB) | 31만 9,000원 | 6년 (OS 최대 6회) | 5만 3,167원 | 4,431원 |
+| 2 | [갤럭시 A37 5G](https://note.allthatphone.com/galaxy-a37-price-spec/) (128GB) | 59만 8,400원 | 6년 (OS 최대 6회) | 9만 9,733원 | 8,311원 |
+| 3 | [갤럭시 S24 FE](https://note.allthatphone.com/galaxy-s24-fe-price-spec/) (256GB) | 94만 6,000원 | 7년 (2024년 공개 기준) | 13만 5,143원 | 1만 1,262원 |
+| 4 | [갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/) (256GB) | 104만 5,000원 | 7년 (OS 최대 7세대) | 14만 9,286원 | 1만 2,440원 |
+| 5 | [갤럭시 S26](https://note.allthatphone.com/galaxy-s26-price-spec/) (256GB) | 140만 3,600원 | 7년 (보안) | 20만 514원 | 1만 6,710원 |
+| — | [아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) (256GB) | 115만원 | 공식 연수 없음 | 계산 불가 | — |
+| — | [아이폰16](https://note.allthatphone.com/iphone-16-price-spec/) (128GB) | 129만원 | 공식 연수 없음 | 계산 불가 | — |
+| — | [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/) (256GB) | 145만원 | 공식 연수 없음 | 계산 불가 | — |
 
 - **S24 FE는 함정이 있습니다.** 7년 약속은 2024년 9월 공개 시점부터라, 2026년 11월에 사면 남은 기간이 약 5년입니다. 남은 5년으로 나누면 1년당 18만 9,200원으로 S26 FE(남은 약 7년)보다 오히려 비쌉니다. 재고 모델은 실제 판매가가 출고가보다 크게 내려갔을 때만 순위가 올라갑니다.
 - **아이폰을 표 아래로 뺀 이유**는 성능이 아니라 기준이 없어서입니다. 애플은 지원 연수를 숫자로 약속하지 않으므로 같은 잣대로 나눌 수 없습니다.
@@ -145,7 +145,7 @@ sources:
 | 부모님·학생용으로 오래 쓸 폰 | 갤럭시 A37 5G 또는 A17 LTE | 두 모델 모두 업데이트 6년 |
 | 출고가보다 '월 부담'이 중요 | 아래 할부 표 확인 | 지원금 붙으면 순위가 바뀜 |
 
-학생용은 [학생폰 가격·스펙](https://allthatphone.github.io/student-phone-price-spec/), 부모님용은 [효도폰 추천](https://allthatphone.github.io/senior-phone-price-spec/)에 기능 기준으로 따로 정리했습니다. 화면 크기가 먼저라면 [화면 큰 휴대폰 추천](https://allthatphone.github.io/big-screen-phone-guide/)을 보세요.
+학생용은 [학생폰 가격·스펙](https://note.allthatphone.com/student-phone-price-spec/), 부모님용은 [효도폰 추천](https://note.allthatphone.com/senior-phone-price-spec/)에 기능 기준으로 따로 정리했습니다. 화면 크기가 먼저라면 [화면 큰 휴대폰 추천](https://note.allthatphone.com/big-screen-phone-guide/)을 보세요.
 
 ## 가성비 스마트폰 할부 — 24·36개월 월 부담
 
@@ -160,13 +160,13 @@ sources:
 | 갤럭시 S26 | 140만 3,600원 | 6만 2,145원 | 4만 2,637원 |
 | 아이폰17 | 145만원 | 6만 4,200원 | 4만 4,046원 |
 
-통신사로 사면 공시지원금이 출고가에서 빠지거나, 선택약정으로 월 요금이 25% 줄어듭니다. 지원금은 신형 플래그십에 크게 붙는 경우가 있어 **출고가 순위와 실구매가 순위가 뒤집히기도 합니다.** 둘 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 계산 방법을 볼 수 있고, '0원폰' 조건이 붙은 견적은 [공짜폰 조건](https://allthatphone.github.io/free-phone-guide/)에서 2년 총비용으로 비교해 보는 게 안전합니다.
+통신사로 사면 공시지원금이 출고가에서 빠지거나, 선택약정으로 월 요금이 25% 줄어듭니다. 지원금은 신형 플래그십에 크게 붙는 경우가 있어 **출고가 순위와 실구매가 순위가 뒤집히기도 합니다.** 둘 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 계산 방법을 볼 수 있고, '0원폰' 조건이 붙은 견적은 [공짜폰 조건](https://note.allthatphone.com/free-phone-guide/)에서 2년 총비용으로 비교해 보는 게 안전합니다.
 
 ## 가성비 계산에서 자주 틀리는 3가지
 
 - **출고가만 비교한다** — 같은 모델도 자급제·통신사·판매처마다 실구매가가 다릅니다. 가성비 순위는 출고가 기준 출발점일 뿐입니다.
 - **업데이트 남은 기간을 안 본다** — 약속 연수는 '출시(공개) 시점부터'입니다. 1~2년 된 재고 모델은 남은 기간으로 다시 나눠야 합니다.
-- **저장 용량을 잊는다** — A17 LTE·A37은 128GB 한 가지입니다. 사진·영상을 많이 찍으면 2~3년 차에 용량이 먼저 부족해집니다. 용량 기준은 [핸드폰 용량 고르기](https://allthatphone.github.io/phone-storage-guide/)에 정리했습니다.
+- **저장 용량을 잊는다** — A17 LTE·A37은 128GB 한 가지입니다. 사진·영상을 많이 찍으면 2~3년 차에 용량이 먼저 부족해집니다. 용량 기준은 [핸드폰 용량 고르기](https://note.allthatphone.com/phone-storage-guide/)에 정리했습니다.
 
 ## 지금 실제로 얼마에 살 수 있나
 

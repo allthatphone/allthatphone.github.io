@@ -57,7 +57,7 @@ sources:
 
 **한 줄 결론: 2G폰은 지금 개통할 수 없고, 폴더폰을 새로 쓰려면 'LTE + HD Voice(VoLTE)'를 둘 다 지원하는 모델이어야 합니다.** 2G가 끝난 건 2021년이지만, 2026년에는 한 단계가 더 생겼습니다. SK텔레콤(8월 20일)과 KT(11월 2일)가 3G 단말뿐 아니라 **통화를 3G로 하는 구형 LTE폰**까지 새 가입을 받지 않기 시작했기 때문입니다. "LTE 폴더폰이니 되겠지" 하고 중고로 샀다가 개통이 막히는 경우가 여기서 나옵니다.
 
-모델별 출고가는 [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/)과 [MIVE 폴더폰 가격](https://allthatphone.github.io/mive-folder-phone-price-spec/)에 따로 정리했고, 이 글은 **어떤 폰이 개통되고 어떤 폰이 안 되는지, 그리고 그 순서**만 다룹니다.
+모델별 출고가는 [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/)과 [MIVE 폴더폰 가격](https://note.allthatphone.com/mive-folder-phone-price-spec/)에 따로 정리했고, 이 글은 **어떤 폰이 개통되고 어떤 폰이 안 되는지, 그리고 그 순서**만 다룹니다.
 
 ## 단말 종류별 개통 가능 여부 — 2026년 11월 20일 기준
 
@@ -108,7 +108,7 @@ SK텔레콤 01X 번호 사용자는 대리점에서 010으로 바꿀 때 **가�
 | 2 | 설정 → 통화(또는 네트워크) 메뉴에 HD Voice·VoLTE 항목이 있는지 | 있으면 켜 두기. 꺼 둔 상태도 SKT 안내 대상 |
 | 3 | 항목이 없거나 확신이 없으면 통신사에 모델명으로 조회 | 지원 모델이면 개통, 아니면 아래 '바꾸는 방법'으로 |
 
-중고·공기계로 폴더폰을 살 때는 판매자에게 "LTE 지원, HD Voice 지원" 두 가지를 모두 물어보세요. 공기계 구매 시 함께 확인할 것은 [휴대폰 공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)에 정리했습니다.
+중고·공기계로 폴더폰을 살 때는 판매자에게 "LTE 지원, HD Voice 지원" 두 가지를 모두 물어보세요. 공기계 구매 시 함께 확인할 것은 [휴대폰 공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)에 정리했습니다.
 
 ## LTE 폴더폰 개통 순서 — 공기계로 살 때와 매장에서 살 때
 
@@ -120,7 +120,7 @@ SK텔레콤 01X 번호 사용자는 대리점에서 010으로 바꿀 때 **가�
 | 4 | 기존 번호면 유심기변 처리, 새 번호면 신규가입 | 매장에서 바로 개통 또는 택배 수령 후 개통 |
 | 5 | 전화 걸기·문자·HD Voice 표시 확인 | 같은 확인 |
 
-통신사를 옮기면서 폴더폰으로 바꾸려면 절차는 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/), 같은 통신사에서 기기만 바꾸려면 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)을 보면 됩니다. 신분증·명의 조건 같은 공통 준비물은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+통신사를 옮기면서 폴더폰으로 바꾸려면 절차는 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/), 같은 통신사에서 기기만 바꾸려면 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)을 보면 됩니다. 신분증·명의 조건 같은 공통 준비물은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 있습니다.
 
 ## 상황별로 이렇게 하세요
 
@@ -130,10 +130,10 @@ SK텔레콤 01X 번호 사용자는 대리점에서 010으로 바꿀 때 **가�
 | 01X 번호를 되찾고 싶다 | 불가 → 010으로 바뀐 번호(뒤 4자리 동일)를 계속 사용 |
 | 부모님이 3G 폴더폰을 쓰는 중 | 회선은 유지되지만 지금 지원 프로그램(무료 교체·할인) 기간에 LTE로 바꾸는 편이 유리 |
 | 중고 LTE 폴더폰 개통이 거절됨 | HD Voice 미지원 가능성 → 설정 확인 후 안 되면 지원 모델로 교체 |
-| 수험생·학생용 폴더폰이 필요하다 | 새 LTE 폴더폰 또는 스마트폰 + 차단 설정 비교: [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) |
-| 통화용 두 번째 폰이 필요하다 | 폴더폰 한 대 더 vs 번호만 하나 더: [세컨폰 추천](https://allthatphone.github.io/second-phone/) |
+| 수험생·학생용 폴더폰이 필요하다 | 새 LTE 폴더폰 또는 스마트폰 + 차단 설정 비교: [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) |
+| 통화용 두 번째 폰이 필요하다 | 폴더폰 한 대 더 vs 번호만 하나 더: [세컨폰 추천](https://note.allthatphone.com/second-phone/) |
 
-어르신용으로 폴더폰과 스마트폰형 효도폰 중 고민된다면 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)에서 두 방식을 같이 비교할 수 있습니다. 개통이 끝난 뒤 내 명의로 회선이 제대로 하나만 잡혔는지는 [휴대폰개통조회 방법](https://allthatphone.github.io/phone-line-lookup-guide/)으로 확인하세요.
+어르신용으로 폴더폰과 스마트폰형 효도폰 중 고민된다면 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)에서 두 방식을 같이 비교할 수 있습니다. 개통이 끝난 뒤 내 명의로 회선이 제대로 하나만 잡혔는지는 [휴대폰개통조회 방법](https://note.allthatphone.com/phone-line-lookup-guide/)으로 확인하세요.
 
 ## 2G폰개통 관련 자주 막히는 지점
 

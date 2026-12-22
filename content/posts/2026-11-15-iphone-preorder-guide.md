@@ -49,7 +49,7 @@ sources:
 
 **한 줄 결론:** 아이폰 사전예약은 **"출시 1주 전 금요일, 한국 시간 밤 9시"**를 기준으로 준비하면 됩니다. 단말만 사려면 애플 사전주문, 지원금·쿠폰을 같이 받으려면 통신사 사전예약이고, 어느 쪽이든 출고가는 정식 출시 뒤와 같습니다.
 
-사전예약은 '빨리 받는 방법'이지 '싸게 사는 방법'은 아닙니다. 사전예약 기간에만 붙는 쿠폰·보상은 있지만, 실제로 내는 돈은 가입 유형과 지원금 방식에서 갈립니다. 모델별 출고가는 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)·[아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/)·[아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)에 정리했습니다.
+사전예약은 '빨리 받는 방법'이지 '싸게 사는 방법'은 아닙니다. 사전예약 기간에만 붙는 쿠폰·보상은 있지만, 실제로 내는 돈은 가입 유형과 지원금 방식에서 갈립니다. 모델별 출고가는 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)·[아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/)·[아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)에 정리했습니다.
 
 ## 아이폰 사전예약 일정 — 최근 4개 모델로 본 패턴
 
@@ -73,7 +73,7 @@ sources:
 | 통신사 선택 | 자유(받은 뒤 유심만 꽂으면 됨) | 그 통신사로 고정 | 그 통신사로 고정 |
 | 조건 | 없음 | 요금제·가입 유형(번호이동·기기변경) 선택 | 요금제·부가서비스 유지 조건이 붙는 경우 많음 |
 
-애플 뉴스룸은 아이폰17 때 아이폰13 이후 모델을 보상 판매하면 상태·연도·구성에 따라 25만~108만원 크레딧을 준다고 안내했습니다. 자급제와 통신사 구매의 24개월 총액 비교는 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에 따로 있습니다.
+애플 뉴스룸은 아이폰17 때 아이폰13 이후 모델을 보상 판매하면 상태·연도·구성에 따라 25만~108만원 크레딧을 준다고 안내했습니다. 자급제와 통신사 구매의 24개월 총액 비교는 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에 따로 있습니다.
 
 ## 아이폰 사전예약 혜택 — 아이폰18 프로 때 통신 3사가 내건 것
 
@@ -95,21 +95,21 @@ sources:
 | 두 방식이 같아지는 월 요금 | 45만원 ÷ 6 = 7만 5,000원 |
 | 결론 | 월 7만 5,000원 넘는 요금제를 쓰면 선택약정 할인이 더 큼 |
 
-공시지원금 '최대' 금액은 보통 가장 비싼 요금제 기준이라, 고가 아이폰은 선택약정이 유리한 경우가 많습니다(SBS Biz도 같은 판단). 사전예약 쿠폰은 두 방식 어느 쪽에도 붙을 수 있으니 계산에서 지우고 비교하세요. 자세한 산식과 위약금은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+공시지원금 '최대' 금액은 보통 가장 비싼 요금제 기준이라, 고가 아이폰은 선택약정이 유리한 경우가 많습니다(SBS Biz도 같은 판단). 사전예약 쿠폰은 두 방식 어느 쪽에도 붙을 수 있으니 계산에서 지우고 비교하세요. 자세한 산식과 위약금은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
 
 ## 아이폰 사전예약부터 출시일 개통까지 — 순서 7단계
 
 | 단계 | 언제 | 할 일 | 자주 막히는 지점 |
 |---|---|---|---|
 | 1 | 발표 당일 | 애플 뉴스룸에서 국내 사전주문 일시·출고가 확인 | 국내 출시 모델이 미국과 다를 수 있음(아이폰18 프로는 국내 256GB부터) |
-| 2 | 사전주문 전 | 용량·색상·구매처(애플/통신사) 결정 | 용량 고민은 [휴대폰 용량 고르기](https://allthatphone.github.io/phone-storage-guide/) |
+| 2 | 사전주문 전 | 용량·색상·구매처(애플/통신사) 결정 | 용량 고민은 [휴대폰 용량 고르기](https://note.allthatphone.com/phone-storage-guide/) |
 | 3 | 사전주문 전 | 통신사몰은 사전알림 신청, 애플은 Apple Store 앱 로그인·결제 수단 등록 | 시작 직후 접속 지연 — 앱에 미리 로그인 |
 | 4 | 시작 시각(밤 9시 전후) | 주문·예약 신청서 제출 | 인기 색상·용량은 첫날 배송일이 뒤로 밀릴 수 있음 |
-| 5 | 사전예약 기간 | 통신사: 가입 유형·요금제·지원금 방식 확정 | 번호이동인데 기기변경으로 신청하면 조건이 달라짐 → [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) |
+| 5 | 사전예약 기간 | 통신사: 가입 유형·요금제·지원금 방식 확정 | 번호이동인데 기기변경으로 신청하면 조건이 달라짐 → [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) |
 | 6 | 출시일(금요일) | 배송 수령 또는 매장 수령 | 차수·마감일을 넘긴 예약은 출시일 이후 배송 |
-| 7 | 받은 날 | 개통: 통신사 셀프개통 또는 매장, 애플 구매분은 유심 이동·eSIM | 신규·번호이동은 추가 본인 확인 필요 → [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) |
+| 7 | 받은 날 | 개통: 통신사 셀프개통 또는 매장, 애플 구매분은 유심 이동·eSIM | 신규·번호이동은 추가 본인 확인 필요 → [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) |
 
-애플에서 산 아이폰의 유심·eSIM 단계는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)과 같습니다. 셀프개통은 일요일·공휴일에 처리되지 않으니, 금요일 출시일에 받았다면 그날이나 토요일에 마치는 편이 빠릅니다.
+애플에서 산 아이폰의 유심·eSIM 단계는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)과 같습니다. 셀프개통은 일요일·공휴일에 처리되지 않으니, 금요일 출시일에 받았다면 그날이나 토요일에 마치는 편이 빠릅니다.
 
 ## 사전주문 취소·반품 — 애플과 통신사 차이
 
@@ -128,7 +128,7 @@ sources:
 | 예 | 아이폰17: 9월 12일 → 9월 19일 출시 | 갤럭시 S26: 2026년 2월 27일~3월 3일 사전판매 → 3월 11일 출시 / 폴드8·플립8: 7월 28일~8월 3일 → 8월 7일 |
 | 사전 구매자 수령 | 출시일 당일(배송·아침배송) | 정식 출시 전 먼저 받는 경우 있음(S25: 2월 4일부터 수령, 7일 출시) |
 
-갤럭시 일정은 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)과 [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) 글의 출처(한국경제·삼성전자 뉴스룸 등)를 그대로 따랐습니다.
+갤럭시 일정은 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)과 [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) 글의 출처(한국경제·삼성전자 뉴스룸 등)를 그대로 따랐습니다.
 
 ## 조건별 결론
 
@@ -140,8 +140,8 @@ sources:
 | 고가 요금제(월 7만 5,000원 이상)를 씀 | 지원금보다 선택약정 25% — 사전예약 쿠폰은 그대로 받기 |
 | 출시 직후가 아니어도 됨 | 사전예약 경쟁을 피하고 출시 후 지원금·시세 변화를 보고 구매 |
 
-사전예약 기간이 지나도 출고가와 공시지원금은 그대로이고, 판매처 조건만 바뀝니다. 출시 뒤 통신사 가입 조건을 비교하며 사고 싶다면 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)과 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)을 함께 보세요.
+사전예약 기간이 지나도 출고가와 공시지원금은 그대로이고, 판매처 조건만 바뀝니다. 출시 뒤 통신사 가입 조건을 비교하며 사고 싶다면 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)과 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)을 함께 보세요.
 
 ## 사전예약 대신 성지에서 살 때
 
-출시 뒤 성지에서 사려면 사전예약 쿠폰 대신 시세표 조건(통신사·가입 유형·요금제 유지 기간)을 맞춰 비교해야 합니다. 지역에서 견적 받는 순서는 [부산 휴대폰 성지 찾는 순서](https://allthatphone.github.io/busan-phone-seongji-guide/)와 [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/)에 있습니다.
+출시 뒤 성지에서 사려면 사전예약 쿠폰 대신 시세표 조건(통신사·가입 유형·요금제 유지 기간)을 맞춰 비교해야 합니다. 지역에서 견적 받는 순서는 [부산 휴대폰 성지 찾는 순서](https://note.allthatphone.com/busan-phone-seongji-guide/)와 [김해 휴대폰 성지 고르는 법](https://note.allthatphone.com/gimhae-phone-seongji-guide/)에 있습니다.

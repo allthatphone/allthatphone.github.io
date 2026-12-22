@@ -42,25 +42,25 @@ sources:
     url: https://www.ddaily.co.kr/page/view/2026091003374504524
     date: 2026-09-10
   - title: 올댓폰 가격노트 모델별 가격 글의 용량별 확인값(아이폰17e·17·에어·18 프로·듀오·16, 각 글 출처 참고)
-    url: https://allthatphone.github.io/iphone-price-lineup/
+    url: https://note.allthatphone.com/iphone-price-lineup/
     date: 2026-12-01 확인
 ---
 
 **한 줄 결론: 지금 아이폰은 256GB가 기본이고, 한 단계 올리는 값은 모델과 상관없이 30만원입니다.** 이 30만원은 아이클라우드 200GB 요금 68개월치라서 사진을 클라우드에 올리는 사람은 256GB로 충분하고, 영상을 원본으로 수백 GB씩 쌓는 사람만 512GB가 이득입니다. 그리고 몇몇 가격대에서는 같은 돈으로 용량 대신 한 단계 위 모델을 살 수 있습니다.
 
-안드로이드까지 포함한 일반적인 용량 계산법(내 사용량 재는 법, 갤럭시 SD카드 여부)은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 정리해 두었습니다. 이 글은 **아이폰만**, 그리고 지금 애플이 실제로 파는 모델의 용량 선택지와 그 값어치에 집중합니다.
+안드로이드까지 포함한 일반적인 용량 계산법(내 사용량 재는 법, 갤럭시 SD카드 여부)은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 정리해 두었습니다. 이 글은 **아이폰만**, 그리고 지금 애플이 실제로 파는 모델의 용량 선택지와 그 값어치에 집중합니다.
 
 ## 지금 파는 아이폰 모델별 용량·가격표 (2026년 12월 1일 기준)
 
 | 모델 | 128GB | 256GB | 512GB | 1TB | 2TB | 자세히 |
 |---|---|---|---|---|---|---|
-| 아이폰16 | 129만원 | 확인 중 | 확인 중 | — | — | [아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/) |
-| 아이폰17e | — | **115만원** | 145만원 | — | — | [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/) |
-| 아이폰17 | — | **145만원** | 175만원 | — | — | [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) |
-| 아이폰 에어 | — | **179만원** | 209만원 | 269만원 | — | [아이폰 에어 가격](https://allthatphone.github.io/iphone-air-price-spec/) |
-| 아이폰18 프로 | — | **199만원** | 229만원 | 259만원 | 가격 보도 엇갈림 | [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/) |
+| 아이폰16 | 129만원 | 확인 중 | 확인 중 | — | — | [아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/) |
+| 아이폰17e | — | **115만원** | 145만원 | — | — | [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/) |
+| 아이폰17 | — | **145만원** | 175만원 | — | — | [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) |
+| 아이폰 에어 | — | **179만원** | 209만원 | 269만원 | — | [아이폰 에어 가격](https://note.allthatphone.com/iphone-air-price-spec/) |
+| 아이폰18 프로 | — | **199만원** | 229만원 | 259만원 | 가격 보도 엇갈림 | [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/) |
 | 아이폰18 프로맥스 | — | **219만원** | 249만원 | 279만원 | — | 같은 글 |
-| 아이폰 듀오 | — | **329만원** | 359만원 | 419만원 | 509만원 | [아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/) |
+| 아이폰 듀오 | — | **329만원** | 359만원 | 419만원 | 509만원 | [아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/) |
 
 '—'는 그 용량이 없는 모델, '확인 중'은 지금 애플 공식가를 두 곳에서 확인하지 못한 칸입니다. 표에서 보이는 규칙은 세 가지입니다.
 
@@ -93,7 +93,7 @@ sources:
 | 219만~229만원 | 아이폰18 프로 512GB(229만원) | 아이폰18 프로맥스 256GB(219만원) | B가 10만원 쌈 | 큰 화면이 부담 없으면 B, 한 손 크기가 중요하면 A |
 | 259만~269만원 | 아이폰 에어 1TB(269만원) | 아이폰18 프로 1TB(259만원) | B가 10만원 쌈 | 1TB가 필요하면 프로 쪽이 싸게 먹힘 |
 
-모델 사이의 실제 차이(카메라·화면·배터리)는 [아이폰 비교 — 지금 파는 모델 한눈에](https://allthatphone.github.io/iphone-compare-lineup/)와 [아이폰17 vs 아이폰17 프로](https://allthatphone.github.io/iphone-17-vs-iphone-17-pro/)에서 확인할 수 있습니다.
+모델 사이의 실제 차이(카메라·화면·배터리)는 [아이폰 비교 — 지금 파는 모델 한눈에](https://note.allthatphone.com/iphone-compare-lineup/)와 [아이폰17 vs 아이폰17 프로](https://note.allthatphone.com/iphone-17-vs-iphone-17-pro/)에서 확인할 수 있습니다.
 
 ## 모델별로 보면 — 어떤 용량이 맞나
 
@@ -131,4 +131,4 @@ sources:
 | 1TB가 꼭 필요한 분 | 아이폰18 프로 1TB(259만원)가 에어 1TB보다 10만원 쌈 |
 | 4년 이상 한 대로 버틸 분 | 계산값보다 한 단계 위 |
 
-출고가는 용량마다 같지만 실제로 내는 돈은 구매 방법에 따라 달라집니다. 같은 조건에서 용량별 견적 차이가 30만원보다 작게 나오면 그만큼 큰 용량이 유리해지니, 견적을 받을 때 256GB와 512GB를 함께 물어보세요. 아이폰을 싸게 사는 경로는 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/), 자급제로 살 때 확인할 것은 [아이폰 자급제 구매 가이드](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 정리했습니다.
+출고가는 용량마다 같지만 실제로 내는 돈은 구매 방법에 따라 달라집니다. 같은 조건에서 용량별 견적 차이가 30만원보다 작게 나오면 그만큼 큰 용량이 유리해지니, 견적을 받을 때 256GB와 512GB를 함께 물어보세요. 아이폰을 싸게 사는 경로는 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/), 자급제로 살 때 확인할 것은 [아이폰 자급제 구매 가이드](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 정리했습니다.

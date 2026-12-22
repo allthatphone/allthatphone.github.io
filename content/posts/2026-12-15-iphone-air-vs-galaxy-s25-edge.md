@@ -94,7 +94,7 @@ sources:
 
 **먼저 답: 아이폰 에어 vs 갤럭시 S25 엣지는 256GB 기준 179만원 대 149만 6,000원, 29만 4,000원 차이입니다(2026년 12월 15일).** 두 모델은 2025년에 나온 '초슬림' 폰으로 두께 5.6~5.8mm, 무게 163~165g의 같은 체급입니다. 그래서 이 비교의 질문은 "어느 쪽이 더 얇은가"가 아니라 **"같은 얇기에서 29만 4,000원으로 무엇이 달라지는가, 그리고 S25 엣지를 지금 구할 수 있는가"**입니다.
 
-모델별 가격 이력은 [아이폰 에어 가격](https://allthatphone.github.io/iphone-air-price-spec/)과 [갤럭시 S25 엣지 가격](https://allthatphone.github.io/galaxy-s25-edge-price-spec/)에 있습니다. 이 글은 두 모델을 한 표에 놓고 가격 차이가 생긴 이유, 갈리는 사양, 살 때 확인할 것만 봅니다.
+모델별 가격 이력은 [아이폰 에어 가격](https://note.allthatphone.com/iphone-air-price-spec/)과 [갤럭시 S25 엣지 가격](https://note.allthatphone.com/galaxy-s25-edge-price-spec/)에 있습니다. 이 글은 두 모델을 한 표에 놓고 가격 차이가 생긴 이유, 갈리는 사양, 살 때 확인할 것만 봅니다.
 
 ## 아이폰 에어 vs 갤럭시 S25 엣지 가격 — 출시 때 9만 4,000원에서 지금 29만 4,000원으로
 
@@ -117,7 +117,7 @@ sources:
 | 5 | 아이폰 에어 1TB | 269만원 | +60만원 |
 
 - **S25 엣지 512GB가 아이폰 에어 256GB보다 4만 1,000원 쌉니다.** 같은 예산으로 용량 두 배(갤럭시)와 운영체제(아이폰) 중 하나를 고르는 구간입니다.
-- **1TB는 아이폰 에어만** 있습니다. 1TB가 꼭 필요하면 [아이폰 에어 vs 아이폰17](https://allthatphone.github.io/iphone-air-vs-iphone-17/) 글의 1TB 비교를 보세요.
+- **1TB는 아이폰 에어만** 있습니다. 1TB가 꼭 필요하면 [아이폰 에어 vs 아이폰17](https://note.allthatphone.com/iphone-air-vs-iphone-17/) 글의 1TB 비교를 보세요.
 
 ## 두 초슬림폰에서 같은 것 — 체급은 사실상 같다
 
@@ -151,7 +151,7 @@ sources:
 
 - **카메라:** 넓게 찍기(초광각)가 필요하면 S25 엣지, 셀카·영상통화가 많으면 아이폰 에어입니다. 메인 카메라 화소는 S25 엣지가 크지만 화소 수만으로 사진 품질을 단정하지는 않습니다.
 - **배터리:** 공식 동영상 재생은 에어가 3시간 길게 나오지만, 두 회사 시험 조건이 달라 이 숫자로 승부를 내지는 않습니다. 둘 다 '배터리 큰 폰'은 아닙니다.
-- **유심:** 아이폰 에어는 물리 유심을 넣을 수 없어 eSIM으로 개통해야 합니다. 절차는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)의 eSIM 단계표에 있습니다.
+- **유심:** 아이폰 에어는 물리 유심을 넣을 수 없어 eSIM으로 개통해야 합니다. 절차는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)의 eSIM 단계표에 있습니다.
 
 ## 할부로 사면 매달 얼마 — 연 5.9% 원리금 균등
 
@@ -162,8 +162,8 @@ sources:
 | 차이 | **월 약 1만 3,017원** | 약 1만 8,409원 | 월 약 8,931원 | 약 2만 7,509원 |
 
 - 계산: 월 이율 0.059÷12, 24개월 계수 0.0442756 · 36개월 계수 0.0303767 → 1,790,000×0.0442756 ≈ 79,253 · 1,496,000×0.0442756 ≈ 66,236 · 1,790,000×0.0303767 ≈ 54,374 · 1,496,000×0.0303767 ≈ 45,443.
-- 실제 할부원금은 공시지원금·판매처 할인을 뺀 금액이라 이보다 낮아질 수 있습니다. 지원금 대신 선택약정 25%를 받으면 원금은 그대로이고 요금이 줄어듭니다 — 어느 쪽이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)으로 계산해 보세요.
-- 두 모델 모두 12월 14일 올댓폰 택배 공동구매 가격표에는 없었습니다. 다른 모델 조건은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다.
+- 실제 할부원금은 공시지원금·판매처 할인을 뺀 금액이라 이보다 낮아질 수 있습니다. 지원금 대신 선택약정 25%를 받으면 원금은 그대로이고 요금이 줄어듭니다 — 어느 쪽이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)으로 계산해 보세요.
+- 두 모델 모두 12월 14일 올댓폰 택배 공동구매 가격표에는 없었습니다. 다른 모델 조건은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다.
 
 ## 성지에서 아이폰 에어·S25 엣지 견적 받을 때 확인할 칸
 
@@ -177,18 +177,18 @@ sources:
 | 요금제와 유지 기간 | 2년 합계에서는 요금 차이가 기기 값 차이보다 커질 수 있음 |
 | 부가서비스·카드 조건 | 조건이 붙으면 그 비용까지 더해서 비교 |
 
-견적서 읽는 순서는 [핸드폰 성지](https://allthatphone.github.io/phone-seongji-guide/) 글에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+견적서 읽는 순서는 [핸드폰 성지](https://note.allthatphone.com/phone-seongji-guide/) 글에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
-쓰던 폰을 넘겨 값을 낮추려면 [아이폰 보상판매 방법](https://allthatphone.github.io/iphone-trade-in-guide/)과 [갤럭시 보상판매 방법](https://allthatphone.github.io/galaxy-trade-in-guide/)을 참고하세요.
+쓰던 폰을 넘겨 값을 낮추려면 [아이폰 보상판매 방법](https://note.allthatphone.com/iphone-trade-in-guide/)과 [갤럭시 보상판매 방법](https://note.allthatphone.com/galaxy-trade-in-guide/)을 참고하세요.
 
 ## 둘 다 아닐 때 — 옆 선택지
 
 | 고민 | 볼 모델 | 가격(256GB) |
 |---|---|---|
-| 얇기보다 배터리·망원이 중요함 | [갤럭시 S26 플러스](https://allthatphone.github.io/galaxy-s26-plus-price-spec/) | 160만 1,600원 — 4,900mAh·3배 망원, 7.3mm·190g |
-| 아이폰인데 초광각·배터리가 필요함 | [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/) | 145만원(애플 공식) — 에어보다 34만원 낮음, 177g |
-| 갤럭시 자급제로 사고 싶은데 S25 엣지 재고가 없음 | [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/) | 구매처별 차이 정리 |
-| 512GB에 카메라까지 원함 | [갤럭시 S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/) | 169만 8,400원 — S25 엣지 512GB보다 5만 600원 낮음 |
+| 얇기보다 배터리·망원이 중요함 | [갤럭시 S26 플러스](https://note.allthatphone.com/galaxy-s26-plus-price-spec/) | 160만 1,600원 — 4,900mAh·3배 망원, 7.3mm·190g |
+| 아이폰인데 초광각·배터리가 필요함 | [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/) | 145만원(애플 공식) — 에어보다 34만원 낮음, 177g |
+| 갤럭시 자급제로 사고 싶은데 S25 엣지 재고가 없음 | [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/) | 구매처별 차이 정리 |
+| 512GB에 카메라까지 원함 | [갤럭시 S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/) | 169만 8,400원 — S25 엣지 512GB보다 5만 600원 낮음 |
 
 ## 이런 분은 아이폰 에어, 이런 분은 S25 엣지
 

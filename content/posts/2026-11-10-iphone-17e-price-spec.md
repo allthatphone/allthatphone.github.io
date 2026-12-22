@@ -110,7 +110,7 @@ sources:
 | 아이폰18 프로 (256GB) | 199만원 | +84만원 |
 | 아이폰 듀오 (256GB) | 329만원 | +214만원 |
 
-아이폰17e는 유일하게 120만원 아래에서 시작하는 아이폰입니다. 위 모델 가운데 아이폰16은 출시 2년 차 모델이라 칩은 17e가 더 새롭고, 아이폰17 이상은 화면·카메라가 한 단계 위입니다. 각 모델 가격 근거는 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/), [아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/), [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/) 글에 있습니다.
+아이폰17e는 유일하게 120만원 아래에서 시작하는 아이폰입니다. 위 모델 가운데 아이폰16은 출시 2년 차 모델이라 칩은 17e가 더 새롭고, 아이폰17 이상은 화면·카메라가 한 단계 위입니다. 각 모델 가격 근거는 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/), [아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/), [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/) 글에 있습니다.
 
 ## 아이폰17e vs 아이폰17 — 30만원으로 달라지는 것
 
@@ -153,7 +153,7 @@ sources:
 | 4K 60fps 영상을 자주 찍어 폰에 보관 | 512GB (145만원) | 영상은 몇 분만 찍어도 GB 단위로 쌓임 |
 | 512GB와 아이폰17 사이에서 고민 | 화면·카메라가 중요하면 아이폰17 256GB | 둘 다 145만원 |
 
-용량별로 얼마나 쓰는지 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 정리했습니다.
+용량별로 얼마나 쓰는지 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 정리했습니다.
 
 ## 115만원 안팎, 갤럭시와 비교하면
 
@@ -163,13 +163,13 @@ sources:
 | **아이폰17e (256GB)** | **115만원** | — | 아이폰 생태계를 가장 싸게 시작 |
 | 갤럭시 S26 (256GB) | 140만 3,600원 | +25만 3,600원 | 갤럭시 플래그십을 원하면 S26 |
 
-iOS와 안드로이드 중 쓰던 쪽을 먼저 정하면 대부분 결론이 납니다. 가격대별 전체 비교는 [스마트폰 추천 가격대별](https://allthatphone.github.io/phone-by-budget/), 갤럭시 기본 모델은 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/) 글을 보세요.
+iOS와 안드로이드 중 쓰던 쪽을 먼저 정하면 대부분 결론이 납니다. 가격대별 전체 비교는 [스마트폰 추천 가격대별](https://note.allthatphone.com/phone-by-budget/), 갤럭시 기본 모델은 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/) 글을 보세요.
 
 ## 아이폰17e 자급제 vs 통신사, 실제 내는 돈
 
-- **자급제(애플 공식)**: 256GB 115만원. 무이자 할부 안내가 있고, 쓰던 나노 유심을 옮기거나 eSIM으로 바로 개통할 수 있습니다. 개통 순서는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에 단계별로 있습니다.
+- **자급제(애플 공식)**: 256GB 115만원. 무이자 할부 안내가 있고, 쓰던 나노 유심을 옮기거나 eSIM으로 바로 개통할 수 있습니다. 개통 순서는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에 단계별로 있습니다.
 - **통신사 구매**: 출고가에서 공시지원금(또는 선택약정 25%)과 유통점 추가지원금을 뺀 값이 할부원금입니다. 3월 출시 때 통신 3사는 요금 할인·제휴카드·액세서리 혜택을 내걸었지만, 지금 조건은 판매처마다 다르니 같은 기준으로 다시 비교해야 합니다.
-- **확인할 것 세 가지**: 가입 유형(번호이동·기기변경), 요금제 유지 기간, 부가서비스·카드 실적 조건. 계산 방법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)과 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)에 있습니다.
+- **확인할 것 세 가지**: 가입 유형(번호이동·기기변경), 요금제 유지 기간, 부가서비스·카드 실적 조건. 계산 방법은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)과 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)에 있습니다.
 
 ## 조건별 결론 — 아이폰17e가 맞는 사람
 

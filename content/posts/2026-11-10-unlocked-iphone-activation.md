@@ -63,7 +63,7 @@ sources:
 
 **한 줄 결론:** 아이폰 공기계 개통은 **"번호·통신사를 그대로 쓰는지"** 하나로 갈립니다. 그대로면 쓰던 유심을 옮겨 끼우는 것으로 끝(0원), 통신사를 옮기거나 새 번호를 만들면 새 유심(7,700원)이나 eSIM(2,750원)으로 가입합니다. 중고 공기계는 그 전에 활성화 잠금부터 확인합니다.
 
-여기서 공기계는 개통된 회선이 없는 휴대폰을 말합니다. 애플 스토어·쿠팡 등에서 산 새 자급제 아이폰, 다른 사람이 쓰다 판 중고 아이폰, 해외에서 산 아이폰이 모두 해당합니다. 단말을 어디서 살지 정하지 못했다면 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)를, 모델별 출고가는 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)·[아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/) 글을 먼저 보세요.
+여기서 공기계는 개통된 회선이 없는 휴대폰을 말합니다. 애플 스토어·쿠팡 등에서 산 새 자급제 아이폰, 다른 사람이 쓰다 판 중고 아이폰, 해외에서 산 아이폰이 모두 해당합니다. 단말을 어디서 살지 정하지 못했다면 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)를, 모델별 출고가는 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)·[아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/) 글을 먼저 보세요.
 
 ## 아이폰 공기계 개통 — 상황별 4가지 경로
 
@@ -74,7 +74,7 @@ sources:
 | ③ 통신사 변경(번호이동) | 새 통신사 유심 또는 eSIM으로 가입 | 유심 7,700원 / eSIM 2,750원 | 유심 배송 1~2일, eSIM 즉시 | 셀프 가능 |
 | ④ 새 번호(신규가입) | 새 유심 또는 eSIM으로 가입 | 유심 7,700원 / eSIM 2,750원 | 유심 배송 1~2일, eSIM 즉시 | 셀프 가능(미성년자는 서류 필요) |
 
-비용과 시간은 SK텔레콤 T 다이렉트샵 안내(2026년 11월 기준)이고, 유심·eSIM 금액은 머니투데이 2026년 10월 14일 보도와도 같습니다. 신규가입·번호이동은 **쓰던 유심으로 셀프개통할 수 없어** ③·④는 새 유심이나 eSIM이 필요합니다. 미성년자 신규가입 서류는 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)에 따로 정리했습니다.
+비용과 시간은 SK텔레콤 T 다이렉트샵 안내(2026년 11월 기준)이고, 유심·eSIM 금액은 머니투데이 2026년 10월 14일 보도와도 같습니다. 신규가입·번호이동은 **쓰던 유심으로 셀프개통할 수 없어** ③·④는 새 유심이나 eSIM이 필요합니다. 미성년자 신규가입 서류는 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)에 따로 정리했습니다.
 
 ## 개통 전 5분 확인 — 중고 아이폰 공기계라면 필수
 
@@ -155,8 +155,8 @@ SK텔레콤 상담은 1525(SKT 휴대폰 무료), 1599-0111(유료·타사)이�
 | 새 자급제 아이폰, 번호·통신사 그대로 | 쓰던 유심 옮기기(0원), 유심보호서비스만 먼저 해지 |
 | 아이폰 에어 또는 해외판 eSIM 전용 공기계 | eSIM 2,750원 — 해외 직구폰은 셀프 eSIM이 막힐 수 있어 매장 확인 |
 | 중고 아이폰 공기계 | '안녕하세요' 화면·'SIM 제한 없음'·IMEI 조회 확인 후 개통 |
-| 통신사를 옮기면서 공기계 개통 | 번호이동은 새 유심·eSIM 필요, 지원금 조건은 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) 참고 |
-| 공기계로 바꾸고 요금 할인을 받고 싶음 | 선택약정 25% 가능 여부를 단말 기준으로 조회 — [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) |
-| 아직 아이폰을 안 샀음 | 모델·용량부터 — [아이폰17 프로 가격](https://allthatphone.github.io/iphone-17-pro-price-spec/), [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/) |
+| 통신사를 옮기면서 공기계 개통 | 번호이동은 새 유심·eSIM 필요, 지원금 조건은 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) 참고 |
+| 공기계로 바꾸고 요금 할인을 받고 싶음 | 선택약정 25% 가능 여부를 단말 기준으로 조회 — [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) |
+| 아직 아이폰을 안 샀음 | 모델·용량부터 — [아이폰17 프로 가격](https://note.allthatphone.com/iphone-17-pro-price-spec/), [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/) |
 
-공기계를 따로 사지 않고 새 아이폰을 개통까지 한 번에 하려면 공동구매도 방법입니다. 구조와 확인할 점은 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에 정리했습니다.
+공기계를 따로 사지 않고 새 아이폰을 개통까지 한 번에 하려면 공동구매도 방법입니다. 구조와 확인할 점은 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에 정리했습니다.

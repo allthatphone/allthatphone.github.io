@@ -52,13 +52,13 @@ sources:
     url: https://zdnet.co.kr/view?no=20261118121119
     date: 2026-11-18
   - title: 올댓폰 가격노트 — 택배 공동구매 실구매가 표(2026년 12월 7일 기준 가격표 확인값)
-    url: https://allthatphone.github.io/group-buy-prices/
+    url: https://note.allthatphone.com/group-buy-prices/
     date: 2026-12-07
 ---
 
 **한 줄 결론:** 인천 휴대폰 성지에서 외국인이 성지 견적(후불·약정)으로 폰을 바꾸려면 **외국인등록증(재외동포는 국내거소신고증) + 본인 명의 한국 은행계좌·신용카드** 두 가지가 먼저입니다. **여권만** 있으면 일반 매장에서는 선불 위주라 성지 견적을 받기 어렵고, **남은 체류기간**이 약정·할부 기간보다 짧으면 출국할 때 남은 할부금이 한 번에 청구될 수 있습니다.
 
-성지는 추가지원금을 많이 줘서 할부원금이 낮은 판매점을 부르는 말입니다. 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에, 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에 있습니다. 이 글은 인천에서 **외국인 본인 또는 외국인 가족의 폰을 성지 견적으로 개통하는 경우**만 다룹니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
+성지는 추가지원금을 많이 줘서 할부원금이 낮은 판매점을 부르는 말입니다. 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/)에, 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에 있습니다. 이 글은 인천에서 **외국인 본인 또는 외국인 가족의 폰을 성지 견적으로 개통하는 경우**만 다룹니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
 
 ## 인천 휴대폰 성지 가기 전 — 신분별로 되는 것
 
@@ -95,7 +95,7 @@ sources:
 | 5 | 매장에서 본인 인증(안면인증 등) 후 계약서 확인 | 할부원금·요금제·유지 기간·부가서비스가 견적과 같은지 |
 | 6 | 출국 계획이 바뀌면 남은 할부금·약정 반환금 미리 계산 | 아래 체류기간 표 |
 
-견적 문자를 보낼 때 같은 조건을 맞추는 칸은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)의 7칸을 그대로 쓰면 됩니다. 개통 절차 전체(신분증·본인 인증·당일 순서)는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+견적 문자를 보낼 때 같은 조건을 맞추는 칸은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)의 7칸을 그대로 쓰면 됩니다. 개통 절차 전체(신분증·본인 인증·당일 순서)는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 있습니다.
 
 ## 남은 체류기간에 약정·할부 맞추기 — 출국하면 얼마가 남나
 
@@ -117,7 +117,7 @@ sources:
 | 3~12개월 | 할부원금이 낮은 줄 + 현금완납, 또는 자급제폰 + 유심 | 해지 비용이 기기 할인보다 커질 수 있음 |
 | 3개월 미만 | 선불 유심 | KT는 남은 체류 90일 미만이면 가입 불가 |
 
-할부원금 0원 견적이라도 요금제 유지 기간(예: 6개월)과 부가서비스 조건이 붙는 경우가 많습니다. 유지 기간이 출국일보다 길면 그 조건을 못 지켜 생기는 비용도 계산에 넣으세요. 같은 0원 견적의 24개월 총액 비교는 [서울 휴대폰 성지 시세표](https://allthatphone.github.io/seoul-phone-seongji-price-guide/)의 12월 7일 28줄 표를 함께 보면 됩니다.
+할부원금 0원 견적이라도 요금제 유지 기간(예: 6개월)과 부가서비스 조건이 붙는 경우가 많습니다. 유지 기간이 출국일보다 길면 그 조건을 못 지켜 생기는 비용도 계산에 넣으세요. 같은 0원 견적의 24개월 총액 비교는 [서울 휴대폰 성지 시세표](https://note.allthatphone.com/seoul-phone-seongji-price-guide/)의 12월 7일 28줄 표를 함께 보면 됩니다.
 
 ## 외국인 회선 수와 2026년 바뀐 개통 규칙
 
@@ -139,7 +139,7 @@ sources:
 | 자급제폰 + 유심 | 체류가 짧거나 할부를 피하고 싶음 | 기기값 일시 결제, 유심 개통 서류 | 약정 반환금·남은 할부 걱정 없음 |
 | 선불 유심 | 여권만 있음·3개월 미만 체류 | 여권 또는 등록증 | 성지 지원금은 없음 |
 
-택배로 받는 개통 순서와 매장 방문과 다른 점은 [온라인 휴대폰 성지 이용법](https://allthatphone.github.io/online-phone-seongji-guide/)에, 아이폰을 이심(eSIM)으로 쓰는 법은 [아이폰 eSIM 개통 방법](https://allthatphone.github.io/iphone-esim-guide/)에 있습니다. 모델별 출고가는 [갤럭시 A37 가격·스펙](https://allthatphone.github.io/galaxy-a37-price-spec/)·[갤럭시 S26 가격·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/) 글에서 확인하세요.
+택배로 받는 개통 순서와 매장 방문과 다른 점은 [온라인 휴대폰 성지 이용법](https://note.allthatphone.com/online-phone-seongji-guide/)에, 아이폰을 이심(eSIM)으로 쓰는 법은 [아이폰 eSIM 개통 방법](https://note.allthatphone.com/iphone-esim-guide/)에 있습니다. 모델별 출고가는 [갤럭시 A37 가격·스펙](https://note.allthatphone.com/galaxy-a37-price-spec/)·[갤럭시 S26 가격·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/) 글에서 확인하세요.
 
 ## 인천 휴대폰 성지 외국인 개통에서 자주 막히는 지점
 
@@ -156,4 +156,4 @@ sources:
 
 ## 올댓폰에서 인천 성지 시세 보기
 
-올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 시세는 카페 인증 시세표에서 기준일·통신사·가입 유형·요금제와 함께 확인하고, 외국인 명의로 같은 조건이 되는지는 견적 단계에서 꼭 물어보세요. 입점 매장(성지) 구매는 매장별 조건이 있을 수 있습니다. 카페가 직접 운영하는 택배 공동구매의 기준일 가격은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다.
+올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 시세는 카페 인증 시세표에서 기준일·통신사·가입 유형·요금제와 함께 확인하고, 외국인 명의로 같은 조건이 되는지는 견적 단계에서 꼭 물어보세요. 입점 매장(성지) 구매는 매장별 조건이 있을 수 있습니다. 카페가 직접 운영하는 택배 공동구매의 기준일 가격은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다.

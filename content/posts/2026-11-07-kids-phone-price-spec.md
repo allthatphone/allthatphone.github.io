@@ -116,7 +116,7 @@ sources:
 | LG U+ | U+키즈폰 무너 에디션2 | 2026년 1월 | 36만 9,500원 | 갤럭시 A17 LTE | +5만 500원 |
 | (참고) 삼성 | 갤럭시 A17 LTE 일반 모델 | 2025년 11월 7일 | 31만 9,000원 | — | 기준 |
 
-일반 모델과의 차액(3만 800원~5만 500원)이 캐릭터 테마, 케이스·스트랩 같은 액세서리, 통신사 전용 앱에 붙은 값입니다. 같은 갤럭시 A17 LTE를 바탕으로 공부폰을 만드는 방법은 [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/)에 따로 정리했습니다.
+일반 모델과의 차액(3만 800원~5만 500원)이 캐릭터 테마, 케이스·스트랩 같은 액세서리, 통신사 전용 앱에 붙은 값입니다. 같은 갤럭시 A17 LTE를 바탕으로 공부폰을 만드는 방법은 [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/)에 따로 정리했습니다.
 
 ## 직전 세대 키즈폰 가격 — 1년 사이 얼마나 올랐나
 
@@ -156,7 +156,7 @@ sources:
 | 3 | 자녀 Google 계정을 부모 Family Link에 연결 | 자녀 기기 Android 6.0 이상, 부모는 18세 이상 Google 계정 |
 | 4 | 앱 설치 승인제·하루 사용 한도·취침 시간·위치 공유 설정 | 통신사 요금 혜택(주니어 요금제 등)은 조건별로 확인 |
 
-통신사 약정 없이 사는 쪽과 통신사 지원금을 받는 쪽의 2년 총비용은 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)의 계산식으로 따져 볼 수 있습니다.
+통신사 약정 없이 사는 쪽과 통신사 지원금을 받는 쪽의 2년 총비용은 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)의 계산식으로 따져 볼 수 있습니다.
 
 ## 키즈폰 구매 경로별 비교 — 신규·기기변경·번호이동
 
@@ -167,7 +167,7 @@ sources:
 | 다른 통신사 키즈폰을 원함 | 번호이동 | 가족 결합 해지 영향, 가입 후 3개월 내 재이동 제한 |
 | 통신사 혜택이 필요 없음 | 자급제 + 원하는 유심 | 보호 기능은 Family Link로 직접 설정 |
 
-어느 방식이 지원금을 더 받는지는 시기마다 다르므로, 원리는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)를 참고하세요.
+어느 방식이 지원금을 더 받는지는 시기마다 다르므로, 원리는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)를 참고하세요.
 
 ## 키즈폰 조건별 결론
 
@@ -178,6 +178,6 @@ sources:
 | 사진·문자 유해 콘텐츠가 걱정 | LG U+ 무너 키즈폰2 | AI 유해 이미지 경고·유해 문자 알림 |
 | 영어·시사 학습 앱도 원함 | SKT ZEM폰 포켓피스 | 학습 앱 2종 6개월 무료 |
 | 비용을 최대한 줄이고 싶음 | 갤럭시 A17 LTE 일반 모델 + Family Link | 31만 9,000원, 하드웨어 동일 |
-| 카톡·인터넷 없이 통화·문자만 | 폴더폰 | [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) 참고 |
+| 카톡·인터넷 없이 통화·문자만 | 폴더폰 | [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/) 참고 |
 
-키즈폰을 지나 중학생 이상 메인폰까지 함께 본다면 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)에서 예산 구간별로 비교할 수 있습니다.
+키즈폰을 지나 중학생 이상 메인폰까지 함께 본다면 [가격대별 스마트폰 추천](https://note.allthatphone.com/phone-by-budget/)에서 예산 구간별로 비교할 수 있습니다.

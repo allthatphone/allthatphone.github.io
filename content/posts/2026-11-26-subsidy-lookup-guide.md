@@ -55,7 +55,7 @@ sources:
 
 **공시지원금 조회**는 "어느 모델이 얼마"를 찾는 일이 아니라 **"이 모델을, 이 가입유형으로, 이 요금제로, 오늘 사면 얼마"**를 찾는 일입니다. 네 가지 중 하나만 바뀌어도 금액이 달라지기 때문입니다. KT는 KT닷컴 '휴대폰 지원금', SKT는 T다이렉트샵, LG U+는 유플러스닷컴, 세 곳을 한 화면에서 보려면 스마트초이스를 씁니다.
 
-공시지원금과 선택약정 중 무엇이 유리한지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 '월 요금 × 6' 기준선으로 정리했습니다. 이 글은 그 계산에 넣을 **정확한 공시지원금 숫자를 얻는 방법**과, 그 숫자를 계약서까지 지키는 방법만 다룹니다.
+공시지원금과 선택약정 중 무엇이 유리한지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 '월 요금 × 6' 기준선으로 정리했습니다. 이 글은 그 계산에 넣을 **정확한 공시지원금 숫자를 얻는 방법**과, 그 숫자를 계약서까지 지키는 방법만 다룹니다.
 
 ## 공시지원금은 지금 '공통지원금' — 단통법 폐지 뒤 바뀐 점
 
@@ -92,7 +92,7 @@ sources:
 | 4 | 할인 방식(단말할인 vs 요금할인) | 공시지원금과 선택약정 25%는 하나만 | 둘 다 받는 줄 알고 비교 안 함 |
 | 5 | 조회 날짜·조건 기록 | 지원금은 수시로 바뀜 | 며칠 전 캡처로 계약 |
 
-3단계에서 요금제는 "지원금이 가장 큰 요금제"가 아니라 **앞으로 실제로 쓸 요금제**를 넣어야 합니다. 매장 지원금에는 보통 약 6개월 동안 월 10만원 안팎 요금제를 유지하는 조건이 붙는다고 보도됐고(스마트투데이 2026년 7월 1일), 중간에 요금제를 내리면 차액정산금이 생길 수 있습니다. 차액정산 산식은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)의 '요금제를 낮추면' 표에 있습니다.
+3단계에서 요금제는 "지원금이 가장 큰 요금제"가 아니라 **앞으로 실제로 쓸 요금제**를 넣어야 합니다. 매장 지원금에는 보통 약 6개월 동안 월 10만원 안팎 요금제를 유지하는 조건이 붙는다고 보도됐고(스마트투데이 2026년 7월 1일), 중간에 요금제를 내리면 차액정산금이 생길 수 있습니다. 차액정산 산식은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)의 '요금제를 낮추면' 표에 있습니다.
 
 5단계 기록은 이렇게 한 줄로 남기면 충분합니다.
 
@@ -116,9 +116,9 @@ sources:
 
 | 시점(보도) | 모델 | 변화 | 최대 금액 조건 |
 |---|---|---|---|
-| 2026년 3월 25일(뉴스토마토) | [갤럭시 S26](https://allthatphone.github.io/galaxy-s26-price-spec/) 시리즈 | SKT 8만~24만 5,000원 → 최대 50만원, LG U+ 최대 23만원 → 최대 50만원, KT 50만원 | SKT·LG U+ 월 8만 9,000원 이상, KT 9만원 이상 요금제 |
-| 2025년 11월 24일(이데일리) | [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/) | 3사 공시지원금 45만원으로 상향(11월 14일 기준), LG U+ 번호이동 최대 55만원 | 최고가 요금제 기준 |
-| 2025년 11월 24일(이데일리) | [갤럭시 S25 플러스](https://allthatphone.github.io/galaxy-s25-plus-price-spec/) | SKT 17만원 → 50만원, LG U+ 25만원 → 50만원, KT 50만원 | 월 12만 5,000원~13만원 요금제 |
+| 2026년 3월 25일(뉴스토마토) | [갤럭시 S26](https://note.allthatphone.com/galaxy-s26-price-spec/) 시리즈 | SKT 8만~24만 5,000원 → 최대 50만원, LG U+ 최대 23만원 → 최대 50만원, KT 50만원 | SKT·LG U+ 월 8만 9,000원 이상, KT 9만원 이상 요금제 |
+| 2025년 11월 24일(이데일리) | [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/) | 3사 공시지원금 45만원으로 상향(11월 14일 기준), LG U+ 번호이동 최대 55만원 | 최고가 요금제 기준 |
+| 2025년 11월 24일(이데일리) | [갤럭시 S25 플러스](https://note.allthatphone.com/galaxy-s25-plus-price-spec/) | SKT 17만원 → 50만원, LG U+ 25만원 → 50만원, KT 50만원 | 월 12만 5,000원~13만원 요금제 |
 
 갤럭시 S26은 개통 19일 만에 지원금이 두 배 가까이 오른 경우로, 보통 1~2개월 뒤 오르던 흐름보다 빨랐습니다. 반대로 말하면 **출시 첫 주에 본 지원금이 그 모델의 지원금으로 굳어지지 않는다**는 뜻입니다. 급하지 않다면 KT닷컴 공시상향 알림처럼 오르면 알려 주는 기능을 켜 두고 기다리는 것도 방법입니다.
 
@@ -142,12 +142,12 @@ sources:
 
 | 조회한 뒤 하려는 것 | 이어서 볼 글 |
 |---|---|
-| 공시지원금과 선택약정 중 고르기 | [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) |
-| 번호이동이 나은지 기기변경이 나은지 | [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/) |
-| 옮기면 잃는 혜택까지 계산 | [핸드폰 통신사 변경 혜택](https://allthatphone.github.io/carrier-switch-benefits-guide/) |
-| 지금 약정 위약금 먼저 확인 | [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/) |
-| 선택약정으로 정했을 때 신청 | [선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/) |
-| 견적 전체를 2년 총비용으로 비교 | [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/) |
+| 공시지원금과 선택약정 중 고르기 | [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) |
+| 번호이동이 나은지 기기변경이 나은지 | [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/) |
+| 옮기면 잃는 혜택까지 계산 | [핸드폰 통신사 변경 혜택](https://note.allthatphone.com/carrier-switch-benefits-guide/) |
+| 지금 약정 위약금 먼저 확인 | [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/) |
+| 선택약정으로 정했을 때 신청 | [선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/) |
+| 견적 전체를 2년 총비용으로 비교 | [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/) |
 
 ## 조건별 결론
 

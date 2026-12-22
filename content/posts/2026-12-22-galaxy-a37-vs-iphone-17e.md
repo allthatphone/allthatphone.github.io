@@ -88,7 +88,7 @@ sources:
 
 **먼저 답: 갤럭시 A37 vs 아이폰17e는 출고가 55만 1,600원 차이(A37 128GB 59만 8,400원 vs 아이폰17e 256GB 115만원, 2026년 12월 22일 기준)입니다.** 같은 '보급형'이라는 이름이 붙지만 값은 두 배 가까이 벌어져 있고, 두 모델은 서로 반대 방향으로 강합니다. 그리고 이 비교는 다른 보급형 비교와 달리 **브랜드가 아니라 운영체제(안드로이드 vs iOS)를 고르는 일**이라, 지금 쓰는 폰이 무엇인지가 가격만큼 결과를 바꿉니다.
 
-모델별 가격 이력은 [갤럭시A37 가격·출고가·스펙](https://allthatphone.github.io/galaxy-a37-price-spec/)과 [아이폰17e 가격·출고가·스펙](https://allthatphone.github.io/iphone-17e-price-spec/)에 있습니다. 이 글은 두 모델을 한 줄에 놓고, 55만원이 어디에 쓰이는지와 갤럭시↔아이폰을 바꿀 때 드는 수고까지 봅니다.
+모델별 가격 이력은 [갤럭시A37 가격·출고가·스펙](https://note.allthatphone.com/galaxy-a37-price-spec/)과 [아이폰17e 가격·출고가·스펙](https://note.allthatphone.com/iphone-17e-price-spec/)에 있습니다. 이 글은 두 모델을 한 줄에 놓고, 55만원이 어디에 쓰이는지와 갤럭시↔아이폰을 바꿀 때 드는 수고까지 봅니다.
 
 ## 갤럭시 A37 vs 아이폰17e 가격 — 같은 용량이 없는 비교
 
@@ -102,7 +102,7 @@ sources:
 | 파는 곳 | 삼성닷컴·삼성스토어·통신 3사(색상별 재고 확인) | 애플 스토어·통신 3사·자급제 판매처 | — |
 
 - 총액은 A37이 절반 수준이지만, **저장 공간 1GB당 값은 아이폰17e 256GB가 오히려 낮습니다.** A37은 사용 가능 공간이 약 105GB라 실제로 쓸 수 있는 1GB당 값은 더 올라갑니다.
-- 두 모델 모두 마이크로SD를 지원하지 않아 나중에 저장 공간을 늘릴 수 없습니다. 용량 기준은 [휴대폰 용량 고르기](https://allthatphone.github.io/phone-storage-guide/)에 정리했습니다.
+- 두 모델 모두 마이크로SD를 지원하지 않아 나중에 저장 공간을 늘릴 수 없습니다. 용량 기준은 [휴대폰 용량 고르기](https://note.allthatphone.com/phone-storage-guide/)에 정리했습니다.
 - 출시 때 39만 1,600원이던 차이가 55만 1,600원으로 커진 것은 아이폰17e 가격이 9월에 16만원 올랐기 때문입니다. A37은 출시 뒤 출고가가 바뀌지 않았습니다.
 
 ## A37이 앞서는 칸 — 55만원을 아끼고도 얻는 것
@@ -128,7 +128,7 @@ sources:
 | 무선 충전 | 공식 사양에 항목 없음 | 맥세이프·Qi2 최대 15W | 차량 거치대·무선 충전기를 쓸 때 |
 | 방수 시험 수심 | 1.5m · 30분 | 6m · 30분 | 둘 다 IP68 — 물놀이 사고 때의 여유 |
 
-아이폰17e는 애플이 지금 파는 아이폰 가운데 값이 가장 낮은 모델이지만 칩은 같은 세대 아이폰17과 이름이 같습니다(GPU 코어만 1개 적음). 아이폰17과 무엇이 다른지는 [아이폰17e vs 아이폰17](https://allthatphone.github.io/iphone-17e-vs-iphone-17/)에 있습니다.
+아이폰17e는 애플이 지금 파는 아이폰 가운데 값이 가장 낮은 모델이지만 칩은 같은 세대 아이폰17과 이름이 같습니다(GPU 코어만 1개 적음). 아이폰17과 무엇이 다른지는 [아이폰17e vs 아이폰17](https://note.allthatphone.com/iphone-17e-vs-iphone-17/)에 있습니다.
 
 ## 갤럭시↔아이폰을 바꾸면 — 옮겨지는 것과 남는 것
 
@@ -148,7 +148,7 @@ sources:
 2. 유료로 산 앱·구독 목록을 적어 둡니다(운영체제가 바뀌면 다시 사야 할 수 있음).
 3. 스마트워치·무선 이어폰이 새 폰과 맞는지 봅니다(애플워치는 아이폰 전용).
 4. 새 폰을 켠 첫 설정 화면에서 이전 도구를 씁니다 — 아이폰은 설정을 끝낸 뒤에는 'iOS로 이동'을 쓸 수 없습니다.
-5. 전화번호·eSIM 개통은 통신사 절차를 따릅니다. 아이폰 유심·eSIM은 [아이폰 eSIM 가이드](https://allthatphone.github.io/iphone-esim-guide/)에 정리했습니다.
+5. 전화번호·eSIM 개통은 통신사 절차를 따릅니다. 아이폰 유심·eSIM은 [아이폰 eSIM 가이드](https://note.allthatphone.com/iphone-esim-guide/)에 정리했습니다.
 
 **지금 쓰는 폰과 같은 운영체제를 고르면 이 표 전체가 사라집니다.** 가격 차이가 크지 않은 사람에게는 이 수고가 결정 기준이 되기도 합니다.
 
@@ -174,7 +174,7 @@ sources:
 | 아이폰17e 512GB | 약 6만 4,200원 | 약 9만 790원 | 약 4만 4,046원 | 약 13만 5,661원 |
 | A37 vs 17e 256GB 차이 | 약 2만 4,423원 | 약 3만 4,538원 | 약 1만 6,756원 | 약 5만 1,607원 |
 
-할부이자를 줄이는 방법(카드 무이자·선납)은 [휴대폰 할부 이자 계산](https://allthatphone.github.io/phone-installment-guide/)에, 쓰던 아이폰을 넘기고 값을 낮추는 방법은 [아이폰 보상판매](https://allthatphone.github.io/iphone-trade-in-guide/)에 있습니다.
+할부이자를 줄이는 방법(카드 무이자·선납)은 [휴대폰 할부 이자 계산](https://note.allthatphone.com/phone-installment-guide/)에, 쓰던 아이폰을 넘기고 값을 낮추는 방법은 [아이폰 보상판매](https://note.allthatphone.com/iphone-trade-in-guide/)에 있습니다.
 
 ## 공동구매 가격표에서는 — A37 줄만 있다
 
@@ -204,17 +204,17 @@ sources:
 | 요금제·유지 개월 | 할부원금이 낮아도 요금제 유지 조건이 길면 2년 총액은 커짐 |
 | 부가서비스·카드·결합 | 조건 붙은 가격은 조건 없는 가격과 같은 줄에 놓지 않음 |
 
-성지 견적이 맞는 수준인지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보는 것이 정확하고, 시세표 읽는 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)와 [핸드폰 성지 가이드](https://allthatphone.github.io/phone-seongji-guide/)에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+성지 견적이 맞는 수준인지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보는 것이 정확하고, 시세표 읽는 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)와 [핸드폰 성지 가이드](https://note.allthatphone.com/phone-seongji-guide/)에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
 ## 둘 다 애매하면 — 같은 운영체제 안의 옆 선택지
 
 | 고민 | 볼 글 |
 |---|---|
-| 갤럭시를 쓰는데 A37보다 한 단계 위 | [갤럭시 A37 vs S26 FE](https://allthatphone.github.io/galaxy-a37-vs-galaxy-s26-fe/) — S26 FE 104만 5,000원 |
-| 갤럭시를 쓰는데 A37보다 더 싸게 | [갤럭시 A17 vs A37](https://allthatphone.github.io/galaxy-a17-vs-galaxy-a37/) — A17 LTE 31만 9,000원 |
-| 아이폰을 쓰는데 17e 말고 한 세대 전 | [아이폰16 vs 아이폰17e](https://allthatphone.github.io/iphone-16-vs-iphone-17e/) — 아이폰16 128GB 129만원 |
-| 아이폰을 쓰는데 화면·카메라까지 | [아이폰17e vs 아이폰17](https://allthatphone.github.io/iphone-17e-vs-iphone-17/) — 아이폰17 256GB 145만원 |
-| 가격대별로 다시 보기 | [가격대별 휴대폰 추천](https://allthatphone.github.io/phone-by-budget/) |
+| 갤럭시를 쓰는데 A37보다 한 단계 위 | [갤럭시 A37 vs S26 FE](https://note.allthatphone.com/galaxy-a37-vs-galaxy-s26-fe/) — S26 FE 104만 5,000원 |
+| 갤럭시를 쓰는데 A37보다 더 싸게 | [갤럭시 A17 vs A37](https://note.allthatphone.com/galaxy-a17-vs-galaxy-a37/) — A17 LTE 31만 9,000원 |
+| 아이폰을 쓰는데 17e 말고 한 세대 전 | [아이폰16 vs 아이폰17e](https://note.allthatphone.com/iphone-16-vs-iphone-17e/) — 아이폰16 128GB 129만원 |
+| 아이폰을 쓰는데 화면·카메라까지 | [아이폰17e vs 아이폰17](https://note.allthatphone.com/iphone-17e-vs-iphone-17/) — 아이폰17 256GB 145만원 |
+| 가격대별로 다시 보기 | [가격대별 휴대폰 추천](https://note.allthatphone.com/phone-by-budget/) |
 
 ## 조건별 결론 — 이런 분은 A37, 이런 분은 아이폰17e
 

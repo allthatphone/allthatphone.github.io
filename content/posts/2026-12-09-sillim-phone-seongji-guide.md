@@ -46,16 +46,16 @@ sources:
     url: https://www.samsungsvc.co.kr/info/fee?tab=conflict
     date: 2026-12-09 확인
   - title: 올댓폰 가격노트 — 핸드폰 개통 방법(2026년 7월 6일부터 신규가입·번호이동 본인 추가 인증, 사이트 확인값)
-    url: https://allthatphone.github.io/phone-activation-guide/
+    url: https://note.allthatphone.com/phone-activation-guide/
     date: 2026-12-08
   - title: 올댓폰 가격노트 — 택배 공동구매 실구매가 표(2026년 12월 7일 기준 가격표 확인값)
-    url: https://allthatphone.github.io/group-buy-prices/
+    url: https://note.allthatphone.com/group-buy-prices/
     date: 2026-12-07
 ---
 
 **한 줄 결론:** 신림 성지에서 개통하는 날 **매장에서 반드시 끝낼 일은 두 가지**입니다 — ① 새 폰의 **IMEI·모델·용량이 계약서와 같은지**, ② 계약서의 **할부원금·요금제·유지 기간·부가서비스가 견적 문자와 같은지**. 데이터 옮기기는 집에서 해도 되지만, **옛 폰을 매장에 넘기거나 팔 거라면 백업과 계정 로그아웃을 먼저** 끝내야 다음 사람이 잠금에 걸리지 않고 내 정보도 남지 않습니다.
 
-신림(관악구 신림동·신림역 일대)처럼 견적을 여러 곳에서 받아 보기 쉬운 곳일수록, 정작 개통 당일에는 "이미 정한 조건이니까" 하고 확인을 건너뛰기 쉽습니다. 이 글은 견적을 고른 **다음 날, 매장에 가서 나오기까지**의 순서만 다룹니다. 성지라는 말의 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/), 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에 있습니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
+신림(관악구 신림동·신림역 일대)처럼 견적을 여러 곳에서 받아 보기 쉬운 곳일수록, 정작 개통 당일에는 "이미 정한 조건이니까" 하고 확인을 건너뛰기 쉽습니다. 이 글은 견적을 고른 **다음 날, 매장에 가서 나오기까지**의 순서만 다룹니다. 성지라는 말의 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/), 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에 있습니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
 
 ## 신림 휴대폰 성지 개통 당일, 매장에서 할 일과 집에서 해도 되는 일
 
@@ -69,7 +69,7 @@ sources:
 | 옛 폰 백업·로그아웃·초기화 | 옛 폰을 넘길 때만 | **가능**(넘기지 않을 때) | 넘기기 전에 끝내야 함 |
 | 부가서비스 해지 가능일 메모 | 권장 | 가능 | 계약서에 적힌 날짜를 캘린더에 |
 
-본인 추가 인증과 준비물은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에, 번호이동 전산이 닫히는 시간은 [핸드폰 개통 시간](https://allthatphone.github.io/phone-activation-hours-guide/)에 정리했습니다. 퇴근 뒤 신림으로 간다면 개통 시간부터 확인하세요.
+본인 추가 인증과 준비물은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에, 번호이동 전산이 닫히는 시간은 [핸드폰 개통 시간](https://note.allthatphone.com/phone-activation-hours-guide/)에 정리했습니다. 퇴근 뒤 신림으로 간다면 개통 시간부터 확인하세요.
 
 ## 신림 성지에서 새 폰 받을 때 확인 7가지
 
@@ -84,8 +84,8 @@ sources:
 | 7 | 부가서비스 이름·금액·해지 가능일 | 계약서 | 견적에 없던 부가서비스는 빼 달라고 요청 |
 
 - IMEI는 15자리 기기 고유번호로, eSIM을 포함한 듀얼 SIM 폰은 두 개가 보일 수 있습니다(삼성전자서비스). 계약서에 하나만 적혀 있으면 그중 하나와 맞는지 봅니다.
-- 5~7번을 한 줄 금액으로 바꾸는 계산은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)의 '할부원금 + 의무 기간 요금' 식을 쓰면 됩니다.
-- 계약서 사본(또는 사진)은 꼭 받아 나옵니다. 개통 뒤 첫 청구서를 견적과 맞춰 볼 때 필요합니다([분당 휴대폰 성지 개통 뒤 첫 청구서 확인법](https://allthatphone.github.io/bundang-phone-seongji-guide/)).
+- 5~7번을 한 줄 금액으로 바꾸는 계산은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)의 '할부원금 + 의무 기간 요금' 식을 쓰면 됩니다.
+- 계약서 사본(또는 사진)은 꼭 받아 나옵니다. 개통 뒤 첫 청구서를 견적과 맞춰 볼 때 필요합니다([분당 휴대폰 성지 개통 뒤 첫 청구서 확인법](https://note.allthatphone.com/bundang-phone-seongji-guide/)).
 
 ## 매장에서 1분 기능 확인 — 10일·1개월 기준 때문에
 
@@ -99,7 +99,7 @@ sources:
 | 충전 | 매장 충전기에 꽂아 충전 표시 | 표시가 안 뜨면 케이블·단자 교차 확인 |
 | 문자 | 테스트 문자 한 통 | 아이폰→갤럭시라면 아래 iMessage 항목 확인 |
 
-불량 교환·통화품질 해제·청약철회 기간을 한 표로 보고 싶다면 [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/)의 '개통 뒤 다시 가야 하는 5가지 경우' 표를 보세요.
+불량 교환·통화품질 해제·청약철회 기간을 한 표로 보고 싶다면 [김해 휴대폰 성지 고르는 법](https://note.allthatphone.com/gimhae-phone-seongji-guide/)의 '개통 뒤 다시 가야 하는 5가지 경우' 표를 보세요.
 
 ## 데이터 옮기기 — 바꾸는 방향별로
 
@@ -114,7 +114,7 @@ sources:
 - 스마트 스위치는 **채팅 기록·DRM 보호 미디어·개인 앱 데이터는 옮기지 않습니다**(삼성닷컴). 카카오톡 같은 메신저는 옛 폰에서 앱 안의 대화 백업부터 해 두세요.
 - 아이폰에서 갤럭시로 옮긴 뒤 **iMessage를 끄지 않으면 문자가 갤럭시로 오지 않을 수 있습니다**(삼성전자서비스).
 - 옮겨도 **옛 폰의 데이터는 지워지지 않습니다**(삼성닷컴). 그래서 옮기기와 초기화는 분리해서, 새 폰에서 다 확인한 뒤에 초기화합니다.
-- 새 폰이 eSIM이라면 개통 방법이 다릅니다 — [아이폰 eSIM 전환 방법](https://allthatphone.github.io/iphone-esim-guide/) 참고.
+- 새 폰이 eSIM이라면 개통 방법이 다릅니다 — [아이폰 eSIM 전환 방법](https://note.allthatphone.com/iphone-esim-guide/) 참고.
 
 ## 옛 폰 팔거나 넘기기 전 초기화 순서
 
@@ -129,8 +129,8 @@ sources:
 
 - 갤럭시는 구글 계정이 등록된 채로 **'기기 전체 초기화'가 아닌 다른 방법**으로 초기화하면 FRP(초기화 보호)가 작동해, 다음 사용자가 처음 켤 때 내 구글 계정을 요구받습니다(삼성전자서비스).
 - 아이폰은 Apple 안내대로 **로그아웃 → 모든 콘텐츠 및 설정 지우기**를 하면 나의 찾기와 활성화 잠금이 함께 꺼집니다. 그다음 신뢰할 수 있는 기기 목록에서 옛 폰을 지웁니다(Apple 지원).
-- 옛 폰에 **남은 할부금**이 있으면 번호이동·기기변경 뒤에도 계속 청구됩니다. 남은 할부·위약금은 [번호이동 위약금 조회](https://allthatphone.github.io/phone-penalty-check-guide/)로 먼저 확인하세요.
-- 옛 폰을 공기계로 계속 쓸 계획이라면 [휴대폰 공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)를 참고하세요.
+- 옛 폰에 **남은 할부금**이 있으면 번호이동·기기변경 뒤에도 계속 청구됩니다. 남은 할부·위약금은 [번호이동 위약금 조회](https://note.allthatphone.com/phone-penalty-check-guide/)로 먼저 확인하세요.
+- 옛 폰을 공기계로 계속 쓸 계획이라면 [휴대폰 공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)를 참고하세요.
 
 ## 신림 성지 개통 당일 견적 한 줄 예시 — 기종을 바꾸는 경우
 
@@ -141,9 +141,9 @@ sources:
 | 갤럭시 S25 256GB | KT · 초이스90(9만원) | 115만 5,000원 | **0원** | 기기변경도 0원 |
 | 아이폰16 128GB | LG U+ · 플러스플랜95(9만 5,000원) | 124만 3,000원 | **0원** | — |
 
-- 두 줄 모두 할부원금은 0원이지만 **요금제 월 금액과 유지 기간**은 계약서로 따로 확인해야 같은 조건이 됩니다. 이 값은 12월 7일 하루 기준이며, 최신 기준일과 다른 모델은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다.
-- 모델 출고가와 용량별 가격은 [갤럭시 S25 가격](https://allthatphone.github.io/galaxy-s25-price-spec/)과 [아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/)에 정리했습니다.
-- 매장에 가지 않고 택배로 받는 방식이 궁금하면 [온라인 휴대폰 성지 이용법](https://allthatphone.github.io/online-phone-seongji-guide/)을 보세요.
+- 두 줄 모두 할부원금은 0원이지만 **요금제 월 금액과 유지 기간**은 계약서로 따로 확인해야 같은 조건이 됩니다. 이 값은 12월 7일 하루 기준이며, 최신 기준일과 다른 모델은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다.
+- 모델 출고가와 용량별 가격은 [갤럭시 S25 가격](https://note.allthatphone.com/galaxy-s25-price-spec/)과 [아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/)에 정리했습니다.
+- 매장에 가지 않고 택배로 받는 방식이 궁금하면 [온라인 휴대폰 성지 이용법](https://note.allthatphone.com/online-phone-seongji-guide/)을 보세요.
 
 ## 신림 휴대폰 성지 개통 당일 자주 막히는 지점
 
@@ -156,8 +156,8 @@ sources:
 | 갤럭시로 바꿨는데 일부 문자가 안 옴 | 아이폰 iMessage 켜짐 | 옛 아이폰에서 iMessage 끄기 |
 | 대리인이 대신 개통하러 감 | 신규가입·번호이동 본인 인증 | 본인이 직접 방문(기기변경 조건은 매장에 문의) |
 
-부산에서 성지를 찾는 순서와 계약서 항목은 [부산 휴대폰 성지 찾는 순서](https://allthatphone.github.io/busan-phone-seongji-guide/)에서 다른 각도로 다룹니다.
+부산에서 성지를 찾는 순서와 계약서 항목은 [부산 휴대폰 성지 찾는 순서](https://note.allthatphone.com/busan-phone-seongji-guide/)에서 다른 각도로 다룹니다.
 
 ## 올댓폰에서 신림 성지 시세 보기
 
-올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. **요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매**이고, 입점 매장(성지) 방문 구매는 매장마다 유지 조건이 있을 수 있습니다. 서울·신림 지역 매장 시세는 카페 인증 시세표에서 기준일과 함께 확인하고, 카페 구분과 인증 기준은 [올댓폰 카페 소개](https://allthatphone.github.io/about/)에서 볼 수 있습니다.
+올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. **요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매**이고, 입점 매장(성지) 방문 구매는 매장마다 유지 조건이 있을 수 있습니다. 서울·신림 지역 매장 시세는 카페 인증 시세표에서 기준일과 함께 확인하고, 카페 구분과 인증 기준은 [올댓폰 카페 소개](https://note.allthatphone.com/about/)에서 볼 수 있습니다.

@@ -97,7 +97,7 @@ sources:
 | 256→512GB 추가금 | +25만 3,000원 | +25만 3,000원 | 같음 |
 | 국내 출시 | 2026년 8월 7일 | 2026년 3월 11일 | 플립8이 약 5개월 늦게 나옴 |
 
-256GB에서 플립8은 S26보다 약 19.9% 비쌉니다. 용량 추가금이 두 모델 모두 25만 3,000원이라, 다른 비교와 달리 512GB로 올려도 차이가 줄거나 늘지 않습니다. 용량은 두 모델 사이의 판단 변수가 아니므로 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)으로 따로 정하면 됩니다.
+256GB에서 플립8은 S26보다 약 19.9% 비쌉니다. 용량 추가금이 두 모델 모두 25만 3,000원이라, 다른 비교와 달리 512GB로 올려도 차이가 줄거나 늘지 않습니다. 용량은 두 모델 사이의 판단 변수가 아니므로 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)으로 따로 정하면 됩니다.
 
 ### 두 모델 차이는 10월에 좁아졌다
 
@@ -106,7 +106,7 @@ sources:
 | 플립8 출시(8월 7일) | 168만 3,000원 | 125만 4,000원(출시가) | 42만 9,000원 |
 | S26 인상 후(10월 1일~) | 168만 3,000원 | 140만 3,600원 | 27만 9,400원 |
 
-S26 시리즈가 10월 1일 14만 9,600원씩 오르면서 두 모델 간격이 14만 9,600원 줄었습니다. 플립8은 출시 이후 국내 출고가 변동 보도가 없습니다. 모델별 가격 이력은 [갤럭시Z플립8 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)과 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/)에 있습니다.
+S26 시리즈가 10월 1일 14만 9,600원씩 오르면서 두 모델 간격이 14만 9,600원 줄었습니다. 플립8은 출시 이후 국내 출고가 변동 보도가 없습니다. 모델별 가격 이력은 [갤럭시Z플립8 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)과 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/)에 있습니다.
 
 ## 같은 부품: 칩·메모리·배터리·충전
 
@@ -143,7 +143,7 @@ S26 시리즈가 10월 1일 14만 9,600원씩 오르면서 두 모델 간격이 
 | 플립8 접었을 때 | 75.4 × 85.7 × 13.1mm | 세로 63.9mm 짧고 두께 5.9mm 두꺼움 |
 | 플립8 펼쳤을 때 | 75.4 × 166.9 × 6.1mm | 세로 17.3mm 길고 두께 1.1mm 얇음 |
 
-S26 세로 길이(149.6mm)는 아이폰17과 같은 수준이라, 플립8 vs 아이폰17 비교와 크기 감각이 비슷합니다. 브랜드를 넘어 비교하고 싶다면 [플립8 vs 아이폰17](https://allthatphone.github.io/galaxy-z-flip8-vs-iphone-17/)과 [갤럭시 S26 vs 아이폰17](https://allthatphone.github.io/galaxy-s26-vs-iphone-17/)을 함께 보세요.
+S26 세로 길이(149.6mm)는 아이폰17과 같은 수준이라, 플립8 vs 아이폰17 비교와 크기 감각이 비슷합니다. 브랜드를 넘어 비교하고 싶다면 [플립8 vs 아이폰17](https://note.allthatphone.com/galaxy-z-flip8-vs-iphone-17/)과 [갤럭시 S26 vs 아이폰17](https://note.allthatphone.com/galaxy-s26-vs-iphone-17/)을 함께 보세요.
 
 ## 할부 월액: 한 달 약 1만 2,000원
 
@@ -155,7 +155,7 @@ S26 세로 길이(149.6mm)는 아이폰17과 같은 수준이라, 플립8 vs 아
 | 갤럭시 S26 | 약 6만 2,145원 | 약 149만 1,480원 | 약 4만 2,637원 | 약 153만 4,932원 |
 | 차이 | 약 1만 2,371원 | 약 29만 6,904원 | 약 8,487원 | 약 30만 5,532원 |
 
-할부 기간을 길게 잡을수록 월 차이는 작아 보이지만, 이자 때문에 총 차이는 출고가 차이(27만 9,400원)보다 커집니다. 할부원금·이자 구조는 [휴대폰 할부 — 할부원금·이자 계산](https://allthatphone.github.io/phone-installment-guide/)에, 자급제로 살 때의 경로는 [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/)에 정리했습니다.
+할부 기간을 길게 잡을수록 월 차이는 작아 보이지만, 이자 때문에 총 차이는 출고가 차이(27만 9,400원)보다 커집니다. 할부원금·이자 구조는 [휴대폰 할부 — 할부원금·이자 계산](https://note.allthatphone.com/phone-installment-guide/)에, 자급제로 살 때의 경로는 [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/)에 정리했습니다.
 
 ## 통신사로 사면: 공동구매 가격표 할부원금
 
@@ -167,7 +167,7 @@ S26 세로 길이(149.6mm)는 아이폰17과 같은 수준이라, 플립8 vs 아
 | KT | 초이스110(월 11만원) · 51만 3,000원 | 초이스110(월 11만원) · 0원(가격표 출고가 125만 4,000원 표기) | 51만 3,000원 |
 | LG U+ | 플러스플랜115(월 11만 5,000원) · 47만 3,000원 | 플러스플랜95(월 9만 5,000원) · 0원(소득활동 특판 자격·증빙 안내 있음, 가격표 출고가 125만 4,000원 표기) | 요금제·조건이 달라 같은 줄 비교 안 함 |
 
-같은 요금제로 맞춘 SKT·KT에서 **할부원금 차이는 51만~53만원으로, 출고가 차이 27만 9,400원의 거의 두 배였습니다.** 같은 삼성폰이라도 이 가격표에서는 S26 쪽 지원금이 훨씬 컸습니다. KT·LG U+ S26 줄은 가격표 출고가가 인상 전 값으로 적혀 있어 지금도 같은 조건인지, 요금제 유지 기간은 얼마인지 카페 원문에서 확인해야 합니다. 직접 지원금을 조회하는 방법은 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)에 있습니다.
+같은 요금제로 맞춘 SKT·KT에서 **할부원금 차이는 51만~53만원으로, 출고가 차이 27만 9,400원의 거의 두 배였습니다.** 같은 삼성폰이라도 이 가격표에서는 S26 쪽 지원금이 훨씬 컸습니다. KT·LG U+ S26 줄은 가격표 출고가가 인상 전 값으로 적혀 있어 지금도 같은 조건인지, 요금제 유지 기간은 얼마인지 카페 원문에서 확인해야 합니다. 직접 지원금을 조회하는 방법은 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)에 있습니다.
 
 | 내 상황 | 따져 볼 숫자 |
 |---|---|
@@ -186,16 +186,16 @@ S26 세로 길이(149.6mm)는 아이폰17과 같은 수준이라, 플립8 vs 아
 | 부가서비스·카드·결합·증빙 조건 | 조건 붙은 가격은 조건 없는 가격과 같은 줄에 놓지 않음 |
 | 플립8 화면·힌지 보험 조건 | 접는 화면은 수리 부담이 있어 보험 조건을 함께 확인 |
 
-성지 매장 견적이 맞는지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)에 있습니다. 입점 매장 구매는 매장별 조건이 있을 수 있고, 요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매입니다.
+성지 매장 견적이 맞는지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)에 있습니다. 입점 매장 구매는 매장별 조건이 있을 수 있고, 요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매입니다.
 
 ## 옆 선택지
 
 | 고민 | 비교할 모델 |
 |---|---|
-| 접는 폰을 더 싸게 | [갤럭시 Z플립7](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) 256GB 148만 5,000원 — 플립8보다 19만 8,000원 쌈, 차이는 [플립8 vs 플립7](https://allthatphone.github.io/galaxy-z-flip8-vs-galaxy-z-flip7/) |
-| 바형인데 화면이 더 컸으면 | [갤럭시 S26 vs S26 플러스](https://allthatphone.github.io/galaxy-s26-vs-galaxy-s26-plus/) — S26 플러스 256GB 160만 1,600원 |
-| 바형을 더 싸게 | [갤럭시 S26 FE vs S26](https://allthatphone.github.io/galaxy-s26-fe-vs-galaxy-s26/) |
-| 접어서 태블릿처럼 | [폴드8 vs 플립8](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-flip8/) |
+| 접는 폰을 더 싸게 | [갤럭시 Z플립7](https://note.allthatphone.com/galaxy-z-flip7-price-spec/) 256GB 148만 5,000원 — 플립8보다 19만 8,000원 쌈, 차이는 [플립8 vs 플립7](https://note.allthatphone.com/galaxy-z-flip8-vs-galaxy-z-flip7/) |
+| 바형인데 화면이 더 컸으면 | [갤럭시 S26 vs S26 플러스](https://note.allthatphone.com/galaxy-s26-vs-galaxy-s26-plus/) — S26 플러스 256GB 160만 1,600원 |
+| 바형을 더 싸게 | [갤럭시 S26 FE vs S26](https://note.allthatphone.com/galaxy-s26-fe-vs-galaxy-s26/) |
+| 접어서 태블릿처럼 | [폴드8 vs 플립8](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-flip8/) |
 
 ## 조건별 결론
 

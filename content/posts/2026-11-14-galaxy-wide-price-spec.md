@@ -153,7 +153,7 @@ SKT 전용 삼성폰은 와이드(보급형)와 퀀텀(중급형) 두 줄입니�
 | 갤럭시 A37 | 59만 8,400원 | +12만 8,700원 | 자급제 · 통신 3사 |
 | 갤럭시 퀀텀7 | 71만 7,200원 | +24만 7,500원 | SKT 전용 |
 
-와이드9는 LTE 일반판 A17 LTE와 5G 일반판 A37 사이 가격입니다. **SKT를 계속 쓰고 5G 요금제를 쓰면서 60만원 이하**라면 와이드9가 맞고, 통신사를 옮기거나 자급제로 사야 하면 A17 LTE·A37이 대안입니다. 세대별 퀀텀 가격은 [갤럭시퀀텀 가격](https://allthatphone.github.io/galaxy-quantum-price-spec/) 글에, 일반판·통신사 전용판 A 시리즈 전체는 [갤럭시A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/) 글에 한 표로 정리했습니다.
+와이드9는 LTE 일반판 A17 LTE와 5G 일반판 A37 사이 가격입니다. **SKT를 계속 쓰고 5G 요금제를 쓰면서 60만원 이하**라면 와이드9가 맞고, 통신사를 옮기거나 자급제로 사야 하면 A17 LTE·A37이 대안입니다. 세대별 퀀텀 가격은 [갤럭시퀀텀 가격](https://note.allthatphone.com/galaxy-quantum-price-spec/) 글에, 일반판·통신사 전용판 A 시리즈 전체는 [갤럭시A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/) 글에 한 표로 정리했습니다.
 
 ## 갤럭시 와이드 구매 — SKT에서만 살 때 확인할 것
 
@@ -166,7 +166,7 @@ SKT 전용 삼성폰은 와이드(보급형)와 퀀텀(중급형) 두 줄입니�
 | 출시 혜택 | 와이드9는 출시 때 T다이렉트샵 구매 고객에게 상품권·사은품 행사가 있었음(현재 진행 여부는 판매 페이지 확인) |
 | 이전 모델 재고 | 와이드8·7은 판매처마다 재고가 다름 — 출고가가 아닌 '지원금 뺀 할부원금'으로 비교 |
 
-와이드처럼 출고가가 낮은 폰은 공시지원금이 출고가의 큰 비율을 차지하기 쉬워, **같은 와이드9라도 번호이동이냐 기기변경이냐에 따라 실제 금액 차이가 출고가 차이보다 커질 수 있습니다.** 두 선택의 계산법은 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)와 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글에 따로 정리했습니다.
+와이드처럼 출고가가 낮은 폰은 공시지원금이 출고가의 큰 비율을 차지하기 쉬워, **같은 와이드9라도 번호이동이냐 기기변경이냐에 따라 실제 금액 차이가 출고가 차이보다 커질 수 있습니다.** 두 선택의 계산법은 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)와 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글에 따로 정리했습니다.
 
 ## 할부로 사면 — 와이드9와 와이드8 월 납부 비교
 
@@ -189,4 +189,4 @@ SKT 전용 삼성폰은 와이드(보급형)와 퀀텀(중급형) 두 줄입니�
 | SKT 유지, 성능·얇기 더 필요 | 퀀텀7 | 71만 7,200원, 6.9mm·179g·IP68 |
 | 통신사 이동 계획 / 자급제 필요 | 갤럭시 A17 LTE 또는 A37 | 자급제·통신 3사 모두 판매 |
 
-부모님폰으로 와이드9와 LG U+ 버디5·KT 점프5를 함께 비교한 내용은 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/) 글에, 자급제로 살 수 있는 5G 보급형은 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) 글에 있습니다.
+부모님폰으로 와이드9와 LG U+ 버디5·KT 점프5를 함께 비교한 내용은 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/) 글에, 자급제로 살 수 있는 5G 보급형은 [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/) 글에 있습니다.

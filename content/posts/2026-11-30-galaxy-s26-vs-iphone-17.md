@@ -89,7 +89,7 @@ sources:
 | 최근 인상폭 | +14만 9,600원 | +16만원 | 아이폰17이 1만 400원 더 오름 |
 | 국내 출시 | 2026년 3월 11일 | 2025년 9월 19일 | S26이 약 6개월 늦게 나옴 |
 
-용량을 올릴수록 차이가 커집니다. 512GB를 살 생각이라면 S26 쪽이 9만원 넘게 쌉니다. 두 모델 각각의 가격 이력과 인상 전후 비교는 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/)과 [아이폰17 가격·출고가·스펙](https://allthatphone.github.io/iphone-17-price-spec/)에 있습니다.
+용량을 올릴수록 차이가 커집니다. 512GB를 살 생각이라면 S26 쪽이 9만원 넘게 쌉니다. 두 모델 각각의 가격 이력과 인상 전후 비교는 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/)과 [아이폰17 가격·출고가·스펙](https://note.allthatphone.com/iphone-17-price-spec/)에 있습니다.
 
 ## 스펙 비교: 같은 화면, 다른 카메라 구성
 
@@ -107,7 +107,7 @@ sources:
 | 메모리 | 12GB | 비공개 | — |
 | 색상 | 4가지 | 5가지 | 취향 |
 
-정리하면 **후면 망원과 무게는 갤럭시 S26, 초광각·셀피 화소는 아이폰17**이 앞섭니다. 화면 크기·주사율·저장 용량 구성은 같습니다. 같은 브랜드 상위 모델과의 차이가 궁금하면 [갤럭시 S26 vs S26 울트라](https://allthatphone.github.io/galaxy-s26-vs-galaxy-s26-ultra/), [아이폰17 vs 아이폰17 프로](https://allthatphone.github.io/iphone-17-vs-iphone-17-pro/)를 보세요.
+정리하면 **후면 망원과 무게는 갤럭시 S26, 초광각·셀피 화소는 아이폰17**이 앞섭니다. 화면 크기·주사율·저장 용량 구성은 같습니다. 같은 브랜드 상위 모델과의 차이가 궁금하면 [갤럭시 S26 vs S26 울트라](https://note.allthatphone.com/galaxy-s26-vs-galaxy-s26-ultra/), [아이폰17 vs 아이폰17 프로](https://note.allthatphone.com/iphone-17-vs-iphone-17-pro/)를 보세요.
 
 ## 카메라: '망원'이 필요한지가 갈림길
 
@@ -134,7 +134,7 @@ sources:
 | 갤럭시 S26 512GB 165만 6,600원 | 약 7만 3,300원 | 약 10만 3,700원 | 약 5만 300원 |
 | 아이폰17 512GB 175만원 | 약 7만 7,500원 | 약 10만 9,600원 | 약 5만 3,200원 |
 
-256GB끼리 24개월 기준 월 약 2,100원 차이입니다. 선택약정 25%는 요금에서 빠지는 할인이라 두 모델에 똑같이 적용되므로, **실제 격차를 크게 바꾸는 것은 공시지원금과 판매처 조건**입니다. 갤럭시 신모델은 출시 초 지원금이 크게 붙는 경우가 있어 같은 날 두 모델 견적을 함께 받아 보는 게 좋습니다. 계산 방식은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 카드 청구할인까지 넣는 법은 [스마트폰 할인 제휴카드](https://allthatphone.github.io/carrier-card-discount-guide/)에 있습니다.
+256GB끼리 24개월 기준 월 약 2,100원 차이입니다. 선택약정 25%는 요금에서 빠지는 할인이라 두 모델에 똑같이 적용되므로, **실제 격차를 크게 바꾸는 것은 공시지원금과 판매처 조건**입니다. 갤럭시 신모델은 출시 초 지원금이 크게 붙는 경우가 있어 같은 날 두 모델 견적을 함께 받아 보는 게 좋습니다. 계산 방식은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 카드 청구할인까지 넣는 법은 [스마트폰 할인 제휴카드](https://note.allthatphone.com/carrier-card-discount-guide/)에 있습니다.
 
 ## OS를 바꿀 때 드는 '숨은 비용'
 
@@ -161,15 +161,15 @@ sources:
 | 셀카·영상통화가 잦음 | 아이폰17 — 전면 1,800만 센터 스테이지 |
 | 애플워치·맥·아이패드를 씀 | 아이폰17 |
 | 갤럭시 워치·버즈·탭을 씀 | 갤럭시 S26 |
-| 둘 다 아니고 예산을 더 낮추고 싶음 | [가성비 스마트폰](https://allthatphone.github.io/value-phone-guide/)·[아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) 검토 |
+| 둘 다 아니고 예산을 더 낮추고 싶음 | [가성비 스마트폰](https://note.allthatphone.com/value-phone-guide/)·[아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) 검토 |
 
-두 브랜드의 다른 모델까지 넓혀 보려면 [아이폰 비교하기 — 현행 7종](https://allthatphone.github.io/iphone-compare-lineup/)과 [삼성 최신폰 정리](https://allthatphone.github.io/samsung-latest-phones/)를 참고하세요.
+두 브랜드의 다른 모델까지 넓혀 보려면 [아이폰 비교하기 — 현행 7종](https://note.allthatphone.com/iphone-compare-lineup/)과 [삼성 최신폰 정리](https://note.allthatphone.com/samsung-latest-phones/)를 참고하세요.
 
 ## 사기 전 체크리스트
 
 - 모델명·용량: 갤럭시 S26(플러스·울트라 아님) / 아이폰17(프로·에어·17e 아님) — 견적서 표기 확인
 - 기준가: 256GB 갤럭시 S26 140만 3,600원 · 아이폰17 145만원 — 인상 전 가격으로 적힌 옛 견적과 혼동 주의
 - 지원금: 같은 통신사·같은 요금제로 두 모델 공시지원금을 나란히 받아 선택약정 25%와 비교
-- 자급제: 삼성닷컴·애플 공식 판매가로 사서 통신사 개통 — [갤럭시 자급제 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/) · [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/)
-- 용량: 256GB로 충분한지 — [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)
-- 실구매가: 출고가보다 가입 유형(번호이동·기기변경)과 판매처 조건에서 더 크게 갈림 — [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)
+- 자급제: 삼성닷컴·애플 공식 판매가로 사서 통신사 개통 — [갤럭시 자급제 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/) · [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/)
+- 용량: 256GB로 충분한지 — [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)
+- 실구매가: 출고가보다 가입 유형(번호이동·기기변경)과 판매처 조건에서 더 크게 갈림 — [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)

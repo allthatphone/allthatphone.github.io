@@ -48,7 +48,7 @@ sources:
 
 **한 줄 결론:** SKT 고객이 번호 그대로 폰만 바꾸는 길은 **T다이렉트샵 주문**, **T월드 매장**, **유심 기기변경** 세 가지입니다. 새 폰을 SKT에서 산다면 앞의 둘 중 견적이 나은 쪽을, 폰이 이미 손에 있다면 **유심을 옮겨 끼우는 3단계**로 끝내고 선택약정 25%만 따로 신청하면 됩니다.
 
-통신사를 옮길지 남을지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)에서 먼저 정하세요. 이 글은 **SKT에 남기로 한 다음** 어느 창구에서 어떤 순서로 하는지를 다룹니다. KT 고객이라면 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/), SKT로 옮겨 오는 경우라면 [통신사 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)이 맞습니다.
+통신사를 옮길지 남을지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)에서 먼저 정하세요. 이 글은 **SKT에 남기로 한 다음** 어느 창구에서 어떤 순서로 하는지를 다룹니다. KT 고객이라면 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/), SKT로 옮겨 오는 경우라면 [통신사 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)이 맞습니다.
 
 ## SKT기기변경 3가지 경로 한눈에 비교
 
@@ -64,7 +64,7 @@ sources:
 
 T다이렉트샵 셀프개통 시간(기기변경·신규 월~토 08:00~20:00, 일요일·공휴일 미처리)은 T 다이렉트샵 매거진 안내, 나머지는 SK텔레콤 T world 가입·변경 안내와 유심 기기변경 안내(2026년 11월 23일 확인) 기준입니다. 매장 추가 지원금은 매장마다 달라 표에 넣지 않았습니다.
 
-같은 통신사 안에서 단말만 바꾸는 기기변경은 2026년 7월 6일부터 신규가입·번호이동에 붙은 안면인증 의무 대상이 아닙니다([핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) 참고). 11월 20일부터 T다이렉트샵 신규가입·번호이동 주문에 기본으로 붙는 '가입제한서비스'도 기존 고객에게는 자동 적용되지 않는다고 SK텔레콤이 공지했습니다.
+같은 통신사 안에서 단말만 바꾸는 기기변경은 2026년 7월 6일부터 신규가입·번호이동에 붙은 안면인증 의무 대상이 아닙니다([핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) 참고). 11월 20일부터 T다이렉트샵 신규가입·번호이동 주문에 기본으로 붙는 '가입제한서비스'도 기존 고객에게는 자동 적용되지 않는다고 SK텔레콤이 공지했습니다.
 
 ## SKT 유심기변 3단계 — 자급제폰·쓰던 폰으로 바꿀 때
 
@@ -73,11 +73,11 @@ T다이렉트샵 셀프개통 시간(기기변경·신규 월~토 08:00~20:00, �
 | 1 | 쓰던 폰 전원을 끄고 유심을 뺀다 | 유심 크기(나노)가 새 폰에 맞는지 |
 | 2 | 바꿀 폰에 유심을 넣는다 | 자급제폰 또는 SKT에서 쓸 수 있는 폰인지 |
 | 3 | 전원을 켠다 | 통화·문자·데이터가 되는지 바로 확인 |
-| 4(선택) | 선택약정 25% 신청 | T world·고객센터 1599-0011·매장에서 신청([요금할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/)) |
+| 4(선택) | 선택약정 25% 신청 | T world·고객센터 1599-0011·매장에서 신청([요금할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/)) |
 
 1~3단계는 SK텔레콤 T world 유심 기기변경 안내 그대로이고, 대리점 방문 없이 됩니다. 요금은 유심 기준으로 계속 나가고 기존 유료 서비스도 유지됩니다. 다만 **일부 부가서비스는 유심을 옮길 때 자동 해지될 수 있고**, 새 폰이 지원하지 않는 서비스는 직접 해지해야 하니 쓰는 부가서비스가 많다면 옮기기 전에 114(SKT 폰에서 무료)나 1599-0011로 물어보세요.
 
-다른 통신사에서 산 폰을 SKT 유심으로 쓰려면 그 폰의 **원래 통신사**에 '휴대폰 타사이용'을 신청해야 할 수 있습니다(2008년 7월 1일 이후 출시 기기부터 가능). 자급제폰은 해당하지 않습니다. 자급제폰을 어디서 사는지는 [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/), [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 정리했습니다.
+다른 통신사에서 산 폰을 SKT 유심으로 쓰려면 그 폰의 **원래 통신사**에 '휴대폰 타사이용'을 신청해야 할 수 있습니다(2008년 7월 1일 이후 출시 기기부터 가능). 자급제폰은 해당하지 않습니다. 자급제폰을 어디서 사는지는 [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/), [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 정리했습니다.
 
 ## SKT 유심기변이 안 되는 폰 5가지와 해결
 
@@ -114,7 +114,7 @@ T다이렉트샵 셀프개통 시간(기기변경·신규 월~토 08:00~20:00, �
 | 미성년자 할부 기기변경 | 법정대리인 동의 | 법정대리인 동의가 필요한 업무는 청소년 신규가입·명의변경·할부 기기변경 3가지 |
 | 온라인(T다이렉트샵) | 본인 명의 인증 수단 | 주문 화면 안내에 따름 |
 
-SK텔레콤은 요금 미납, 단말기 압류·가압류·가처분, 개별 약정 위반이 있으면 계약 변경(기기변경 포함)을 거부할 수 있다고 안내합니다. 자녀 명의 폰 서류 전체는 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)에 있습니다.
+SK텔레콤은 요금 미납, 단말기 압류·가압류·가처분, 개별 약정 위반이 있으면 계약 변경(기기변경 포함)을 거부할 수 있다고 안내합니다. 자녀 명의 폰 서류 전체는 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)에 있습니다.
 
 ## SKT 기기변경 위약금 — 공시지원금 약정이 남았을 때 계산
 
@@ -126,7 +126,7 @@ SK텔레콤 안내 기준으로, 기존 공시지원금 약정이 남아 위약�
 | 12개월(365일) 사용 후 | 365일 | 15만원 |
 | 18개월(548일) 사용 후 | 182일 | 약 7만 4,800원 |
 
-지원금 30만원은 계산을 위한 예시 금액이고, 내 약정금액과 남은 일수는 T world 앱 '나의 가입정보'나 고객센터에서 확인하세요. 선택약정 중이라면 지원금 위약금 대신 할인반환금이 생기고, 계산 방법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)과 [요금할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/)에 있습니다. 남은 단말 할부금은 위약금과 따로 계속 냅니다.
+지원금 30만원은 계산을 위한 예시 금액이고, 내 약정금액과 남은 일수는 T world 앱 '나의 가입정보'나 고객센터에서 확인하세요. 선택약정 중이라면 지원금 위약금 대신 할인반환금이 생기고, 계산 방법은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)과 [요금할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/)에 있습니다. 남은 단말 할부금은 위약금과 따로 계속 냅니다.
 
 ## 3G·HD Voice 미지원 폰 SKT기기변경 — 기기 교체 지원 프로그램
 
@@ -139,7 +139,7 @@ SK텔레콤은 **2026년 8월 20일 0시 기준** 3G 기기 사용자와 HD Voic
 | 보상 3 | 월 요금 최대 70% 할인(70만원 한도) | 선택약정 24개월 |
 | 공통 | 교체 후 리필 쿠폰 4장(데이터 2배 또는 음성 20% 추가) | T월드 매장 방문 또는 T다이렉트샵 상담 예약 |
 
-교체 뒤 기존 기기로는 SKT 신규가입·번호이동·유심 기기변경을 할 수 없고, 기존 기기는 반납하지 않아도 됩니다. 임대폰을 쓰는 중이면 먼저 반납해야 하고, 교체 후 기존 요금제 재가입이 제한될 수 있습니다. 보상 1의 기기 출고가는 [갤럭시A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/), [갤럭시 와이드 가격](https://allthatphone.github.io/galaxy-wide-price-spec/), [MIVE 폴더폰(스타일폴더2) 가격](https://allthatphone.github.io/mive-folder-phone-price-spec/)에서 볼 수 있습니다. 부모님이 3G 폴더폰을 쓰신다면 [폴더폰 개통 방법](https://allthatphone.github.io/folder-phone-activation-guide/)도 함께 보세요.
+교체 뒤 기존 기기로는 SKT 신규가입·번호이동·유심 기기변경을 할 수 없고, 기존 기기는 반납하지 않아도 됩니다. 임대폰을 쓰는 중이면 먼저 반납해야 하고, 교체 후 기존 요금제 재가입이 제한될 수 있습니다. 보상 1의 기기 출고가는 [갤럭시A17 가격](https://note.allthatphone.com/galaxy-a17-price-spec/), [갤럭시 와이드 가격](https://note.allthatphone.com/galaxy-wide-price-spec/), [MIVE 폴더폰(스타일폴더2) 가격](https://note.allthatphone.com/mive-folder-phone-price-spec/)에서 볼 수 있습니다. 부모님이 3G 폴더폰을 쓰신다면 [폴더폰 개통 방법](https://note.allthatphone.com/folder-phone-activation-guide/)도 함께 보세요.
 
 ## 내 상황별 SKT기기변경 방법 고르기
 
@@ -152,6 +152,6 @@ SK텔레콤은 **2026년 8월 20일 0시 기준** 3G 기기 사용자와 HD Voic
 | 공시지원금 약정이 아직 남았다 | 위약금 계산 후 결정(완납해야 새 지원금) |
 | 자녀 폰을 할부로 바꾼다 | 법정대리인 동의 + 신분증 지참, 매장 |
 | 3G·HD Voice 미지원 폰을 쓴다 | 기기 교체 지원 프로그램 확인 |
-| 통신사를 옮기는 게 나은지 모르겠다 | [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)부터 |
+| 통신사를 옮기는 게 나은지 모르겠다 | [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)부터 |
 
-새 폰 가격을 비교하고 있다면 SKT 공식몰 정가 외에, 매장 현금가를 한곳에서 보는 방법도 있습니다. 모델별 출고가는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)에 정리했습니다.
+새 폰 가격을 비교하고 있다면 SKT 공식몰 정가 외에, 매장 현금가를 한곳에서 보는 방법도 있습니다. 모델별 출고가는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)에 정리했습니다.

@@ -100,17 +100,17 @@ sources:
 
 | 모델 | 128GB | 256GB | 512GB | 1TB | 2TB | 근거·확인일 |
 |---|---|---|---|---|---|---|
-| [아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) | — | **115만원** | 145만원 | — | — | 애플 스토어 11/10 |
-| [아이폰16](https://allthatphone.github.io/iphone-16-price-spec/) | **129만원** | 미표시 | 미표시 | — | — | 애플 스토어 11/06 |
-| [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/) | — | **145만원** | 175만원 | — | — | 9/10 조정가(언론 3곳) |
-| [아이폰 에어](https://allthatphone.github.io/iphone-air-price-spec/) | — | **179만원** | 209만원 | 269만원 | — | 애플 스토어 11/11 |
-| [아이폰18 프로](https://allthatphone.github.io/iphone-18-pro-price-spec/) | — | **199만원** | 229만원 | 259만원 | 표에서 뺌 | 애플코리아 9/10 보도 |
+| [아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) | — | **115만원** | 145만원 | — | — | 애플 스토어 11/10 |
+| [아이폰16](https://note.allthatphone.com/iphone-16-price-spec/) | **129만원** | 미표시 | 미표시 | — | — | 애플 스토어 11/06 |
+| [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/) | — | **145만원** | 175만원 | — | — | 9/10 조정가(언론 3곳) |
+| [아이폰 에어](https://note.allthatphone.com/iphone-air-price-spec/) | — | **179만원** | 209만원 | 269만원 | — | 애플 스토어 11/11 |
+| [아이폰18 프로](https://note.allthatphone.com/iphone-18-pro-price-spec/) | — | **199만원** | 229만원 | 259만원 | 표에서 뺌 | 애플코리아 9/10 보도 |
 | 아이폰18 프로맥스 | — | **219만원** | 249만원 | 279만원 | 표에서 뺌 | 애플코리아 9/10 보도 |
-| [아이폰 듀오](https://allthatphone.github.io/iphone-duo-price-spec/) | — | **329만원** | 359만원 | 419만원 | 509만원 | 언론 2곳 |
+| [아이폰 듀오](https://note.allthatphone.com/iphone-duo-price-spec/) | — | **329만원** | 359만원 | 419만원 | 509만원 | 언론 2곳 |
 
 - **'미표시'**: 아이폰16은 애플 스토어에 128GB 가격만 나와 있어 256·512GB와 아이폰16 플러스는 넣지 않았습니다.
 - **'표에서 뺌'**: 아이폰18 프로·프로맥스 2TB는 보도마다 가격이 달라 확인될 때까지 비워 둡니다.
-- 아이폰18 프로맥스 세부 정보는 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/) 글에 함께 있습니다.
+- 아이폰18 프로맥스 세부 정보는 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/) 글에 함께 있습니다.
 
 ## 가격 순서로 줄 세운 아이폰 17가지 구성
 
@@ -190,7 +190,7 @@ sources:
 | 아이폰18 프로맥스 256GB | 219만원 | 월 약 9만 1,300원 | 월 약 6만 800원 |
 | 아이폰 듀오 256GB | 329만원 | 월 약 13만 7,100원 | 월 약 9만 1,400원 |
 
-예산 구간별로 갤럭시까지 넣어 비교하려면 [스마트폰 추천 가격대별](https://allthatphone.github.io/phone-by-budget/) 글을 보세요.
+예산 구간별로 갤럭시까지 넣어 비교하려면 [스마트폰 추천 가격대별](https://note.allthatphone.com/phone-by-budget/) 글을 보세요.
 
 ## 아이폰 용량 고르기 — 256GB와 512GB, 30만원의 값
 
@@ -204,24 +204,24 @@ sources:
 | 게임 여러 개를 동시에 설치 | 512GB | 대형 게임 하나가 수십 GB |
 | 1TB 이상이 필요함 | 18 프로 1TB(259만원) | 같은 1TB 에어(269만원)보다 10만원 쌈 |
 
-용량을 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 단계별로 정리했습니다.
+용량을 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 단계별로 정리했습니다.
 
 ## 지금 애플에서 안 파는 아이폰과 그 가격
 
 | 모델 | 애플 공식 판매 | 마지막 공식가·출시가 | 지금 사는 방법 |
 |---|---|---|---|
-| [아이폰17 프로·프로맥스](https://allthatphone.github.io/iphone-17-pro-price-spec/) | 2026년 9월 10일 종료 | 256GB 179만원 · 199만원(출시가) | 통신사·유통사 재고 |
-| [아이폰16 프로·프로맥스](https://allthatphone.github.io/iphone-16-pro-price-spec/) | 2025년 9월 종료 | 128GB 155만원 · 256GB 190만원(출시가) | 판매처 재고·공기계 |
-| [아이폰15](https://allthatphone.github.io/iphone-15-price-spec/) | 2025년 9월 종료 | 128GB 125만원(출시가) | 판매처 재고·공기계 |
+| [아이폰17 프로·프로맥스](https://note.allthatphone.com/iphone-17-pro-price-spec/) | 2026년 9월 10일 종료 | 256GB 179만원 · 199만원(출시가) | 통신사·유통사 재고 |
+| [아이폰16 프로·프로맥스](https://note.allthatphone.com/iphone-16-pro-price-spec/) | 2025년 9월 종료 | 128GB 155만원 · 256GB 190만원(출시가) | 판매처 재고·공기계 |
+| [아이폰15](https://note.allthatphone.com/iphone-15-price-spec/) | 2025년 9월 종료 | 128GB 125만원(출시가) | 판매처 재고·공기계 |
 | 아이폰18(일반) | 국내 미출시 | 공식 가격 없음 | — |
 
-단종 모델은 판매처마다 재고 가격이 달라 공식가 비교가 의미가 없습니다. 같은 돈이면 현행 모델과 비교해 보고, 재고·공기계로 살 때 확인할 점은 [휴대폰 공기계 구매](https://allthatphone.github.io/unlocked-used-guide/) 글을 참고하세요.
+단종 모델은 판매처마다 재고 가격이 달라 공식가 비교가 의미가 없습니다. 같은 돈이면 현행 모델과 비교해 보고, 재고·공기계로 살 때 확인할 점은 [휴대폰 공기계 구매](https://note.allthatphone.com/unlocked-used-guide/) 글을 참고하세요.
 
 ## 아이폰 구매 경로별로 실제 내는 돈
 
-- **애플 공식 스토어(자급제)**: 위 표 가격 그대로입니다. 약정·요금제 조건이 없고, 쓰던 유심을 옮기거나 eSIM으로 개통합니다. 에어·듀오는 eSIM 전용이라 개통 순서를 미리 보세요 — [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/).
-- **쿠팡·오픈마켓 등 자급제 판매처**: 같은 자급제라도 카드 할인·쿠폰으로 정가보다 낮아질 때가 있습니다. 판매처별 차이는 [아이폰 자급제 구매](https://allthatphone.github.io/iphone-unlocked-buy-guide/) 글에 있습니다.
-- **통신사·유통점**: 출고가에서 공시지원금(또는 선택약정 25% 요금 할인)과 유통점 추가지원금을 뺀 값이 할부원금입니다. 대신 요금제 유지 기간·부가서비스 조건이 붙을 수 있습니다. 계산은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)과 [자급제 vs 통신사 구매](https://allthatphone.github.io/unlocked-vs-carrier/)를 보세요.
+- **애플 공식 스토어(자급제)**: 위 표 가격 그대로입니다. 약정·요금제 조건이 없고, 쓰던 유심을 옮기거나 eSIM으로 개통합니다. 에어·듀오는 eSIM 전용이라 개통 순서를 미리 보세요 — [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/).
+- **쿠팡·오픈마켓 등 자급제 판매처**: 같은 자급제라도 카드 할인·쿠폰으로 정가보다 낮아질 때가 있습니다. 판매처별 차이는 [아이폰 자급제 구매](https://note.allthatphone.com/iphone-unlocked-buy-guide/) 글에 있습니다.
+- **통신사·유통점**: 출고가에서 공시지원금(또는 선택약정 25% 요금 할인)과 유통점 추가지원금을 뺀 값이 할부원금입니다. 대신 요금제 유지 기간·부가서비스 조건이 붙을 수 있습니다. 계산은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)과 [자급제 vs 통신사 구매](https://note.allthatphone.com/unlocked-vs-carrier/)를 보세요.
 
 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 위 정가가 공동구매나 입점 매장 조건에서 얼마까지 내려가는지는 아래 올댓폰 카페 안내에서 모델별로 확인할 수 있습니다(입점 매장 구매는 매장별 조건이 있을 수 있습니다).
 
@@ -238,4 +238,4 @@ sources:
 | 큰 화면 프로 | 아이폰18 프로맥스 256GB | 219만원 |
 | 펼치는 큰 화면이 필요한 폴더블 | 아이폰 듀오 256GB | 329만원 |
 
-모델을 정했다면 각 모델 글에서 전작 비교와 색상·용량 FAQ를 확인하고, 사전예약 일정이 궁금하면 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)을 보세요.
+모델을 정했다면 각 모델 글에서 전작 비교와 색상·용량 FAQ를 확인하고, 사전예약 일정이 궁금하면 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)을 보세요.

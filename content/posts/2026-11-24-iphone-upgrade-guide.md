@@ -56,7 +56,7 @@ sources:
 
 **한 줄 결론:** 아이폰 기기변경은 **① 통신사 계약(또는 자급제 등록) → ② 번호 옮기기(유심 0원·eSIM 2,750원) → ③ 빠른 시작으로 데이터 전송** 순서입니다. 옛 아이폰은 ③이 끝날 때까지 **지우지 말고 옆에 두는 것**이 가장 중요합니다.
 
-통신사별 계약 절차는 이미 따로 정리했습니다 — [SKT 기기변경 방법](https://allthatphone.github.io/skt-upgrade-guide/), [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/). 이 글은 그 계약 뒤에 아이폰 사용자만 거치는 단계, 즉 번호와 데이터를 새 아이폰으로 옮기고 옛 아이폰을 정리하는 순서를 처음부터 끝까지 다룹니다.
+통신사별 계약 절차는 이미 따로 정리했습니다 — [SKT 기기변경 방법](https://note.allthatphone.com/skt-upgrade-guide/), [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/). 이 글은 그 계약 뒤에 아이폰 사용자만 거치는 단계, 즉 번호와 데이터를 새 아이폰으로 옮기고 옛 아이폰을 정리하는 순서를 처음부터 끝까지 다룹니다.
 
 ## 내 상황은 어느 경로? — 아이폰 기기변경 5가지
 
@@ -70,7 +70,7 @@ sources:
 | ④ 옛 아이폰도 eSIM 사용 중 | eSIM 빠른 전송이 뜨면 그대로, 안 뜨면 eSIM 재발급 | 0원 또는 2,750원 | 불필요 |
 | ⑤ 갤럭시 → 아이폰 | 유심 옮기기 또는 eSIM 새로 발급(국내 통신사는 Android→iPhone eSIM 전송 목록에 없음) | 0원 또는 2,750원 | 불필요 |
 
-금액은 SK텔레콤 T 다이렉트샵 안내 기준이며, KT도 eSIM 발급비를 2,750원(후청구)으로 안내합니다. 자급제 아이폰을 어디서 사는지는 [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/), 유심·eSIM 개통 자체가 처음이라면 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에 경로별 단계가 있습니다.
+금액은 SK텔레콤 T 다이렉트샵 안내 기준이며, KT도 eSIM 발급비를 2,750원(후청구)으로 안내합니다. 자급제 아이폰을 어디서 사는지는 [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/), 유심·eSIM 개통 자체가 처음이라면 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에 경로별 단계가 있습니다.
 
 ## 아이폰 기기변경 전체 순서 — 10단계
 
@@ -87,7 +87,7 @@ sources:
 | 9 | 전송 완료까지 두 폰 가까이·전원 유지, 전화 걸어 개통 확인 | 두 아이폰 | 데이터 일부만 옮겨짐 |
 | 10 | 옛 아이폰 Apple Watch 해제 → 로그아웃 → 모든 콘텐츠 지우기 | 옛 아이폰 | 활성화 잠금으로 판매·보상 불가 |
 
-1번은 [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/)에, 4번 뒤 선택약정 신청은 [선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/)에 순서가 있습니다.
+1번은 [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/)에, 4번 뒤 선택약정 신청은 [선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/)에 순서가 있습니다.
 
 ## 데이터 옮기기 — 빠른 시작 두 가지 선택지
 
@@ -119,11 +119,11 @@ Apple 안내대로라면 새 아이폰에서 요금제가 활성화되는 순간
 
 | 통신사 | 통신사폰 아이폰 기기변경 | 자급제 아이폰 유심 기기변경 | 정리 글 |
 |---|---|---|---|
-| SKT | T 다이렉트샵·매장 주문 → 개통 | 쓰던 유심 옮기기, eSIM은 T world에서 발급 | [SKT 기기변경 방법](https://allthatphone.github.io/skt-upgrade-guide/) |
-| KT | KT닷컴 기변익스프레스 7단계 | KT닷컴 휴대폰 등록(IMEI·EID) 후 유심·eSIM | [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/) |
+| SKT | T 다이렉트샵·매장 주문 → 개통 | 쓰던 유심 옮기기, eSIM은 T world에서 발급 | [SKT 기기변경 방법](https://note.allthatphone.com/skt-upgrade-guide/) |
+| KT | KT닷컴 기변익스프레스 7단계 | KT닷컴 휴대폰 등록(IMEI·EID) 후 유심·eSIM | [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/) |
 | LG U+ | 유플러스닷컴·매장 | 공식 절차 확인 중 | 공식 안내 확인 뒤 정리 예정 |
 
-통신사를 바꾸면서 아이폰을 사는 경우는 기기변경이 아니라 번호이동입니다. 지원금 차이와 잃는 혜택은 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)에서 비교하세요.
+통신사를 바꾸면서 아이폰을 사는 경우는 기기변경이 아니라 번호이동입니다. 지원금 차이와 잃는 혜택은 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)에서 비교하세요.
 
 ## 옛 아이폰 정리 — 팔거나 보상 판매하기 전 6단계
 
@@ -160,7 +160,7 @@ Apple이 판매·양도·보상 판매 전에 하라고 안내하는 순서입�
 | 약정이 남은 분 | 같은 통신사 기기변경으로 위약금 유예 조건부터 확인 |
 | 옛 폰을 팔 분 | 전송·개통 확인 → 로그아웃 → 지우기(eSIM 프로필 포함) 순서 |
 
-새 아이폰 가격은 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/)에서 모델·용량별로, 모델 간 차이는 [아이폰 비교하기](https://allthatphone.github.io/iphone-compare-lineup/)에서 볼 수 있습니다. 최신 모델은 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)·[아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)·[아이폰 에어 가격](https://allthatphone.github.io/iphone-air-price-spec/) 글에 출고가와 할부 계산이 있습니다.
+새 아이폰 가격은 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/)에서 모델·용량별로, 모델 간 차이는 [아이폰 비교하기](https://note.allthatphone.com/iphone-compare-lineup/)에서 볼 수 있습니다. 최신 모델은 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)·[아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)·[아이폰 에어 가격](https://note.allthatphone.com/iphone-air-price-spec/) 글에 출고가와 할부 계산이 있습니다.
 
 ## 실제 구매가는 어디서 보나
 

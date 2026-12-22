@@ -114,7 +114,7 @@ sources:
 | 한 손 크기, 가격 우선 | 기본 S26 |
 | 아이폰과 고민 중(256GB 기준) | 아이폰18 프로맥스 219만원보다 울트라가 24만 3,000원 쌈 |
 
-아이폰 상위 모델 가격은 [아이폰18 프로 가격 총정리](https://allthatphone.github.io/iphone-18-pro-price-spec/), 폴더블과 비교하려면 [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)을 함께 보세요.
+아이폰 상위 모델 가격은 [아이폰18 프로 가격 총정리](https://note.allthatphone.com/iphone-18-pro-price-spec/), 폴더블과 비교하려면 [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)을 함께 보세요.
 
 ## 갤럭시 S26 울트라 스펙에서 전작과 달라진 점
 

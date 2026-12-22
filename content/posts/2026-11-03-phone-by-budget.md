@@ -105,7 +105,7 @@ sources:
 | 아이폰18 프로맥스 | 219만원 | +20만원 |
 | 아이폰 듀오 | 329만원 | +110만원 |
 
-아이폰17에서 프로로 올라가는 54만원이 가장 큰 고민 구간입니다. 용량은 아이폰17 기준 256GB→512GB가 30만원입니다(145만원→175만원). 일반 아이폰18은 아직 국내에 나오지 않았습니다. 자세한 가격은 [아이폰18 프로 가격 총정리](https://allthatphone.github.io/iphone-18-pro-price-spec/)와 [아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/)에 정리했습니다.
+아이폰17에서 프로로 올라가는 54만원이 가장 큰 고민 구간입니다. 용량은 아이폰17 기준 256GB→512GB가 30만원입니다(145만원→175만원). 일반 아이폰18은 아직 국내에 나오지 않았습니다. 자세한 가격은 [아이폰18 프로 가격 총정리](https://note.allthatphone.com/iphone-18-pro-price-spec/)와 [아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/)에 정리했습니다.
 
 ## 삼성 핸드폰 신형 가격 — 갤럭시 최신폰 단계별 차이
 
@@ -117,7 +117,7 @@ sources:
 | 갤럭시 S26 울트라 | 194만 7,000원 | +26만 4,000원 |
 | 갤럭시 Z폴드8 | 227만 8,100원 | +33만 1,100원 |
 
-S26 세 모델은 10월에 같은 금액(14만 9,600원)이 올라 모델 간 차이는 출시 때와 같습니다. 울트라 용량별 가격은 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/), 폴더블은 [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)에서 볼 수 있습니다.
+S26 세 모델은 10월에 같은 금액(14만 9,600원)이 올라 모델 간 차이는 출시 때와 같습니다. 울트라 용량별 가격은 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/), 폴더블은 [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)에서 볼 수 있습니다.
 
 ## 스마트폰 구매·할인 — 출고가보다 싸게 사는 구조
 

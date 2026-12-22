@@ -87,7 +87,7 @@ sources:
 
 효도폰은 **부모님·어르신이 쓰기 쉽게 고른 휴대폰**을 부르는 말이고, 그런 이름의 전용 제품이 따로 있는 것은 아닙니다. 2026년 지금은 크게 두 갈래입니다. 카카오톡·사진을 쓰시는 분께는 **저가 갤럭시 + 쉬운 사용 모드**, 통화·문자만 쓰시는 분께는 **폴더폰**입니다.
 
-이 글은 스마트폰형 효도폰을 중심으로 정리했습니다. 폴더폰형은 [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/)에 모델별로 따로 있습니다.
+이 글은 스마트폰형 효도폰을 중심으로 정리했습니다. 폴더폰형은 [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/)에 모델별로 따로 있습니다.
 
 ## 효도폰 가격 비교 — 스마트폰형 4종 + 폴더폰 1종
 
@@ -132,7 +132,7 @@ sources:
 | 같은 통신사 기기변경 | 와이드9(SKT)·점프5(KT)·버디5(LG U+), A17 LTE | 번호·결합 할인 유지, 매장에서 설정 도움 | 남은 약정·할인반환금 |
 | 다른 통신사로 번호이동 | 위와 같음 | 가입 유형별 지원금 차이 | 가족 결합 해지 영향, 3개월 내 재이동 제한 |
 
-약정 없이 사는 쪽과 지원금을 받는 쪽의 2년 총비용은 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에서, 기기변경과 번호이동 중 어느 쪽이 나은지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)에서 계산식으로 따져 볼 수 있습니다.
+약정 없이 사는 쪽과 지원금을 받는 쪽의 2년 총비용은 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에서, 기기변경과 번호이동 중 어느 쪽이 나은지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)에서 계산식으로 따져 볼 수 있습니다.
 
 ## 효도폰 조건별 결론
 
@@ -142,17 +142,17 @@ sources:
 | SKT 유지, 큰 화면·배터리 중시 | 갤럭시 와이드9 | 통신사 전용 3종 중 가장 낮은 46만 9,700원, 6.7형·5,000mAh |
 | LG U+ 유지, 생활 방수·저장공간 확장 필요 | 갤럭시 버디5 | IP54, microSD 최대 2TB |
 | KT 유지, AI 기능(통화 녹음 요약 등)도 원하심 | 갤럭시 점프5 | A27 5G 기반, 54만 5,600원 |
-| 통화·문자만, 버튼이 편한 게 우선 | 폴더폰(스타일폴더2) | 23만 7,600원, [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) 참고 |
+| 통화·문자만, 버튼이 편한 게 우선 | 폴더폰(스타일폴더2) | 23만 7,600원, [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/) 참고 |
 | 원래 아이폰을 쓰심 | 쓰던 아이폰 + 보조 접근 | 새로 사지 않고 화면만 단순하게 |
 
-같은 저가 갤럭시를 자녀용으로 쓰는 방법은 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)에, 예산을 더 넓혀 비교하려면 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)에 정리했습니다.
+같은 저가 갤럭시를 자녀용으로 쓰는 방법은 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)에, 예산을 더 넓혀 비교하려면 [가격대별 스마트폰 추천](https://note.allthatphone.com/phone-by-budget/)에 정리했습니다.
 
 ## 부모님 폰 바꿀 때 함께 보면 좋은 글
 
 | 궁금한 것 | 글 |
 |---|---|
-| 큰 화면 폰만 모아 보기 | [큰 화면 휴대폰 추천](https://allthatphone.github.io/big-screen-phone-guide/) |
-| 가성비 폰 고르기 | [가성비 휴대폰 추천](https://allthatphone.github.io/value-phone-guide/) |
-| 스마트폰형 효도폰 대표 모델 | [갤럭시 A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/) |
-| 통신사 전용 모델 세대별 가격 | [갤럭시 와이드](https://allthatphone.github.io/galaxy-wide-price-spec/) · [갤럭시 버디](https://allthatphone.github.io/galaxy-buddy-price-spec/) · [갤럭시 퀀텀](https://allthatphone.github.io/galaxy-quantum-price-spec/) |
-| 부모님 명의 그대로 바꿀 때 | [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/) |
+| 큰 화면 폰만 모아 보기 | [큰 화면 휴대폰 추천](https://note.allthatphone.com/big-screen-phone-guide/) |
+| 가성비 폰 고르기 | [가성비 휴대폰 추천](https://note.allthatphone.com/value-phone-guide/) |
+| 스마트폰형 효도폰 대표 모델 | [갤럭시 A17 가격](https://note.allthatphone.com/galaxy-a17-price-spec/) |
+| 통신사 전용 모델 세대별 가격 | [갤럭시 와이드](https://note.allthatphone.com/galaxy-wide-price-spec/) · [갤럭시 버디](https://note.allthatphone.com/galaxy-buddy-price-spec/) · [갤럭시 퀀텀](https://note.allthatphone.com/galaxy-quantum-price-spec/) |
+| 부모님 명의 그대로 바꿀 때 | [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/) |

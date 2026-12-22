@@ -107,7 +107,7 @@ A37 국내 출고가는 출시 뒤 바뀌지 않았습니다. 2026년 10월 1일
 | 통신사 24개월 할부(연 5.9%) | 2만 6,494원 | 63만 5,868원(이자 3만 7,468원) | 공시지원금 또는 선택약정 중 하나 |
 | 통신사 36개월 할부(연 5.9%) | 1만 8,177원(36개월) | 65만 4,386원(이자 5만 5,986원) | 3년 동안 위약 조건 |
 
-자급제는 요금제를 따로 고를 수 있어 알뜰폰과 묶으면 총비용이 가장 낮아지기 쉽고, 통신사 구매는 공시지원금이나 선택약정(요금 25% 할인)으로 할부원금·요금이 줄어드는 대신 일정 기간 요금제 조건이 붙습니다. 두 방식의 손익 계산은 [자급제 vs 통신사 비교](https://allthatphone.github.io/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글에 정리했습니다. 할부이자 계산 방식은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/) 글과 같은 SK텔레콤 원리금 균등 산식입니다.
+자급제는 요금제를 따로 고를 수 있어 알뜰폰과 묶으면 총비용이 가장 낮아지기 쉽고, 통신사 구매는 공시지원금이나 선택약정(요금 25% 할인)으로 할부원금·요금이 줄어드는 대신 일정 기간 요금제 조건이 붙습니다. 두 방식의 손익 계산은 [자급제 vs 통신사 비교](https://note.allthatphone.com/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글에 정리했습니다. 할부이자 계산 방식은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/) 글과 같은 SK텔레콤 원리금 균등 산식입니다.
 
 ## 갤럭시 A37 vs 갤럭시 S26 — 80만원 차이로 달라지는 것
 
@@ -121,7 +121,7 @@ A37 국내 출고가는 출시 뒤 바뀌지 않았습니다. 2026년 10월 1일
 | 배터리 | 5,000mAh | 4,300mAh |
 | 무게 | 196g | 167g |
 
-정리하면 A37은 **화면과 배터리 크기는 오히려 크고**, S26은 **망원 카메라·메모리 두 배·더 빠른 칩·가벼운 무게**에 돈을 쓰는 구조입니다. 사진을 멀리서 당겨 찍거나 게임을 오래 하는 쪽이 아니면 80만원 차이를 다 체감하기는 어렵습니다. S26 가격과 용량별 차이는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/) 글을 보세요.
+정리하면 A37은 **화면과 배터리 크기는 오히려 크고**, S26은 **망원 카메라·메모리 두 배·더 빠른 칩·가벼운 무게**에 돈을 쓰는 구조입니다. 사진을 멀리서 당겨 찍거나 게임을 오래 하는 쪽이 아니면 80만원 차이를 다 체감하기는 어렵습니다. S26 가격과 용량별 차이는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/) 글을 보세요.
 
 ## 60만원 전후, 다른 선택지와 가격 위치
 
@@ -134,7 +134,7 @@ A37 국내 출고가는 출시 뒤 바뀌지 않았습니다. 2026년 10월 1일
 | 아이폰17e 256GB(애플 공식가) | 115만원 | +55만 1,600원 | 아이폰 생태계, 256GB 기본 |
 | 갤럭시 S26 256GB | 140만 3,600원 | +80만 5,200원 | 망원 카메라·고성능 |
 
-통신사 전용 모델(버디5·점프5)은 한 통신사에서만 팔고, A37은 자급제와 통신 3사 모두에서 살 수 있다는 점이 다릅니다. 부모님 폰이나 학생 폰으로 비교 중이면 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글에 모델별 출고가를 모았고, 아이폰 쪽 최저가는 [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/) 글에 있습니다. 가격대 전체는 [스마트폰 추천(가격대별)](https://allthatphone.github.io/phone-by-budget/) 글을 참고하세요.
+통신사 전용 모델(버디5·점프5)은 한 통신사에서만 팔고, A37은 자급제와 통신 3사 모두에서 살 수 있다는 점이 다릅니다. 부모님 폰이나 학생 폰으로 비교 중이면 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글에 모델별 출고가를 모았고, 아이폰 쪽 최저가는 [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/) 글에 있습니다. 가격대 전체는 [스마트폰 추천(가격대별)](https://note.allthatphone.com/phone-by-budget/) 글을 참고하세요.
 
 ## 128GB 한 가지 — 용량은 이렇게 판단
 
@@ -147,7 +147,7 @@ A37 국내 출고가는 출시 뒤 바뀌지 않았습니다. 2026년 10월 1일
 | 4K 영상을 자주 찍고 폰에 보관 | 빠듯함 | 클라우드 유료 요금제 또는 256GB 모델(S 시리즈) |
 | 고사양 게임 여러 개 설치 | 빠듯함(메모리 6GB) | 12GB 메모리 S 시리즈 |
 
-용량 계산 방법은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/) 글에 단계별로 정리했습니다.
+용량 계산 방법은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/) 글에 단계별로 정리했습니다.
 
 ## 조건별 결론 — 갤럭시 A37이 맞는 사람
 
@@ -160,7 +160,7 @@ A37 국내 출고가는 출시 뒤 바뀌지 않았습니다. 2026년 10월 1일
 | 통신사를 옮기지 않고 할부로 | 공시지원금·선택약정 비교 후 결정 — 이자 2년 3만 7,468원 |
 | 요금제를 따로 고르고 싶음 | 자급제(삼성닷컴 카드 무이자 할부 안내) |
 
-번호이동과 기기변경 중 어느 쪽이 유리한지는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) 글에서 확인할 수 있습니다.
+번호이동과 기기변경 중 어느 쪽이 유리한지는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) 글에서 확인할 수 있습니다.
 
 ## 갤럭시A37 스펙에서 알아둘 점
 

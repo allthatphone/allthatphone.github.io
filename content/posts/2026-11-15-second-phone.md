@@ -78,7 +78,7 @@ sources:
 
 **한 줄 결론:** 세컨폰은 **"무엇을 나누고 싶은가"**로 고르면 됩니다. 전화·문자만 나누면 번호만 추가(월 3,850원), 본인인증·앱 가입까지 되는 두 번째 번호가 필요하면 eSIM 듀얼심, 업무 카톡·업무 앱까지 완전히 떼려면 기기를 한 대 더(23만 7,600원~31만 9,000원부터) 사는 것이 맞습니다.
 
-'세컨폰 추천'을 찾는 사람 대부분은 모델 이름보다 "두 번째 번호를 가장 싸게, 불편 없이 쓰는 방법"을 알고 싶어 합니다. 그래서 이 글은 기기 추천표보다 먼저 **방법 3가지의 차이**부터 정리합니다. 모델별 자세한 가격은 [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/)·[갤럭시 A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/)·[갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/)에 있습니다.
+'세컨폰 추천'을 찾는 사람 대부분은 모델 이름보다 "두 번째 번호를 가장 싸게, 불편 없이 쓰는 방법"을 알고 싶어 합니다. 그래서 이 글은 기기 추천표보다 먼저 **방법 3가지의 차이**부터 정리합니다. 모델별 자세한 가격은 [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/)·[갤럭시 A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/)·[갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/)에 있습니다.
 
 ## 세컨폰 vs 1폰 2번호 — 방법 3가지 한 표
 
@@ -116,12 +116,12 @@ eSIM 전용 두 번째 번호 요금제는 2022년 9월 듀얼심 도입 때 SKT
 
 | 용도 | 추천 기기 | 출고가 | 왜 이 모델인가 | 자세한 글 |
 |---|---|---|---|---|
-| 통화·문자 위주 업무폰 | 스타일폴더2(폴더폰) | 23만 7,600원 | 가장 싸고 배터리 부담이 적음, 카카오톡 등 앱 지원 보도 | [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) |
-| 카톡·업무 앱용 세컨폰 | 갤럭시 A17 LTE | 31만 9,000원 | 자급제·통신 3사 모두 판매, 스마트폰 중 최저가 | [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/) |
-| SKT로 두 번째 회선 | 갤럭시 와이드9 | 46만 9,700원 | SKT 전용 보급형 | [갤럭시 와이드 가격](https://allthatphone.github.io/galaxy-wide-price-spec/) |
-| 5G·오래 쓸 세컨폰 | 갤럭시 A37 5G | 59만 8,400원 | 국내 일반판 5G 보급형 | [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) |
-| 아이폰으로 통일 | 아이폰17e | 256GB 115만원(애플 공식) | 나노 유심 + eSIM 지원, iOS 업무 앱 그대로 | [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/) |
-| 최대한 싸게 | 쓰던 폰·공기계 | 0원~ | 유심만 꽂으면 됨 | [공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/) |
+| 통화·문자 위주 업무폰 | 스타일폴더2(폴더폰) | 23만 7,600원 | 가장 싸고 배터리 부담이 적음, 카카오톡 등 앱 지원 보도 | [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/) |
+| 카톡·업무 앱용 세컨폰 | 갤럭시 A17 LTE | 31만 9,000원 | 자급제·통신 3사 모두 판매, 스마트폰 중 최저가 | [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/) |
+| SKT로 두 번째 회선 | 갤럭시 와이드9 | 46만 9,700원 | SKT 전용 보급형 | [갤럭시 와이드 가격](https://note.allthatphone.com/galaxy-wide-price-spec/) |
+| 5G·오래 쓸 세컨폰 | 갤럭시 A37 5G | 59만 8,400원 | 국내 일반판 5G 보급형 | [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/) |
+| 아이폰으로 통일 | 아이폰17e | 256GB 115만원(애플 공식) | 나노 유심 + eSIM 지원, iOS 업무 앱 그대로 | [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/) |
+| 최대한 싸게 | 쓰던 폰·공기계 | 0원~ | 유심만 꽂으면 됨 | [공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/) |
 
 세컨폰은 **"메인폰과 같은 운영체제"**를 고르면 편합니다. 업무 앱·메신저 로그인 방식이 같아서 설정을 그대로 옮길 수 있기 때문입니다. 반대로 업무와 개인을 확실히 떼고 싶다면 일부러 폴더폰처럼 기능이 적은 기기를 두는 것도 방법입니다.
 
@@ -134,7 +134,7 @@ eSIM 전용 두 번째 번호 요금제는 2022년 9월 듀얼심 도입 때 SKT
 | 회사 업무 카톡을 개인 카톡과 나누고 싶다(아이폰) | 세컨드폰 | 아이폰 한 대로는 카톡 두 계정 동시 사용 방법이 없음 |
 | 회사 업무 카톡을 나누고 싶다(갤럭시) | eSIM + 듀얼 메신저 또는 세컨드폰 | 듀얼 메신저 카톡은 기기 이전 때 데이터가 안 옮겨짐(삼성전자서비스) |
 | 자급제 갤럭시를 쓰는 중 | eSIM 듀얼심 | 자급제는 통신사 가상번호 부가서비스 미지원 |
-| 아이들 연락용·공부용 두 번째 폰 | 키즈폰·공신폰 | [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 참고 |
+| 아이들 연락용·공부용 두 번째 폰 | 키즈폰·공신폰 | [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 참고 |
 
 ## 세컨드폰 개통 — 두 번째 회선 만들 때 순서
 
@@ -144,8 +144,8 @@ eSIM 전용 두 번째 번호 요금제는 2022년 9월 듀얼심 도입 때 SKT
 | 2 | 가상번호: 통신사 앱·고객센터에서 부가서비스 가입 | 갤럭시 자급제는 앱·기능 미지원 |
 | 3 | eSIM: 내 폰이 eSIM 지원 기종인지 확인(아이폰XS 이후, 갤럭시 Z폴드4·플립4 이후 등) | 보급형 갤럭시는 국내판 eSIM 지원 여부를 제품 페이지에서 확인 |
 | 4 | 두 번째 회선 신규가입(온라인 셀프개통 또는 매장) | 2026년 7월 6일부터 신규가입은 신분증 + 추가 본인 확인 |
-| 5 | eSIM 다운로드(SKT 안내 기준 2,750원) 또는 새 기기에 유심 장착(유심 7,700원) | 셀프개통 처리 시간은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) 참고 |
-| 6 | 통화·문자 기본 회선, 데이터 회선 지정 | 아이폰 eSIM 설정은 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/) |
+| 5 | eSIM 다운로드(SKT 안내 기준 2,750원) 또는 새 기기에 유심 장착(유심 7,700원) | 셀프개통 처리 시간은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) 참고 |
+| 6 | 통화·문자 기본 회선, 데이터 회선 지정 | 아이폰 eSIM 설정은 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/) |
 
 eSIM 듀얼심은 2022년 9월 1일 국내에 도입됐고, 유심 번호와 eSIM 번호가 **각각 따로 가입한 회선**이라 요금제도 따로 고릅니다(뉴시스). 통신 3사의 eSIM 전용 두 번째 번호 요금제(2022년 출시 때 월 8,800원)는 같은 통신사 주 회선이 있어야 가입되는 구조였으므로, 그 밖의 경우는 일반 요금제로 두 번째 회선을 가입하게 됩니다.
 
@@ -155,6 +155,6 @@ eSIM 듀얼심은 2022년 9월 1일 국내에 도입됐고, 유심 번호와 eSI
 2. **카카오톡을 두 개 쓸 건가** — 아이폰이면 세컨드폰, 갤럭시면 듀얼 메신저 가능(단, 기기 이전 시 데이터 미이전).
 3. **지금 폰이 자급제인가** — 갤럭시 자급제는 통신사 가상번호 부가서비스를 지원하지 않습니다.
 4. **두 번째 회선을 몇 년 쓸 건가** — 2년 이상이면 월 요금이 단말값보다 커지므로, 기기는 가장 싼 쪽(23만~31만원대)으로 충분합니다.
-5. **중고·공기계로 살 건가** — 활성화 잠금·계정 잠금 해제와 보증 여부를 먼저 봅니다([공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)).
+5. **중고·공기계로 살 건가** — 활성화 잠금·계정 잠금 해제와 보증 여부를 먼저 봅니다([공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)).
 
 세컨드폰을 새 기기로 사면서 두 번째 회선까지 함께 개통할 때의 실제 구매가(지원금·할부원금)는 가입 유형과 시점마다 달라 이 글에 숫자로 적지 않았습니다. 보급형 모델 실구매가는 아래 올댓폰 카페 안내에서 확인할 수 있습니다.

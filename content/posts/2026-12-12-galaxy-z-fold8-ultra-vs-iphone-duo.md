@@ -114,7 +114,7 @@ sources:
 | 울트라 1TB vs 듀오 512GB | 345만 1,800원 vs 359만원 | 울트라가 13만 8,200원 쌈 | 울트라 쪽이 용량 두 배에 더 쌈 |
 | 듀오 2TB가 필요 | 509만원 | 울트라 최대 1TB | 2TB는 듀오만 |
 
-듀오를 고민하는 예산이면 울트라는 거의 최고 용량까지 올라갑니다. 반대로 말하면 **듀오를 고르는 이유가 '용량'이나 '사양'일 수는 없고, iOS와 IP68이어야 합니다.** 각 모델의 출시 정보와 용량 단계는 [폴드8울트라 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/)과 [아이폰 듀오 가격·출고가·스펙](https://allthatphone.github.io/iphone-duo-price-spec/)에 따로 정리했습니다.
+듀오를 고민하는 예산이면 울트라는 거의 최고 용량까지 올라갑니다. 반대로 말하면 **듀오를 고르는 이유가 '용량'이나 '사양'일 수는 없고, iOS와 IP68이어야 합니다.** 각 모델의 출시 정보와 용량 단계는 [폴드8울트라 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/)과 [아이폰 듀오 가격·출고가·스펙](https://note.allthatphone.com/iphone-duo-price-spec/)에 따로 정리했습니다.
 
 ## 항목별 비교 — 71만 2,700원 차이 안에 무엇이 들었나
 
@@ -154,7 +154,7 @@ sources:
 | 연동 기기 | 갤럭시 워치·버즈·삼성 월렛 | 애플워치·에어팟·아이메시지 |
 | 색상 | 4색(그린 쉐도우는 삼성닷컴·삼성 강남 전용) | 2색(스타 화이트·나이트 스카이) |
 
-유심을 바꿔 끼우며 업무폰·개인폰을 나눠 쓰거나 해외에서 현지 유심을 사는 분은 듀오의 eSIM 전용이 가장 큰 걸림돌입니다. eSIM으로 옮기는 순서는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에 있습니다.
+유심을 바꿔 끼우며 업무폰·개인폰을 나눠 쓰거나 해외에서 현지 유심을 사는 분은 듀오의 eSIM 전용이 가장 큰 걸림돌입니다. eSIM으로 옮기는 순서는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에 있습니다.
 
 ## 할부로 사면 한 달에 얼마 차이
 
@@ -165,11 +165,11 @@ sources:
 | 256GB · 24개월 | 약 11만 4,111원 | 약 14만 5,666원 | 약 3만 1,555원 |
 | 256GB · 36개월 | 약 7만 8,290원 | 약 9만 9,940원 | 약 2만 1,650원 |
 
-24개월을 다 내면 차이는 이자까지 붙어 약 75만 7,000원이 됩니다. 공시지원금과 선택약정 25% 중 무엇이 나은지는 출고가가 높은 폰일수록 차이가 커지니 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 먼저 계산해 보세요.
+24개월을 다 내면 차이는 이자까지 붙어 약 75만 7,000원이 됩니다. 공시지원금과 선택약정 25% 중 무엇이 나은지는 출고가가 높은 폰일수록 차이가 커지니 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 먼저 계산해 보세요.
 
 ## 실구매가 — 공동구매 가격표에는 두 모델 모두 없음
 
-올댓폰 택배 공동구매 가격표(2026년 12월 7일 확인)에는 폴드8 울트라와 아이폰 듀오가 모두 없어 실구매가를 숫자로 비교하지 않았습니다. 같은 가격표에 있는 폴더블은 폴드8 기본형 256GB이고, 그 조건은 [폴드8 울트라 vs 폴드8](https://allthatphone.github.io/galaxy-z-fold8-ultra-vs-galaxy-z-fold8/)에 기준일과 함께 적었습니다. 두 모델의 지원금 조회 방법은 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/), 아이폰을 싸게 사는 경로는 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/)에 있습니다.
+올댓폰 택배 공동구매 가격표(2026년 12월 7일 확인)에는 폴드8 울트라와 아이폰 듀오가 모두 없어 실구매가를 숫자로 비교하지 않았습니다. 같은 가격표에 있는 폴더블은 폴드8 기본형 256GB이고, 그 조건은 [폴드8 울트라 vs 폴드8](https://note.allthatphone.com/galaxy-z-fold8-ultra-vs-galaxy-z-fold8/)에 기준일과 함께 적었습니다. 두 모델의 지원금 조회 방법은 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/), 아이폰을 싸게 사는 경로는 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/)에 있습니다.
 
 ## 성지·통신사에서 두 모델 견적받을 때
 
@@ -182,15 +182,15 @@ sources:
 | 부가서비스·카드·결합 조건 | 조건 붙은 가격은 조건 없는 가격과 같은 줄에 놓지 않음 |
 | 견적서 용량 | 70만원대 차이는 용량마다 다름(71만~76만원) |
 
-성지 매장 견적이 맞는지 보려면 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+성지 매장 견적이 맞는지 보려면 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
 ## 둘 다 아니라면 — 옆 선택지
 
 | 고민 | 비교할 글 |
 |---|---|
-| 폴드폰을 더 싸게 | [아이폰 듀오 vs 갤럭시 Z폴드8](https://allthatphone.github.io/iphone-duo-vs-galaxy-z-fold8/) — 256GB 101만 1,900원 차이 |
-| 아이폰은 쓰고 싶지만 접는 화면은 필수가 아님 | [아이폰18 프로 vs 프로맥스](https://allthatphone.github.io/iphone-18-pro-vs-iphone-18-pro-max/) — 프로맥스 256GB 219만원 |
-| 용량을 못 정하겠음 | [아이폰 용량 고르는 법](https://allthatphone.github.io/iphone-storage-guide/) |
+| 폴드폰을 더 싸게 | [아이폰 듀오 vs 갤럭시 Z폴드8](https://note.allthatphone.com/iphone-duo-vs-galaxy-z-fold8/) — 256GB 101만 1,900원 차이 |
+| 아이폰은 쓰고 싶지만 접는 화면은 필수가 아님 | [아이폰18 프로 vs 프로맥스](https://note.allthatphone.com/iphone-18-pro-vs-iphone-18-pro-max/) — 프로맥스 256GB 219만원 |
+| 용량을 못 정하겠음 | [아이폰 용량 고르는 법](https://note.allthatphone.com/iphone-storage-guide/) |
 
 ## 조건별 결론
 

@@ -56,7 +56,7 @@ sources:
 
 **한 줄 결론:** SKT번호이동은 **SK텔레콤에서 신청 → 지금 통신사 사전동의 → 개통** 세 번만 거치면 되고, 기존 통신사는 개통과 동시에 **자동 해지**됩니다. 먼저 기존 통신사를 해지해 버리면 번호이동이 안 되니 순서를 거꾸로 하지 마세요.
 
-통신사를 옮기는 게 이득인지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)에서 계산했고, 같은 통신사에 남기로 했다면 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)이 맞는 글입니다. 이 글은 **옮기기로 정한 다음** 실제 신청 순서, 막히는 조건, 비용만 다룹니다.
+통신사를 옮기는 게 이득인지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)에서 계산했고, 같은 통신사에 남기로 했다면 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)이 맞는 글입니다. 이 글은 **옮기기로 정한 다음** 실제 신청 순서, 막히는 조건, 비용만 다룹니다.
 
 ## SKT번호이동 5단계 — 신청부터 개통까지
 
@@ -68,7 +68,7 @@ sources:
 | 4. 사전동의 | 나 | 문자 링크 또는 ARS에서 해지되는 계약·혜택 확인 후 동의 | 문자가 안 오면 ARS로 직접 동의 |
 | 5. 개통 | SK텔레콤 | 처리 시간(10~20시) 안에 개통, 기존 통신사 자동 해지 | 처리 시간 밖 신청은 다음 처리일로 넘어감 |
 
-1~5단계 흐름과 '기존 통신사 해지와 SK텔레콤 가입이 동시에 처리된다'는 점은 SK텔레콤 T world 번호이동 안내(2026년 11월 19일 확인)를 기준으로 정리했습니다. 2단계 추가 본인 확인은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 수단별로 자세히 있습니다.
+1~5단계 흐름과 '기존 통신사 해지와 SK텔레콤 가입이 동시에 처리된다'는 점은 SK텔레콤 T world 번호이동 안내(2026년 11월 19일 확인)를 기준으로 정리했습니다. 2단계 추가 본인 확인은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 수단별로 자세히 있습니다.
 
 ## 번호이동 사전동의 — 문자 링크와 ARS 번호
 
@@ -122,7 +122,7 @@ ARS 번호는 SK텔레콤 T world 번호이동 안내에 적힌 값입니다. �
 | 새 유심 | 7,700원(SK텔레콤 유심 기준) | eSIM은 2,750원 |
 | 기존 폰 남은 할부금 | 완납 또는 할부 유지 중 선택 | 유지하면 기존 통신사가 계속 따로 청구 |
 | 기존 통신사 약정 위약금 | 남은 약정·할인 조건에 따라 | 사전동의 화면에서 금액 확인 |
-| 결합할인·장기고객 혜택 | 해지와 함께 사라짐 | [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에서 손익 계산 |
+| 결합할인·장기고객 혜택 | 해지와 함께 사라짐 | [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에서 손익 계산 |
 
 남은 할부금은 위약금과 다른 돈입니다. 위약금은 약정을 깨서 생기는 돈이고, 할부금은 이미 산 폰 값이라 어느 쪽을 고르든 결국 다 냅니다. 할부를 유지하면 새 통신사 요금과 옛 폰 할부금이 한동안 따로 나가니 매달 나가는 총액을 미리 계산해 두세요. 할부 이자는 SK텔레콤 기준 연 5.9% 원리금 균등 방식입니다.
 
@@ -157,11 +157,11 @@ LG U+ 칸의 '미확인'은 이번에 유플러스닷컴 공식 안내를 열람
 | 지금 폰 할부가 남았다 | 완납할지 유지할지 정하고 월 총액 계산 |
 | 가족 결합으로 묶여 있다 | 결합 해지로 줄어드는 할인 금액 먼저 확인 |
 | 최근 3개월 안에 번호이동·신규가입했다 | KTOA 번호이동관리센터 신청 또는 기다리기 |
-| 자녀 명의 회선을 옮긴다 | 법정대리인 서류 준비([미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)) |
-| 자급제폰을 이미 샀다 | 번호이동 유심·eSIM만 신청, 선택약정 25% 확인([공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)) |
+| 자녀 명의 회선을 옮긴다 | 법정대리인 서류 준비([미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)) |
+| 자급제폰을 이미 샀다 | 번호이동 유심·eSIM만 신청, 선택약정 25% 확인([공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)) |
 
 ## 번호이동할 모델 가격부터 확인하려면
 
-번호이동 견적은 모델 출고가에서 지원금을 뺀 금액이라, 출고가를 알고 있어야 견적이 싼지 비싼지 판단할 수 있습니다. 많이 찾는 모델의 용량별 출고가는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/), [갤럭시 Z폴드7 가격](https://allthatphone.github.io/galaxy-z-fold7-price-spec/)에 정리했고, 견적을 비교하는 요령은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)에 있습니다.
+번호이동 견적은 모델 출고가에서 지원금을 뺀 금액이라, 출고가를 알고 있어야 견적이 싼지 비싼지 판단할 수 있습니다. 많이 찾는 모델의 용량별 출고가는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/), [갤럭시 Z폴드7 가격](https://note.allthatphone.com/galaxy-z-fold7-price-spec/)에 정리했고, 견적을 비교하는 요령은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)에 있습니다.
 
-올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장(성지)에서 번호이동할 때는 매장별 조건이 있을 수 있으니 카페 시세표의 조건을 함께 확인하세요. 공동구매 방식은 [휴대폰 공동구매](https://allthatphone.github.io/phone-group-buy/) 글에 있습니다.
+올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장(성지)에서 번호이동할 때는 매장별 조건이 있을 수 있으니 카페 시세표의 조건을 함께 확인하세요. 공동구매 방식은 [휴대폰 공동구매](https://note.allthatphone.com/phone-group-buy/) 글에 있습니다.

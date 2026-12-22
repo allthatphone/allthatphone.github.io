@@ -45,7 +45,7 @@ sources:
 
 **한 줄 결론: 핸드폰 개통 시간은 번호이동 월~토 오전 10시~오후 8시, 신규가입 월~토 오전 8시~오후 8시이고, 일요일에는 어느 경로로도 전산 개통이 되지 않습니다.** 예외는 같은 통신사에서 쓰던 유심을 새 폰에 옮겨 끼우는 기기변경 하나로, 이건 전산 처리가 필요 없어 시간·요일과 상관없이 바로 됩니다.
 
-개통 준비물(신분증·안면인증)과 개통 종류별 차이는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에, 온라인몰 주문부터 배송까지의 흐름은 [휴대폰 온라인 개통 방법](https://allthatphone.github.io/phone-online-activation-guide/)에 정리했습니다. 이 글은 **"지금 신청하면 언제 개통되나"**라는 질문 하나에만 답합니다.
+개통 준비물(신분증·안면인증)과 개통 종류별 차이는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에, 온라인몰 주문부터 배송까지의 흐름은 [휴대폰 온라인 개통 방법](https://note.allthatphone.com/phone-online-activation-guide/)에 정리했습니다. 이 글은 **"지금 신청하면 언제 개통되나"**라는 질문 하나에만 답합니다.
 
 ## 핸드폰 개통 시간 — 통신사·업무별 공식 시간표
 
@@ -74,7 +74,7 @@ KT 다이렉트샵 페이지에는 본문 표와 다른 안내창 문구가 함�
 | 번호이동 | 두 통신사 + 번호 이동 전산 | 10:00 | 20:00 | 불가 |
 | 유심 옮겨 끼우기 | 전산 처리 없음 | 언제든 | 언제든 | 가능 |
 
-그래서 출근 전 오전 8시 반에 새 폰을 받았다면 신규가입은 바로 되지만, 번호이동은 10시까지 기다려야 합니다. 번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)을 보세요.
+그래서 출근 전 오전 8시 반에 새 폰을 받았다면 신규가입은 바로 되지만, 번호이동은 10시까지 기다려야 합니다. 번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)을 보세요.
 
 ## 지금 신청하면 언제 개통되나 — 요일·시각별 표
 
@@ -106,7 +106,7 @@ KT 다이렉트샵 페이지에는 본문 표와 다른 안내창 문구가 함�
 | eSIM 셀프개통 | 처리 시간 안이면 약 5분 | 유심 배송이 필요 없음 |
 | KT 신규가입 | 개통된 상태로 발송 | 유심 장착 후 3~4회 재부팅하면 사용 |
 
-당장 오늘 써야 한다면 **eSIM이 되는 폰 + 처리 시간 안 신청**이 가장 빠릅니다. 아이폰으로 바꾸면서 eSIM·데이터 옮기기까지 같이 하려면 [아이폰 기기변경 방법](https://allthatphone.github.io/iphone-upgrade-guide/)의 순서를 따라가면 됩니다.
+당장 오늘 써야 한다면 **eSIM이 되는 폰 + 처리 시간 안 신청**이 가장 빠릅니다. 아이폰으로 바꾸면서 eSIM·데이터 옮기기까지 같이 하려면 [아이폰 기기변경 방법](https://note.allthatphone.com/iphone-upgrade-guide/)의 순서를 따라가면 됩니다.
 
 ## 셀프개통을 안 하면 — 자동 개통 규칙
 
@@ -127,7 +127,7 @@ KT 다이렉트샵 페이지에는 본문 표와 다른 안내창 문구가 함�
 | 저녁 7시 50분 신청했는데 다음 날 처리 | 심사·전산 대기 중 20시 마감 | 그날 꼭 필요하면 19시 전 신청 |
 | 일요일에 개통 버튼이 안 눌림 | 일요일 전산 휴무 | 월요일 오전(신규 8시·번이 10시) |
 | 같은 통신사 새 폰인데 개통 문자가 없음 | 쓰던 유심 그대로 쓰는 기기변경 | 유심 옮겨 끼우고 재부팅(SKT 안내) |
-| 처리 시간인데 번호이동이 안 됨 | 기존 통신사 미납·가입 90일 이내 제한·위약금 확인 단계 | 미납 정리, 위약금은 [위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/) |
+| 처리 시간인데 번호이동이 안 됨 | 기존 통신사 미납·가입 90일 이내 제한·위약금 확인 단계 | 미납 정리, 위약금은 [위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/) |
 | 특정 날 번호이동만 전부 멈춤 | 통신사 전산 작업일 | 공지된 날은 예약 접수 후 다음 영업일 순차 개통 |
 
 전산 작업일은 드물지만 실제로 있습니다. 2025년 12월 20일(토)에는 SK텔레콤 전산 업데이트로 통신 3사와 알뜰폰의 번호이동 업무가 하루 멈췄고, 그날 접수분은 예약으로 받아 22일(월)부터 순차 개통했습니다. 신규가입 같은 다른 업무는 정상이었습니다.
@@ -138,11 +138,11 @@ KT 다이렉트샵 페이지에는 본문 표와 다른 안내창 문구가 함�
 
 | 하려는 일 | 볼 글 |
 |---|---|
-| 통신사를 옮기는 번호이동 전체 흐름 | [번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/) |
-| KT로 번호이동 | [KT 번호이동 방법](https://allthatphone.github.io/kt-mnp-guide/) |
-| SKT에서 기기변경 | [SKT 기기변경 방법](https://allthatphone.github.io/skt-upgrade-guide/) |
-| KT에서 기기변경 | [KT 기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/) |
-| 자급제 아이폰을 사서 개통 | [아이폰 공기계 개통](https://allthatphone.github.io/unlocked-iphone-activation/) |
+| 통신사를 옮기는 번호이동 전체 흐름 | [번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/) |
+| KT로 번호이동 | [KT 번호이동 방법](https://note.allthatphone.com/kt-mnp-guide/) |
+| SKT에서 기기변경 | [SKT 기기변경 방법](https://note.allthatphone.com/skt-upgrade-guide/) |
+| KT에서 기기변경 | [KT 기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/) |
+| 자급제 아이폰을 사서 개통 | [아이폰 공기계 개통](https://note.allthatphone.com/unlocked-iphone-activation/) |
 
 ## 조건별 결론
 
@@ -155,4 +155,4 @@ KT 다이렉트샵 페이지에는 본문 표와 다른 안내창 문구가 함�
 | 오늘 안에 꼭 써야 함 | eSIM 되는 폰으로 처리 시간 안 신청 |
 | 시간 맞추기 번거로움 | 매장·방문 개통처럼 직원이 처리 시간 안에 대신 진행하는 경로 |
 
-개통 시간보다 먼저 정할 것은 **어떤 폰을 얼마에 사느냐**입니다. 모델별 출고가는 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격·출고가·스펙](https://allthatphone.github.io/iphone-17-price-spec/)처럼 모델 글에 정리해 두었고, 실제 구매가는 공동구매 조건에 따라 달라지므로 아래 카페 안내에서 확인하세요.
+개통 시간보다 먼저 정할 것은 **어떤 폰을 얼마에 사느냐**입니다. 모델별 출고가는 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격·출고가·스펙](https://note.allthatphone.com/iphone-17-price-spec/)처럼 모델 글에 정리해 두었고, 실제 구매가는 공동구매 조건에 따라 달라지므로 아래 카페 안내에서 확인하세요.

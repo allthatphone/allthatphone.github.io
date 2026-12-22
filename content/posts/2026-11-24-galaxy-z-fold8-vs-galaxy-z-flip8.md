@@ -81,7 +81,7 @@ sources:
 | 폴드8 256GB | 227만 8,100원 | +34만 2,100원 |
 | 폴드8 울트라 256GB | 257만 7,300원 | +64만 1,300원 |
 
-용량이 꼭 필요한지 모르겠다면 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에서 256GB로 몇 년을 버틸 수 있는지 먼저 확인해 보세요. 모델별 상세 가격과 전작 대비 인상폭은 [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/), [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)에 정리했습니다.
+용량이 꼭 필요한지 모르겠다면 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에서 256GB로 몇 년을 버틸 수 있는지 먼저 확인해 보세요. 모델별 상세 가격과 전작 대비 인상폭은 [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/), [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)에 정리했습니다.
 
 ## 할부 월액으로 보면: 한 달 약 2만 6천원
 
@@ -94,7 +94,7 @@ sources:
 | 폴드8 256GB | 약 10만 900원 | 약 14만 2,600원 |
 | 폴드8 512GB | 약 11만 2,100원 | 약 15만 8,500원 |
 
-256GB끼리 비교하면 월 약 2만 6,300원, 2년 동안 이자 차이까지 합쳐 약 63만 2천원이 벌어집니다. 선택약정 25% 할인은 기기값이 아니라 요금에 붙어 두 모델이 똑같이 받으므로, 실제 격차를 줄일 수 있는 건 **공시지원금 크기 차이**뿐입니다. 어느 방식이 유리한지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 내 요금제로 계산해 보세요.
+256GB끼리 비교하면 월 약 2만 6,300원, 2년 동안 이자 차이까지 합쳐 약 63만 2천원이 벌어집니다. 선택약정 25% 할인은 기기값이 아니라 요금에 붙어 두 모델이 똑같이 받으므로, 실제 격차를 줄일 수 있는 건 **공시지원금 크기 차이**뿐입니다. 어느 방식이 유리한지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 내 요금제로 계산해 보세요.
 
 ## 스펙 비교: 차이는 화면·카메라·칩에 몰려 있다
 
@@ -141,14 +141,14 @@ sources:
 | 사진 저장이 많아 512GB가 필요하지만 예산이 200만원 안쪽 | 플립8 512GB(193만 6,000원) |
 | 업무로 앱을 여러 개 띄워 두고 1TB까지 필요 | 폴드8 1TB(16GB 메모리) |
 | 폴더블이 처음이라 적응이 걱정됨 | 플립8 — 펼치면 평소 폰과 같아 적응이 쉬움 |
-| 멀리 있는 피사체(공연·운동회)를 자주 찍음 | 둘 다 망원 없음 → [폴드8 울트라](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/) 검토 |
-| 아이폰 폴더블과도 고민 중 | [아이폰 듀오 vs 폴드8 비교](https://allthatphone.github.io/iphone-duo-vs-galaxy-z-fold8/) 참고 |
+| 멀리 있는 피사체(공연·운동회)를 자주 찍음 | 둘 다 망원 없음 → [폴드8 울트라](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/) 검토 |
+| 아이폰 폴더블과도 고민 중 | [아이폰 듀오 vs 폴드8 비교](https://note.allthatphone.com/iphone-duo-vs-galaxy-z-fold8/) 참고 |
 
 ## 더 싸게 고르는 다른 길
 
-두 모델 모두 출시 후 석 달이 넘었지만 출고가는 그대로입니다. 출고가를 낮추고 싶다면 선택지는 전작입니다. [갤럭시 Z플립7](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) 256GB는 148만 5,000원으로 플립8보다 19만 8,000원 쌉니다. 폴드 쪽은 폴드8 울트라가 폴드7의 자리를 이어받았기 때문에, 폴드8보다 싼 '같은 여권형' 전작은 없습니다.
+두 모델 모두 출시 후 석 달이 넘었지만 출고가는 그대로입니다. 출고가를 낮추고 싶다면 선택지는 전작입니다. [갤럭시 Z플립7](https://note.allthatphone.com/galaxy-z-flip7-price-spec/) 256GB는 148만 5,000원으로 플립8보다 19만 8,000원 쌉니다. 폴드 쪽은 폴드8 울트라가 폴드7의 자리를 이어받았기 때문에, 폴드8보다 싼 '같은 여권형' 전작은 없습니다.
 
-실제로 내는 돈은 출고가보다 **가입 유형(번호이동 vs 기기변경)**과 **판매처 조건(요금제 유지·부가서비스)**에서 더 크게 갈립니다. 같은 모델이라도 조건이 붙은 가격인지부터 확인하고, 가입 유형별 차이는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에서 비교해 보세요.
+실제로 내는 돈은 출고가보다 **가입 유형(번호이동 vs 기기변경)**과 **판매처 조건(요금제 유지·부가서비스)**에서 더 크게 갈립니다. 같은 모델이라도 조건이 붙은 가격인지부터 확인하고, 가입 유형별 차이는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에서 비교해 보세요.
 
 ## 사기 전 체크리스트
 

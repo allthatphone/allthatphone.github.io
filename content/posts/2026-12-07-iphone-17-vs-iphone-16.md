@@ -82,7 +82,7 @@ sources:
 
 **먼저 답: 아이폰17 vs 아이폰16은 애플 공식가 기준 145만원(256GB) 대 129만원(128GB), 16만원 차이입니다(2026년 12월 7일 확인).** 두 모델은 지금 애플이 함께 파는 '프로가 아닌 아이폰'의 위·아래 칸입니다. 16만원으로 사는 것은 **120Hz 상시표시 화면·두 배 저장 공간·동영상 8시간 더·초광각과 전면 카메라 업그레이드·10분 빠른 급속 충전**이고, 아이폰16이 지키는 것은 **7g 가벼움과 통신사 0원 조건**입니다.
 
-모델별 가격 이력은 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)과 [아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/)에 있고, 이 글은 1년 차이 나는 두 기본 모델을 같은 줄에 놓고 '16만원이 어디로 가는지'만 봅니다.
+모델별 가격 이력은 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)과 [아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/)에 있고, 이 글은 1년 차이 나는 두 기본 모델을 같은 줄에 놓고 '16만원이 어디로 가는지'만 봅니다.
 
 ## 아이폰17 vs 아이폰16 가격 — 출시 때 4만원이던 차이가 16만원으로
 
@@ -124,7 +124,7 @@ sources:
 | 유선 급속 충전 | **20분에 50%(40W↑)** | 30분에 50%(20W↑) | 10분 빠름 |
 | 무게 | 177g | **170g** | 아이폰16이 7g 가벼움 |
 
-칩은 A19와 A18로 한 세대 차이지만 코어 수는 같고, 공식 자료에 '몇 % 빠르다'는 같은 조건 수치가 없어 이 표에서는 뺐습니다. 다른 아이폰과 치수를 함께 비교하려면 [아이폰 크기 비교](https://allthatphone.github.io/iphone-size-compare-guide/)를 보세요.
+칩은 A19와 A18로 한 세대 차이지만 코어 수는 같고, 공식 자료에 '몇 % 빠르다'는 같은 조건 수치가 없어 이 표에서는 뺐습니다. 다른 아이폰과 치수를 함께 비교하려면 [아이폰 크기 비교](https://note.allthatphone.com/iphone-size-compare-guide/)를 보세요.
 
 ## 배터리로 보면 — 하루 사용에서 가장 큰 차이
 
@@ -148,8 +148,8 @@ sources:
 | 아이폰17 256GB | SKT 번호이동 · 베스트109(월 10만 9,000원) | 43만 7,000원 | 공통지원금 · 가격표 출고가 128만 7,000원 표기(인상 전 가격표, 적용 종료 시각은 원문 확인) |
 
 - 같은 LG U+ 번호이동끼리 보면 할부원금 차이는 19만 2,000원이고, 요금제가 월 2만원 비쌉니다. **요금제를 6개월 유지한다고 가정하면** 요금 차이 12만원을 더해 약 31만 2,000원 차이로, 애플 공식가 차이(16만원)의 두 배쯤 됩니다. 실제 유지 기간·위약 조건은 계약서마다 다릅니다.
-- 그래서 통신사 구매에서는 "16만원 더 내고 아이폰17"이 아니라 **"요금제까지 합친 24개월 총액"**으로 비교해야 합니다. 지원금 방식별 계산은 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)에, 다른 모델 조건은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다.
-- **성지에서 견적을 받을 때**도 두 모델을 같은 통신사·같은 가입 유형·같은 요금제로 맞춰 달라고 해야 차이가 보입니다. 견적서 읽는 법은 [핸드폰 성지](https://allthatphone.github.io/phone-seongji-guide/), 시세 확인 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+- 그래서 통신사 구매에서는 "16만원 더 내고 아이폰17"이 아니라 **"요금제까지 합친 24개월 총액"**으로 비교해야 합니다. 지원금 방식별 계산은 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)에, 다른 모델 조건은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다.
+- **성지에서 견적을 받을 때**도 두 모델을 같은 통신사·같은 가입 유형·같은 요금제로 맞춰 달라고 해야 차이가 보입니다. 견적서 읽는 법은 [핸드폰 성지](https://note.allthatphone.com/phone-seongji-guide/), 시세 확인 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
 ## 이런 분은 아이폰17, 이런 분은 아이폰16
 
@@ -161,7 +161,7 @@ sources:
 | 셀카·단체 사진을 자주 찍음 | 아이폰17 | 1,800만 센터 스테이지 전면 카메라 |
 | 128GB로 충분하고 통신사로 바꿀 예정 | 아이폰16 128GB | 12/2 공동구매 LG U+ 번호이동 0원 조건 |
 | 가벼운 폰이 좋음 | 아이폰16 | 170g, 7g 가벼움 |
-| 예산 130만원 안쪽에서 256GB가 필요함 | [아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) 256GB | 공식가 115만원 |
-| 망원·프로 카메라가 필요함 | 아이폰17 프로 계열 비교 | [아이폰17 vs 아이폰17 프로](https://allthatphone.github.io/iphone-17-vs-iphone-17-pro/) 참고 |
+| 예산 130만원 안쪽에서 256GB가 필요함 | [아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) 256GB | 공식가 115만원 |
+| 망원·프로 카메라가 필요함 | 아이폰17 프로 계열 비교 | [아이폰17 vs 아이폰17 프로](https://note.allthatphone.com/iphone-17-vs-iphone-17-pro/) 참고 |
 
-용량이 고민이면 [아이폰 용량 고르는 법](https://allthatphone.github.io/iphone-storage-guide/)에서 지금 쓰는 용량으로 계산해 보세요. 아이폰17을 다른 모델과 비교하려면 [아이폰 에어 vs 아이폰17](https://allthatphone.github.io/iphone-air-vs-iphone-17/), [갤럭시 S26 vs 아이폰17](https://allthatphone.github.io/galaxy-s26-vs-iphone-17/)에 정리했습니다.
+용량이 고민이면 [아이폰 용량 고르는 법](https://note.allthatphone.com/iphone-storage-guide/)에서 지금 쓰는 용량으로 계산해 보세요. 아이폰17을 다른 모델과 비교하려면 [아이폰 에어 vs 아이폰17](https://note.allthatphone.com/iphone-air-vs-iphone-17/), [갤럭시 S26 vs 아이폰17](https://note.allthatphone.com/galaxy-s26-vs-iphone-17/)에 정리했습니다.

@@ -1379,3 +1379,11 @@ lane: longtail
 남은 항목: longtail todo 5(사용 가능 3 — 퀀텀5 vs A37·S25 FE vs S25·S26 FE vs 아이폰17e(새 보충); A57·아이폰16e 보류) · head todo 5(사용 가능 3) · upcoming 3 · IndexNow 대기 2(저녁 점검 몫)
 다음 조치: 19:41 head 에어 vs S26 플러스 · 12/23 08:41 longtail S25 FE vs S25(퀀텀5 vs A37은 A37 연속이라 그다음) · 12/23(수) 19:41 upcoming
 시트 기록: 「가격노트 노출점검」 302행 새 글(푸시 완료 13:53, 300·301행 GPT 콘솔 줄 아래)·2행 요약·3행 최종 반영 13:55 · 「가격노트 키워드」 대표 행 없음(longtail 보충 vs 키워드, 시트에 없음) · GPT요청 새 행 없음 · main 게시 1e5deea
+
+## 2026-12-22 17:59 사이트 주소를 note.allthatphone.com 으로 바꿈 (가격노트·GEO 채팅, 사장님 12/22 지시)
+업무명: 가격노트 자체 도메인 연결(구글 색인 시험) / 대상: 사이트 전체 주소
+기준 자료시각: 2026-12-22 17:14 구글 site: 검색 — 가격노트(깃허브 주소) 약 3개 · ponanpa.com 약 49개 · allthatphone.com 하위 주소(sungji·phone)는 12/8~12/14 글이 색인됨 / 가비아 DNS 'CNAME note → allthatphone.github.io.' 저장 12/22 17:44:39(사장님 측 회신)
+실제 변경내용: static/CNAME 새로 추가(빌드 때 dist로 복사 — 게시 브랜치에 항상 들어가야 주소 연결이 유지됨, 지우지 말 것) · site.yml base_url → https://note.allthatphone.com · content/(글 151·about)·ops/GUIDE.md·LOCAL_PUBLISH_PROMPT.md·keywords.csv 안의 옛 사이트 주소를 새 주소로 바꿈(글 내용은 그대로, 주소 글자만). ops/log.md·rank-log.csv의 지난 기록과 저장소 주소(github.com/allthatphone/allthatphone.github.io)는 그대로.
+검증 결과: build 글 151개 · check 155쪽 오류 0 · dist 안에 옛 주소 0건 · canonical·robots.txt·sitemap(155) 모두 새 주소
+남은 항목: 새 주소 열림·https 인증서 확인 · 구글 서치 콘솔·네이버 서치어드바이저·Bing에 새 주소 등록(GPT 몫, 전달문) · IndexNow 새 주소로 제출 · 2주(1/5)·4주(1/19) 구글 색인 수 판정(30개 이상이면 도메인 효과)
+규칙: 앞으로 새 글의 내부 링크·시트 기록 주소는 https://note.allthatphone.com 으로. 옛 주소는 자동으로 새 주소로 넘어감.

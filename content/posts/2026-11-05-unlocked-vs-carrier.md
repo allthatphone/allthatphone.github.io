@@ -80,7 +80,7 @@ sources:
 | 자급제 + 선택약정 25% | 140만 3,600원 | 213만 6,000원 − 53만 4,000원 = 160만 2,000원 | 300만 5,600원 |
 | 통신사 + 공시지원금 X원 | 140만 3,600원 − X | 213만 6,000원 | 353만 9,600원 − X |
 
-공시지원금(추가지원금 포함) X가 53만 4,000원을 넘을 때만 통신사 지원금 쪽이 쌉니다. 같은 계산을 아이폰17(256GB 145만원)에 해도 기준선은 똑같이 53만 4,000원입니다. 단말값은 양쪽에 똑같이 들어가서 비교에서 지워지기 때문입니다. 모델별 출고가는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)과 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)에서 확인할 수 있습니다.
+공시지원금(추가지원금 포함) X가 53만 4,000원을 넘을 때만 통신사 지원금 쪽이 쌉니다. 같은 계산을 아이폰17(256GB 145만원)에 해도 기준선은 똑같이 53만 4,000원입니다. 단말값은 양쪽에 똑같이 들어가서 비교에서 지워지기 때문입니다. 모델별 출고가는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)과 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)에서 확인할 수 있습니다.
 
 ## 단통법 폐지 후 달라진 점 — 선택약정 + 추가지원금 동시 가능
 
@@ -108,7 +108,7 @@ sources:
 | 단말값을 한 번에 낼 여유가 없음 | 통신사 할부 | 자급제도 카드 할부는 되지만 지원금 차감이 없음 |
 | 1년 안에 폰을 바꿀 수도 있음 | 자급제(약정 없이) | 중도 해지 때 지원금 위약금이 없음 |
 
-키패드 폴더폰처럼 출고가가 낮은 폰은 지원금이 적어 자급제로 사는 경우가 많습니다. [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/)에서 모델별 자급제·통신사 판매 여부를 정리했습니다. 예산별로 모델부터 고르려면 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)을 보세요.
+키패드 폴더폰처럼 출고가가 낮은 폰은 지원금이 적어 자급제로 사는 경우가 많습니다. [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/)에서 모델별 자급제·통신사 판매 여부를 정리했습니다. 예산별로 모델부터 고르려면 [가격대별 스마트폰 추천](https://note.allthatphone.com/phone-by-budget/)을 보세요.
 
 ## 자급제폰 선택약정 가입 대상 — 통신사 공식 기준
 
@@ -143,7 +143,7 @@ KT(2018년 9월 1일 이후 가입자 기준)와 SKT 공식 안내가 같은 방
 ## 자급제 아이폰·갤럭시 자급제폰, 살 때 확인할 것
 
 - **아이폰 자급제**: 애플 공식 스토어 등에서 산 아이폰은 특정 통신사에 묶이지 않아 통신 3사·알뜰폰 유심이나 eSIM을 넣어 쓸 수 있습니다. 유심 슬롯이 있는지, eSIM만 지원하는지는 모델별 국내판 사양에서 먼저 확인하세요.
-- **삼성 자급제폰(갤럭시 자급제폰)**: 삼성닷컴·가전매장·오픈마켓에서 파는 자급제 모델은 통신사를 정하지 않고 사는 제품이라, 개통할 통신사를 나중에 고를 수 있습니다. 출고가는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/) 같은 모델별 글의 표가 자급제 시작 가격입니다.
+- **삼성 자급제폰(갤럭시 자급제폰)**: 삼성닷컴·가전매장·오픈마켓에서 파는 자급제 모델은 통신사를 정하지 않고 사는 제품이라, 개통할 통신사를 나중에 고를 수 있습니다. 출고가는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/) 같은 모델별 글의 표가 자급제 시작 가격입니다.
 - **SKT 자급제폰 등 통신사 이름이 붙은 상품**: 판매처에서 '통신사 전용 모델'을 자급제처럼 파는 경우가 있어, 다른 통신사 유심 사용 가능 여부를 구매 전에 확인하는 것이 좋습니다.
 
 ## 성지 견적 vs 자급제, 같은 칸으로 맞춰 보기
@@ -162,8 +162,8 @@ KT(2018년 9월 1일 이후 가입자 기준)와 SKT 공식 안내가 같은 방
 
 | 궁금한 것 | 글 |
 |---|---|
-| 갤럭시 자급제를 어디서 어떻게 사나 | [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/) |
-| 아이폰 자급제를 어디서 사나 | [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/) |
-| 자급제 아이폰 개통 순서 | [아이폰 공기계·자급제 개통](https://allthatphone.github.io/unlocked-iphone-activation/) |
-| 선택약정 신청 방법 | [선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/) |
-| 바꾸기 전 남은 위약금 확인 | [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/) |
+| 갤럭시 자급제를 어디서 어떻게 사나 | [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/) |
+| 아이폰 자급제를 어디서 사나 | [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/) |
+| 자급제 아이폰 개통 순서 | [아이폰 공기계·자급제 개통](https://note.allthatphone.com/unlocked-iphone-activation/) |
+| 선택약정 신청 방법 | [선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/) |
+| 바꾸기 전 남은 위약금 확인 | [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/) |

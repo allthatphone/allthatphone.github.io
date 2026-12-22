@@ -93,13 +93,13 @@ sources:
     url: https://www.ddaily.co.kr/page/view/2026090308480840900
     date: 2026-09-03
   - title: 올댓폰 가격노트 기존 글의 출시일·출고가 확인값(S25·S25 엣지·S26·폴드7·플립7·폴드8·플립8·S24 FE·S26 FE·A37·퀀텀, 각 글 출처 참고)
-    url: https://allthatphone.github.io/samsung-latest-phones/
+    url: https://note.allthatphone.com/samsung-latest-phones/
     date: 2026-12-01 확인
 ---
 
 **한 줄 결론: 갤럭시는 시리즈마다 나오는 달이 정해져 있습니다 — S 시리즈 1~3월, 폴드·플립 7~8월, FE 9~11월.** 가장 최근 플래그십은 갤럭시 S26(2026년 3월 11일), 폴더블은 Z폴드8·플립8(8월 7일), 가장 최근 일반판 신제품은 S26 FE(9월 4일)입니다. 다음 모델 갤럭시 S27은 2026년 12월 1일 기준 공식 일정이 없습니다.
 
-"갤럭시 출시일"을 찾는 사람은 보통 셋 중 하나를 알고 싶어 합니다. 내가 가진(또는 사려는) 모델이 언제 나왔는지, 다음 모델이 언제 나오는지, 그리고 지금 사도 되는지입니다. 첫째는 아래 모델별 표로, 둘째는 시리즈별 출시 달과 '공개 → 사전판매 → 출시' 간격으로, 셋째는 맨 아래 조건별 결론으로 답합니다. 아이폰 일정은 [아이폰 출시일 모델별 정리](https://allthatphone.github.io/iphone-release-date-guide/)에 따로 있습니다.
+"갤럭시 출시일"을 찾는 사람은 보통 셋 중 하나를 알고 싶어 합니다. 내가 가진(또는 사려는) 모델이 언제 나왔는지, 다음 모델이 언제 나오는지, 그리고 지금 사도 되는지입니다. 첫째는 아래 모델별 표로, 둘째는 시리즈별 출시 달과 '공개 → 사전판매 → 출시' 간격으로, 셋째는 맨 아래 조건별 결론으로 답합니다. 아이폰 일정은 [아이폰 출시일 모델별 정리](https://note.allthatphone.com/iphone-release-date-guide/)에 따로 있습니다.
 
 ## 갤럭시 출시일 모델별 표 — 국내 기준(2023~2026)
 
@@ -107,12 +107,12 @@ sources:
 
 | 시리즈 | 모델 | 공개(언팩) | 국내 사전판매 | 국내 정식 출시 | 자세히 |
 |---|---|---|---|---|---|
-| S | 갤럭시 S26·S26+·S26 울트라 | 2026년 2월 25일 | 2월 27일~3월 5일 | **2026년 3월 11일(수)** | [S26](https://allthatphone.github.io/galaxy-s26-price-spec/)·[S26 울트라](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/) |
-| S | 갤럭시 S25·S25+·S25 울트라 | 2025년 1월 22일 | 1월 24일~2월 3일 | **2025년 2월 7일(금)** | [S25](https://allthatphone.github.io/galaxy-s25-price-spec/)·[S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/) |
-| S | 갤럭시 S24·S24+·S24 울트라 | 2024년 1월 17일(현지) | 1월 19일~25일 | **2024년 1월 31일(수)** | [S24 울트라](https://allthatphone.github.io/galaxy-s24-ultra-price-spec/) |
+| S | 갤럭시 S26·S26+·S26 울트라 | 2026년 2월 25일 | 2월 27일~3월 5일 | **2026년 3월 11일(수)** | [S26](https://note.allthatphone.com/galaxy-s26-price-spec/)·[S26 울트라](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/) |
+| S | 갤럭시 S25·S25+·S25 울트라 | 2025년 1월 22일 | 1월 24일~2월 3일 | **2025년 2월 7일(금)** | [S25](https://note.allthatphone.com/galaxy-s25-price-spec/)·[S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/) |
+| S | 갤럭시 S24·S24+·S24 울트라 | 2024년 1월 17일(현지) | 1월 19일~25일 | **2024년 1월 31일(수)** | [S24 울트라](https://note.allthatphone.com/galaxy-s24-ultra-price-spec/) |
 | S | 갤럭시 S23·S23+·S23 울트라 | — | 2023년 2월 7일~13일 | **2023년 2월 17일(금)** | — |
-| Z | 갤럭시 Z폴드8·폴드8 울트라·Z플립8 | 2026년 7월 22일 | 7월 28일~8월 3일 | **2026년 8월 7일(금)** | [폴드8](https://allthatphone.github.io/galaxy-z-fold8-price-spec/)·[플립8](https://allthatphone.github.io/galaxy-z-flip8-price-spec/) |
-| Z | 갤럭시 Z폴드7·Z플립7 | 2025년 7월 9일 | 7월 15일~21일 | **2025년 7월 25일(금)** | [폴드7](https://allthatphone.github.io/galaxy-z-fold7-price-spec/)·[플립7](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) |
+| Z | 갤럭시 Z폴드8·폴드8 울트라·Z플립8 | 2026년 7월 22일 | 7월 28일~8월 3일 | **2026년 8월 7일(금)** | [폴드8](https://note.allthatphone.com/galaxy-z-fold8-price-spec/)·[플립8](https://note.allthatphone.com/galaxy-z-flip8-price-spec/) |
+| Z | 갤럭시 Z폴드7·Z플립7 | 2025년 7월 9일 | 7월 15일~21일 | **2025년 7월 25일(금)** | [폴드7](https://note.allthatphone.com/galaxy-z-fold7-price-spec/)·[플립7](https://note.allthatphone.com/galaxy-z-flip7-price-spec/) |
 | Z | 갤럭시 Z폴드6·Z플립6 | — | 2024년 7월 12일~18일 | **2024년 7월 24일(수)** | — |
 | Z | 갤럭시 Z폴드5·Z플립5 | 2023년 7월 26일(서울) | 8월 1일~7일 | **2023년 8월 11일(금)** | — |
 
@@ -133,7 +133,7 @@ S23 공개일과 폴드6·플립6 언팩 날짜는 이번에 두 곳 이상에�
 | 통신사 전용 | 갤럭시 퀀텀6(SKT) | — | 2025년 8월 1일 | — | 61만 8,200원 |
 | 통신사 전용 | 갤럭시 퀀텀5(SKT) | — | 2024년 8월 28일 | — | 61만 8,200원 |
 
-모델별 자세한 값은 [S24 FE 가격](https://allthatphone.github.io/galaxy-s24-fe-price-spec/)·[S26 FE 가격](https://allthatphone.github.io/galaxy-s26-fe-price-spec/)·[S25 엣지 가격](https://allthatphone.github.io/galaxy-s25-edge-price-spec/)·[A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/)·[퀀텀 1~7세대](https://allthatphone.github.io/galaxy-quantum-price-spec/) 글에 있습니다. 갤럭시 A57은 2026년 12월 1일 기준 일반판 국내 출시가 확인되지 않았습니다.
+모델별 자세한 값은 [S24 FE 가격](https://note.allthatphone.com/galaxy-s24-fe-price-spec/)·[S26 FE 가격](https://note.allthatphone.com/galaxy-s26-fe-price-spec/)·[S25 엣지 가격](https://note.allthatphone.com/galaxy-s25-edge-price-spec/)·[A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/)·[퀀텀 1~7세대](https://note.allthatphone.com/galaxy-quantum-price-spec/) 글에 있습니다. 갤럭시 A57은 2026년 12월 1일 기준 일반판 국내 출시가 확인되지 않았습니다.
 
 ## 시리즈별 출시 달 — 날짜 발표 전에 대략 읽는 법
 
@@ -167,7 +167,7 @@ S23 공개일과 폴드6·플립6 언팩 날짜는 이번에 두 곳 이상에�
 | Z폴드6·플립6 | 7월 18일 | 7월 19일 | 7월 24일 | — |
 | Z폴드5·플립5 | 8월 7일 | 8월 8일 | 8월 11일 | 16일 |
 
-정식 출시 요일은 이 글 표 13개 일정(퀀텀 제외) 중 **금요일 10번, 수요일 3번**(S24·폴드6·플립6·S26)입니다. 아이폰처럼 금요일로 거의 고정된 것은 아니어서, 요일만 보고 날짜를 짐작하면 틀릴 수 있습니다. 사전판매에서 무엇을 챙길지는 [아이폰 사전예약 가이드](https://allthatphone.github.io/iphone-preorder-guide/)의 확인 순서가 갤럭시에도 거의 그대로 적용됩니다.
+정식 출시 요일은 이 글 표 13개 일정(퀀텀 제외) 중 **금요일 10번, 수요일 3번**(S24·폴드6·플립6·S26)입니다. 아이폰처럼 금요일로 거의 고정된 것은 아니어서, 요일만 보고 날짜를 짐작하면 틀릴 수 있습니다. 사전판매에서 무엇을 챙길지는 [아이폰 사전예약 가이드](https://note.allthatphone.com/iphone-preorder-guide/)의 확인 순서가 갤럭시에도 거의 그대로 적용됩니다.
 
 ## 지금 파는 갤럭시, 나온 지 얼마나 됐나
 
@@ -182,7 +182,7 @@ S23 공개일과 폴드6·플립6 언팩 날짜는 이번에 두 곳 이상에�
 | 갤럭시 S26 FE | 2026년 9월 4일 | 약 3개월 | 104만 5,000원 | 지난 일정으로는 2027년 가을 차례 |
 | 갤럭시 A37 | 2026년 6월 19일 | 약 5개월 | 128GB 59만 8,400원 | 후속 국내 일정 없음 |
 
-12월은 S 시리즈로 보면 '다음 모델 공개를 1~3개월 앞둔' 시기이고, 폴더블·FE로 보면 '출시 3~4개월 된 최신 모델'을 사는 시기입니다. 같은 12월이라도 어떤 시리즈를 사느냐에 따라 기다릴 이유가 다릅니다. S27에 대해 지금 알려진 것과 아닌 것은 [갤럭시 S27 출시일·가격 전망](https://allthatphone.github.io/galaxy-s27-release-date/)에 나눠 적었습니다.
+12월은 S 시리즈로 보면 '다음 모델 공개를 1~3개월 앞둔' 시기이고, 폴더블·FE로 보면 '출시 3~4개월 된 최신 모델'을 사는 시기입니다. 같은 12월이라도 어떤 시리즈를 사느냐에 따라 기다릴 이유가 다릅니다. S27에 대해 지금 알려진 것과 아닌 것은 [갤럭시 S27 출시일·가격 전망](https://note.allthatphone.com/galaxy-s27-release-date/)에 나눠 적었습니다.
 
 ## 다음 갤럭시를 기다릴 때 놓치기 쉬운 3가지
 
@@ -197,7 +197,7 @@ S23 공개일과 폴드6·플립6 언팩 날짜는 이번에 두 곳 이상에�
 | 지금 폰이 고장 났거나 바로 필요하다 | 출시일보다 가격대로 고르기 — 플래그십 S26, 100만원 안팎 S26 FE, 60만원 안팎 A37 |
 | 플래그십을 사려는데 1~3개월 기다릴 수 있다 | S27 공개 행사 초대장(보통 공개 몇 주 전)이 나오면 사전판매 조건과 S26 조건을 비교 |
 | 폴더블을 사려 한다 | 폴드8·플립8은 출시 4개월 차, 지난 일정상 다음 차례는 2027년 여름 — 기다릴 이유가 작은 시기 |
-| 전작을 싸게 사고 싶다 | 출고가보다 지원금·판매처 조건을 보기 — [갤럭시 자급제 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/)과 [최신 갤럭시 한 표](https://allthatphone.github.io/samsung-latest-phones/) 참고 |
+| 전작을 싸게 사고 싶다 | 출고가보다 지원금·판매처 조건을 보기 — [갤럭시 자급제 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/)과 [최신 갤럭시 한 표](https://note.allthatphone.com/samsung-latest-phones/) 참고 |
 | 내 폰이 몇 년 됐는지 알고 싶다 | 위 모델별 표에서 국내 출시일 확인 — 출고가와 업데이트 기간은 모델별 가격 글에 있음 |
 
 출고가는 같아도 구매 방법에 따라 실제 내는 돈은 달라집니다. 올댓폰 카페는 출시 때마다 사전예약·공동구매 조건을 따로 안내합니다.

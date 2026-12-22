@@ -45,10 +45,10 @@ sources:
     url: https://cafe.naver.com/cutebell/3189659
     date: 2026-02-26
   - title: 올댓폰 가격노트 — 갤럭시 S26 가격·출고가·스펙(국내 출시일·출고가 확인값)
-    url: https://allthatphone.github.io/galaxy-s26-price-spec/
+    url: https://note.allthatphone.com/galaxy-s26-price-spec/
     date: 2026-11-30
   - title: 올댓폰 가격노트 — 갤럭시 S25 가격·출고가·스펙(국내 출시일 확인값)
-    url: https://allthatphone.github.io/galaxy-s25-price-spec/
+    url: https://note.allthatphone.com/galaxy-s25-price-spec/
     date: 2026-11-30
 ---
 
@@ -89,7 +89,7 @@ sources:
 
 가격은 공식 값도 유출된 값도 없습니다. 해외 매체가 내놓은 숫자는 매체 스스로 '추정'이라고 밝힌 것입니다.
 
-확인된 것은 지금 팔리는 갤럭시 S26의 가격 흐름입니다. S26 256GB 국내 출고가는 2026년 3월 출시 때 125만 4,000원이었고, 10월 1일부터 140만 3,600원으로 14만 9,600원 올랐습니다. S27 가격이 여기서 더 오른다는 관측이 있지만, 이것 역시 전망입니다. 자세한 S26 가격은 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/) 글에 있습니다.
+확인된 것은 지금 팔리는 갤럭시 S26의 가격 흐름입니다. S26 256GB 국내 출고가는 2026년 3월 출시 때 125만 4,000원이었고, 10월 1일부터 140만 3,600원으로 14만 9,600원 올랐습니다. S27 가격이 여기서 더 오른다는 관측이 있지만, 이것 역시 전망입니다. 자세한 S26 가격은 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/) 글에 있습니다.
 
 ## 지난 갤럭시 S26 사전예약 때 올댓폰 조건은 이랬습니다
 

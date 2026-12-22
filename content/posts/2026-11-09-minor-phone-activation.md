@@ -53,7 +53,7 @@ sources:
 
 **한 줄 결론:** 만 19세 미만 자녀의 휴대폰은 **부모(법정대리인) 동의 + 서류 3가지**가 있어야 개통됩니다. 서류는 부모 신분증, 관계 증명 서류, 법정대리인 동의서이고, 부모가 세대주이며 자녀와 같은 세대면 관계 증명 서류 없이 신분증만으로도 확인됩니다.
 
-미성년자는 민법상 만 19세가 되지 않은 사람입니다. 이동통신 계약은 할부·요금 납부 책임이 따르는 계약이라 법정대리인 동의가 필요하고, 동의 없이 맺은 계약은 나중에 취소할 수 있습니다. 그래서 매장은 동의를 서류로 확인한 뒤에만 개통합니다. 어떤 폰을 고를지는 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)과 [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글에 따로 정리했습니다.
+미성년자는 민법상 만 19세가 되지 않은 사람입니다. 이동통신 계약은 할부·요금 납부 책임이 따르는 계약이라 법정대리인 동의가 필요하고, 동의 없이 맺은 계약은 나중에 취소할 수 있습니다. 그래서 매장은 동의를 서류로 확인한 뒤에만 개통합니다. 어떤 폰을 고를지는 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)과 [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글에 따로 정리했습니다.
 
 ## 미성년자 핸드폰 개통 준비물 — 상황별 서류표
 
@@ -93,7 +93,7 @@ KT·LG U+도 미성년자 가입에 법정대리인 동의를 받는 구조는 �
 | 5 | 계약서·동의서 작성 — 요금제·할부·지원금 조건 확인 | 동의서에 미납요금 상환 책임 조항 포함 |
 | 6 | 개통 후 설정 — 유해 차단 앱, 결제 한도, 보호 앱 | 차단 앱 삭제 시 부모에게 통지됨 |
 
-공시지원금과 선택약정 중 무엇을 고를지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 자급제와 통신사 구매의 차이는 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에서 계산식으로 볼 수 있습니다.
+공시지원금과 선택약정 중 무엇을 고를지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 자급제와 통신사 구매의 차이는 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에서 계산식으로 볼 수 있습니다.
 
 ## 자녀 명의 vs 부모 명의 비교
 
@@ -120,7 +120,7 @@ SK텔레콤 법정대리인 동의서에는 아래 내용이 들어 있습니다
 
 - **유해 차단 앱:** 2015년 4월 전기통신사업법 개정으로 통신사는 청소년 가입자에게 유해 매체물 차단 수단을 제공해야 합니다. 차단 앱이 지워지거나 15일 이상 작동하지 않으면 법정대리인에게 알리도록 시행령에 정해져 있습니다.
 - **소액결제:** SK텔레콤은 2023년 11월 휴대폰결제 이용 동의 가능 나이를 만 12세로 낮췄고, 법정대리인 동의가 있어야 하며 한도는 10만원, 결제 내역은 보호자에게 문자로 간다고 보도됐습니다. 결제를 막고 싶다면 개통 때 결제 차단을 함께 신청하세요.
-- **보호 앱:** 위치 조회·사용 시간 관리는 통신사 키즈폰 앱이나 구글 Family Link·애플 스크린 타임으로 설정합니다. 방법은 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) 글의 단계표를 참고하세요.
+- **보호 앱:** 위치 조회·사용 시간 관리는 통신사 키즈폰 앱이나 구글 Family Link·애플 스크린 타임으로 설정합니다. 방법은 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/) 글의 단계표를 참고하세요.
 
 ## 조건별 결론
 
@@ -129,18 +129,18 @@ SK텔레콤 법정대리인 동의서에는 아래 내용이 들어 있습니다
 | 처음 개통하는 초·중학생 | 부모 동반 + 자녀 명의 + 유해 차단·결제 차단 같이 신청 |
 | 부모가 세대주가 아니거나 주소가 다름 | 가족관계증명서를 미리 발급해 방문 |
 | 부모가 직접 가기 어려움 | 동의서 양식·추가 서류를 매장에 먼저 확인한 뒤 자녀 방문 |
-| 이미 쓰던 번호로 통신사만 바꿈 | 번호이동 = 신규가입이라 서류 동일, 지원금은 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) 참고 |
+| 이미 쓰던 번호로 통신사만 바꿈 | 번호이동 = 신규가입이라 서류 동일, 지원금은 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) 참고 |
 | 할부 없이 폰만 바꿈 | 자급제폰 + 유심 이동, 동의 필요 여부는 통신사에 확인 |
-| 폴더폰으로 시작 | 서류는 같음, 모델·가격은 [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) |
+| 폴더폰으로 시작 | 서류는 같음, 모델·가격은 [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/) |
 
-미성년자 개통도 공동구매로 진행할 수 있으며, 서류와 동의 절차는 매장 개통과 같습니다. 공동구매 구조와 안전하게 확인할 점은 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에 정리해 두었습니다.
+미성년자 개통도 공동구매로 진행할 수 있으며, 서류와 동의 절차는 매장 개통과 같습니다. 공동구매 구조와 안전하게 확인할 점은 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에 정리해 두었습니다.
 
 ## 자녀 폰 고를 때 함께 보면 좋은 글
 
 | 궁금한 것 | 글 |
 |---|---|
-| 초등학생용 키즈폰 가격 | [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) |
-| 중·고등학생 폰 고르기 | [학생폰 가격](https://allthatphone.github.io/student-phone-price-spec/) |
-| 공부용 공신폰 | [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) |
-| 아이폰 학생 할인 | [아이폰 학생 할인](https://allthatphone.github.io/iphone-student-discount-guide/) |
-| 폴더폰으로 시작 | [폴더폰 개통 방법](https://allthatphone.github.io/folder-phone-activation-guide/) |
+| 초등학생용 키즈폰 가격 | [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/) |
+| 중·고등학생 폰 고르기 | [학생폰 가격](https://note.allthatphone.com/student-phone-price-spec/) |
+| 공부용 공신폰 | [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) |
+| 아이폰 학생 할인 | [아이폰 학생 할인](https://note.allthatphone.com/iphone-student-discount-guide/) |
+| 폴더폰으로 시작 | [폴더폰 개통 방법](https://note.allthatphone.com/folder-phone-activation-guide/) |

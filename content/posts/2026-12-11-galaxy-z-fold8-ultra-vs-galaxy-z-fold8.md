@@ -91,7 +91,7 @@ sources:
 | 폴드8 1TB vs 울트라 512GB | 315만 2,600원 vs 283만 300원 | 울트라가 32만 2,300원 쌈 | 16GB 메모리가 꼭 필요하지 않다면 울트라 512GB가 더 쌈 |
 | 폴드8 256GB vs 울트라 256GB | 227만 8,100원 vs 257만 7,300원 | 29만 9,200원 | 아래 '달라지는 것' 표로 판단 |
 
-모델별 출시 정보와 폴드7 대비 인상폭은 [갤럭시 Z폴드8 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-fold8-price-spec/)과 [폴드8울트라 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/)에 따로 정리했습니다.
+모델별 출시 정보와 폴드7 대비 인상폭은 [갤럭시 Z폴드8 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-fold8-price-spec/)과 [폴드8울트라 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/)에 따로 정리했습니다.
 
 ## 그대로인 것 — 폴드8을 골라도 잃지 않는 것
 
@@ -131,7 +131,7 @@ sources:
 
 공식 대각선 길이와 해상도 비율로 계산한 값입니다. 폴드8의 펼친 화면은 가로가 오히려 약 3mm 길고 세로가 약 20mm 짧아, **16:9 영상이나 가로 사진을 띄우면 빈 공간이 적습니다.** 울트라는 세로가 길어 웹 문서·메신저를 위아래로 길게 읽거나 앱 두 개를 나란히 띄우기에 유리합니다.
 
-커버 화면은 반대입니다. 울트라 커버는 바형 폰보다 좁은 길쭉한 화면이고, 폴드8 커버는 폭이 약 9mm 넓어 접은 채로 타자를 치기 편합니다. 폴드8을 폴드7과 비교한 화면 계산은 [폴드8 vs 폴드7](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-fold7/)에 같은 방식으로 정리했습니다.
+커버 화면은 반대입니다. 울트라 커버는 바형 폰보다 좁은 길쭉한 화면이고, 폴드8 커버는 폭이 약 9mm 넓어 접은 채로 타자를 치기 편합니다. 폴드8을 폴드7과 비교한 화면 계산은 [폴드8 vs 폴드7](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-fold7/)에 같은 방식으로 정리했습니다.
 
 ## 접었을 때 크기·두께
 
@@ -164,7 +164,7 @@ sources:
 | KT | 번호이동 | 초이스110 (11만원) | 110만 8,100원 | 117만원 |
 | LG U+ | 번호이동 | 플러스플랜115 (11만 5,000원) | 118만 8,100원 | 109만원 |
 
-출고가에서 줄어든 금액(109만~131만원)이 두 모델 출고가 차이(29만 9,200원)의 3배가 넘습니다. 그래서 울트라 견적을 받을 때는 **같은 통신사·같은 가입 유형·같은 요금제에서 울트라 할부원금이 폴드8보다 얼마나 높은지**를 봐야 하고, 그 차이가 29만 9,200원과 다를 수 있습니다. 지원금 조회는 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/), 지원금·선택약정·삼성닷컴 중 고르는 법은 [갤럭시 싸게 사는 방법](https://allthatphone.github.io/galaxy-buy-cheap-guide/)에 있습니다.
+출고가에서 줄어든 금액(109만~131만원)이 두 모델 출고가 차이(29만 9,200원)의 3배가 넘습니다. 그래서 울트라 견적을 받을 때는 **같은 통신사·같은 가입 유형·같은 요금제에서 울트라 할부원금이 폴드8보다 얼마나 높은지**를 봐야 하고, 그 차이가 29만 9,200원과 다를 수 있습니다. 지원금 조회는 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/), 지원금·선택약정·삼성닷컴 중 고르는 법은 [갤럭시 싸게 사는 방법](https://note.allthatphone.com/galaxy-buy-cheap-guide/)에 있습니다.
 
 ## 성지·통신사에서 두 모델 견적받을 때
 
@@ -177,15 +177,15 @@ sources:
 | 부가서비스·카드·결합 조건 | 조건 붙은 가격은 조건 없는 가격과 같은 줄에 놓지 않음 |
 | 색상 | 그린 쉐도우(울트라)·피스타치오(폴드8)는 삼성닷컴·삼성 강남 전용 |
 
-성지 매장에서 받은 견적이 맞는지 확인하려면 올댓폰 카페 인증 시세표와 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+성지 매장에서 받은 견적이 맞는지 확인하려면 올댓폰 카페 인증 시세표와 같은 조건끼리 맞춰 보세요. 시세표를 읽는 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
 ## 폴드 말고 옆 선택지
 
 | 고민 | 비교할 글 |
 |---|---|
-| 폴더블을 더 싸게 | [폴드8 vs 플립8](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-flip8/) — 256GB 기준 59만 5,100원 차이 |
-| 아이폰 폴더블과 비교 | [아이폰 듀오 vs 갤럭시 Z폴드8](https://allthatphone.github.io/iphone-duo-vs-galaxy-z-fold8/) |
-| 용량을 못 정하겠음 | [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/) |
+| 폴더블을 더 싸게 | [폴드8 vs 플립8](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-flip8/) — 256GB 기준 59만 5,100원 차이 |
+| 아이폰 폴더블과 비교 | [아이폰 듀오 vs 갤럭시 Z폴드8](https://note.allthatphone.com/iphone-duo-vs-galaxy-z-fold8/) |
+| 용량을 못 정하겠음 | [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/) |
 
 ## 조건별 결론
 

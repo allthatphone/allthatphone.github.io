@@ -90,7 +90,7 @@ sources:
 | 오픈마켓 | 자급제 | 31만 9,000원(판매자별 할인 가능) | 정품·판매자 확인 |
 | SKT·KT·LG U+ 매장·온라인몰 | 통신사 모델 | 31만 9,000원 | 공시지원금 또는 선택약정(요금 25% 할인) 중 선택 |
 
-출고가가 이미 30만원대 초반이라 통신사 공시지원금이 조금만 붙어도 할부원금이 크게 내려가는 모델입니다. 반대로 지원금을 받으면 일정 기간 요금제를 유지해야 하므로, 통화·메신저 위주로 데이터를 적게 쓰는 분은 자급제 + 저가 요금제 조합과 먼저 비교하는 것이 좋습니다. 어느 쪽이 유리한지는 [자급제 vs 통신사 비교](https://allthatphone.github.io/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글에 계산법을 정리했습니다.
+출고가가 이미 30만원대 초반이라 통신사 공시지원금이 조금만 붙어도 할부원금이 크게 내려가는 모델입니다. 반대로 지원금을 받으면 일정 기간 요금제를 유지해야 하므로, 통화·메신저 위주로 데이터를 적게 쓰는 분은 자급제 + 저가 요금제 조합과 먼저 비교하는 것이 좋습니다. 어느 쪽이 유리한지는 [자급제 vs 통신사 비교](https://note.allthatphone.com/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글에 계산법을 정리했습니다.
 
 ### 할부로 사면 2년·3년 동안 얼마를 내나
 
@@ -122,16 +122,16 @@ sources:
 
 ## LTE 하나만 나온 이유와 5G가 필요할 때
 
-해외에는 갤럭시 A17 5G도 있지만 국내 일반판은 LTE만 출시됐습니다. 5G 기반 제품은 LG유플러스 전용 [갤럭시 버디5](https://allthatphone.github.io/galaxy-buddy-price-spec/)(52만 8,000원)로 나왔습니다. LTE 모델은 5G 요금제에 가입해도 5G망을 쓰지 못하므로, 지금 5G 요금제를 쓰거나 바꿀 계획이면 아래 표에서 고르세요.
+해외에는 갤럭시 A17 5G도 있지만 국내 일반판은 LTE만 출시됐습니다. 5G 기반 제품은 LG유플러스 전용 [갤럭시 버디5](https://note.allthatphone.com/galaxy-buddy-price-spec/)(52만 8,000원)로 나왔습니다. LTE 모델은 5G 요금제에 가입해도 5G망을 쓰지 못하므로, 지금 5G 요금제를 쓰거나 바꿀 계획이면 아래 표에서 고르세요.
 
 | 지금 상황 | 맞는 선택 | 출고가 |
 |---|---|---|
 | LTE 요금제·알뜰폰, 통화·카톡 위주 | **갤럭시 A17 LTE** | 31만 9,000원 |
 | LG U+ 5G 가입자, 보급형 원함 | 갤럭시 버디5 | 52만 8,000원 |
-| 통신사 상관없이 5G·120Hz·방수 필요 | [갤럭시 A37](https://allthatphone.github.io/galaxy-a37-price-spec/) | 59만 8,400원 |
-| 카톡 없이 통화·문자만 | [폴더폰](https://allthatphone.github.io/folder-phone-price-spec/) | 20만원대 |
+| 통신사 상관없이 5G·120Hz·방수 필요 | [갤럭시 A37](https://note.allthatphone.com/galaxy-a37-price-spec/) | 59만 8,400원 |
+| 카톡 없이 통화·문자만 | [폴더폰](https://note.allthatphone.com/folder-phone-price-spec/) | 20만원대 |
 
-삼성 보급형 전체 라인업(통신사 전용판 포함 7종)은 [갤럭시A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/) 글에 한 표로 모았습니다.
+삼성 보급형 전체 라인업(통신사 전용판 포함 7종)은 [갤럭시A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/) 글에 한 표로 모았습니다.
 
 ## 갤럭시 A17이 기본 단말로 쓰이는 곳
 
@@ -144,7 +144,7 @@ sources:
 | 공부폰(공신폰) | Family Link로 앱·시간을 막아 쓰는 방식의 기준 기종 | 31만 9,000원 |
 | KT 3G 종료 전환 | 2026년 11월 2일 KT가 안내한 LTE 전환 지정 단말 3종 중 하나(뉴스토마토 보도) | 지원 조건은 KT 확인 |
 
-용도별 세부 조건과 다른 후보는 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)·[효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글에 있고, 3G·구형 폴더폰에서 넘어오는 분은 [2G폰 개통 방법](https://allthatphone.github.io/folder-phone-activation-guide/) 글에서 HD Voice 확인법부터 보세요.
+용도별 세부 조건과 다른 후보는 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)·[효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글에 있고, 3G·구형 폴더폰에서 넘어오는 분은 [2G폰 개통 방법](https://note.allthatphone.com/folder-phone-activation-guide/) 글에서 HD Voice 확인법부터 보세요.
 
 ## 이런 분께 맞고, 이런 분께는 안 맞습니다
 
@@ -159,17 +159,17 @@ sources:
 
 ## 확인하지 못한 항목
 
-국내 발표문에는 프로세서 이름, 메모리·저장 용량, 마이크로SD 지원, 충전 속도, 방수·방진 등급이 나오지 않습니다. 용량이 걱정이라면 구매 전에 판매 페이지의 저장 용량 표기를 보고, 사진·영상을 많이 저장할 계획이면 [핸드폰 용량 고르기](https://allthatphone.github.io/phone-storage-guide/) 기준으로 클라우드 백업을 함께 계획하세요. 확인되는 대로 이 글의 표를 채우겠습니다.
+국내 발표문에는 프로세서 이름, 메모리·저장 용량, 마이크로SD 지원, 충전 속도, 방수·방진 등급이 나오지 않습니다. 용량이 걱정이라면 구매 전에 판매 페이지의 저장 용량 표기를 보고, 사진·영상을 많이 저장할 계획이면 [핸드폰 용량 고르기](https://note.allthatphone.com/phone-storage-guide/) 기준으로 클라우드 백업을 함께 계획하세요. 확인되는 대로 이 글의 표를 채우겠습니다.
 
 ## 실제 구매가는 어떻게 확인하나
 
-출고가 31만 9,000원은 정가이고, 통신사 지원금·카드 할인·공동구매 조건이 붙으면 실제로 내는 돈은 달라집니다. 현재 진행 중인 조건은 아래 올댓폰 카페 공동구매 안내에서 확인하고, 출고가와 비교해 얼마나 내려가는지 따져 보세요. 다른 저가폰과 함께 보려면 [스마트폰 추천(가격대별)](https://allthatphone.github.io/phone-by-budget/) 글을 참고하세요.
+출고가 31만 9,000원은 정가이고, 통신사 지원금·카드 할인·공동구매 조건이 붙으면 실제로 내는 돈은 달라집니다. 현재 진행 중인 조건은 아래 올댓폰 카페 공동구매 안내에서 확인하고, 출고가와 비교해 얼마나 내려가는지 따져 보세요. 다른 저가폰과 함께 보려면 [스마트폰 추천(가격대별)](https://note.allthatphone.com/phone-by-budget/) 글을 참고하세요.
 
 ## 갤럭시 A17 살 때 함께 보면 좋은 글
 
 | 궁금한 것 | 글 |
 |---|---|
-| 한 단계 위 모델과 비교 | [갤럭시 A17 vs A37 비교](https://allthatphone.github.io/galaxy-a17-vs-galaxy-a37/) · [갤럭시A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) |
-| 부모님 폰으로 살 때 | [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/) |
-| 학생·자녀 폰으로 살 때 | [학생폰 가격](https://allthatphone.github.io/student-phone-price-spec/) · [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) |
-| 싼 폰끼리 순위 | [스마트폰 가성비 순위](https://allthatphone.github.io/value-phone-guide/) |
+| 한 단계 위 모델과 비교 | [갤럭시 A17 vs A37 비교](https://note.allthatphone.com/galaxy-a17-vs-galaxy-a37/) · [갤럭시A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/) |
+| 부모님 폰으로 살 때 | [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/) |
+| 학생·자녀 폰으로 살 때 | [학생폰 가격](https://note.allthatphone.com/student-phone-price-spec/) · [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/) |
+| 싼 폰끼리 순위 | [스마트폰 가성비 순위](https://note.allthatphone.com/value-phone-guide/) |

@@ -57,7 +57,7 @@ sources:
 
 **한 줄 결론:** LGU+기기변경은 **114 고객센터·LG U+ 매장·U+ 홈페이지** 세 창구 중 한 곳에서 신청하고, 새 폰이 이미 있으면 **쓰던 유심을 옮겨 꽂는 USIM기변**으로 끝납니다. 선택약정 할인을 받던 폰에서 유심을 옮겨도 **할인반환금은 청구되지 않습니다**(LG유플러스 FAQ, 2026년 11월 26일 확인).
 
-이 글은 LG U+를 계속 쓰기로 정한 다음의 절차입니다. 통신사를 옮길지부터 고민 중이라면 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)를 먼저 보세요. 다른 통신사 고객은 [SKT기기변경 방법](https://allthatphone.github.io/skt-upgrade-guide/), [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)이 맞습니다. 이번 글로 3사 기기변경 가이드가 모두 채워졌습니다.
+이 글은 LG U+를 계속 쓰기로 정한 다음의 절차입니다. 통신사를 옮길지부터 고민 중이라면 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)를 먼저 보세요. 다른 통신사 고객은 [SKT기기변경 방법](https://note.allthatphone.com/skt-upgrade-guide/), [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)이 맞습니다. 이번 글로 3사 기기변경 가이드가 모두 채워졌습니다.
 
 ## LGU+기기변경 4가지 경로 — 어디서 신청하나
 
@@ -70,7 +70,7 @@ LG유플러스 고객지원 '가입 및 기기변경' 화면은 신청 창구를
 | U+ 홈페이지(공식 온라인스토어) | lguplus.com 모바일 메뉴에서 주문 | 택배 배송 | 없음 | 공식몰 조건으로 집에서 받고 싶은 분 |
 | USIM기변 | 쓰던 유심을 새 폰에 옮겨 꽂음 | 이미 있음(자급제·쓰던 폰) | 없음 | 자급제폰을 따로 산 분 |
 
-홈페이지에서 기변 주문을 할 때 본인인증은 신용카드(체크카드 제외)·범용 공인인증서로 하고, **기존 LG U+ 고객이 기기변경하는 경우는 휴대폰 본인인증도 쓸 수 있다**고 FAQ에 적혀 있습니다. 2026년 7월 6일부터 신규가입·번호이동에 붙은 안면인증 등 추가 본인확인은 기기변경 대상이 아닙니다([핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) 참고).
+홈페이지에서 기변 주문을 할 때 본인인증은 신용카드(체크카드 제외)·범용 공인인증서로 하고, **기존 LG U+ 고객이 기기변경하는 경우는 휴대폰 본인인증도 쓸 수 있다**고 FAQ에 적혀 있습니다. 2026년 7월 6일부터 신규가입·번호이동에 붙은 안면인증 등 추가 본인확인은 기기변경 대상이 아닙니다([핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) 참고).
 
 ## LG기변 택배로 받은 뒤 — 유심 그대로 vs 새 유심
 
@@ -83,7 +83,7 @@ LG유플러스 고객지원 '가입 및 기기변경' 화면은 신청 창구를
 | 새 폰이 같은 유심을 쓰는 기기다 | 기변이면 기존 유심 그대로 사용 가능 | — |
 | 신규가입·번호이동이었다 | 새 유심을 구매해야 함(기변과 다름) | 1644-7009 |
 
-LG U+ 공식 화면에는 **기기변경 셀프개통 요일·시간표가 없었습니다**(FAQ '개통 시간' 검색 결과 없음). SK텔레콤·KT 공식몰은 월~토 오전 8시~오후 8시에 기변·신규를 처리하지만([핸드폰 개통 시간](https://allthatphone.github.io/phone-activation-hours-guide/)), LG U+에 같은 시간을 그대로 적용할 근거는 없습니다. 토요일 저녁이나 일요일에 폰을 받는다면 1644-7009에 개통 가능 시간을 먼저 물어보세요.
+LG U+ 공식 화면에는 **기기변경 셀프개통 요일·시간표가 없었습니다**(FAQ '개통 시간' 검색 결과 없음). SK텔레콤·KT 공식몰은 월~토 오전 8시~오후 8시에 기변·신규를 처리하지만([핸드폰 개통 시간](https://note.allthatphone.com/phone-activation-hours-guide/)), LG U+에 같은 시간을 그대로 적용할 근거는 없습니다. 토요일 저녁이나 일요일에 폰을 받는다면 1644-7009에 개통 가능 시간을 먼저 물어보세요.
 
 ## LG유플러스 USIM기변과 선택약정 할인반환금
 
@@ -95,9 +95,9 @@ USIM기변은 통신사 전산 주문 없이 유심만 다른 폰으로 옮기�
 | 타사 단말로 유심 이동 | 제한이 있을 수 있음(구체 목록 없음) | 114에 단말 사용 가능 여부 확인 |
 | 해외에서 산 폰 | 일부는 가입 불가일 수 있음 | 매장에 폰을 들고 가서 확인 |
 | 분실폰으로 등록된 폰 | 가입 불가 | 분실 해제 후 진행 |
-| 자급제폰에 새로 선택약정 25%를 받고 싶다 | 별도 신청 | [요금할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/) |
+| 자급제폰에 새로 선택약정 25%를 받고 싶다 | 별도 신청 | [요금할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/) |
 
-선택약정이 이미 끝났거나 끝나 가는 경우, LG유플러스는 2018년부터 **재약정할 때 약정 기간과 관계없이 반환금을 유예**하고 있습니다. 자급제폰을 어디서 사는지는 [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/), [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 정리했습니다.
+선택약정이 이미 끝났거나 끝나 가는 경우, LG유플러스는 2018년부터 **재약정할 때 약정 기간과 관계없이 반환금을 유예**하고 있습니다. 자급제폰을 어디서 사는지는 [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/), [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 정리했습니다.
 
 ## LGU+ 기기변경 준비물 — 본인·대리인·미성년자
 
@@ -117,11 +117,11 @@ USIM기변은 통신사 전산 주문 없이 유심만 다른 폰으로 옮기�
 | 만 18세 이상 | 주민등록증, 운전면허증 | — |
 | 혼인 기록이 있는 미성년자 | 혼인관계증명서 제출 | 법정대리인 서류 생략 가능 |
 
-새 폰을 할부로 사는 경우 할부 구매가 가능한 나이는 **만 4세 이상**입니다. 아이 첫 폰을 고르고 있다면 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/), 서류 전체 흐름은 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)을 함께 보세요.
+새 폰을 할부로 사는 경우 할부 구매가 가능한 나이는 **만 4세 이상**입니다. 아이 첫 폰을 고르고 있다면 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/), 서류 전체 흐름은 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)을 함께 보세요.
 
 ## LG기변 vs LG번호이동 — 서류와 유심이 다르다
 
-같은 LG U+ 가입이라도 기기변경과 번호이동은 준비할 것이 다릅니다. LG U+로 옮겨 오는 쪽이라면 [통신사 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)이 맞습니다.
+같은 LG U+ 가입이라도 기기변경과 번호이동은 준비할 것이 다릅니다. LG U+로 옮겨 오는 쪽이라면 [통신사 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)이 맞습니다.
 
 | 항목 | LG U+ 기기변경 | LG U+로 번호이동 |
 |---|---|---|
@@ -160,7 +160,7 @@ LG유플러스는 2026년 4월 13일부터 올해 연말까지 **모든 가입�
 | 공시지원금 약정이 남음, 새 지원금 받고 기변 | 남은 지원금 위약금이 생길 수 있음 | 114(무료)·1544-0010·매장 |
 | 단말 할부금이 남음 | 위약금과 별개로 계속 냄 | U+one 앱 청구 요금 |
 
-U+one 앱 MY 탭에서 요금제·청구 요금은 볼 수 있지만, **위약금 금액을 조회하는 메뉴 이름은 LG유플러스 화면에서 확정하지 못했습니다**(MY > 가입 정보 조회/변경, 서비스 조회 탭에는 가입조회·개통내역조회만 표시). 정확한 금액은 해지·기변 예정일 기준으로 114에서 받는 것이 가장 빠릅니다. 계산 방식은 [휴대폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/)과 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+U+one 앱 MY 탭에서 요금제·청구 요금은 볼 수 있지만, **위약금 금액을 조회하는 메뉴 이름은 LG유플러스 화면에서 확정하지 못했습니다**(MY > 가입 정보 조회/변경, 서비스 조회 탭에는 가입조회·개통내역조회만 표시). 정확한 금액은 해지·기변 예정일 기준으로 114에서 받는 것이 가장 빠릅니다. 계산 방식은 [휴대폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/)과 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
 
 ## 3사 기기변경 한눈에 — SKT·KT·LG U+
 
@@ -198,6 +198,6 @@ LG유플러스 공식 화면(2026년 11월 26일)에서 찾지 못해 이 글에
 | 부모님 폰을 대신 바꿔 드린다 | 대리인 신분증 + 부모님 신분증 + 단말기로 매장 |
 | 자녀 폰을 할부로 바꾼다 | 법정대리인 신분증 또는 전화 의사 확인 + 학생증·가족관계증명서 |
 | 유심 교체 대상이라는 문자를 받았다 | 기변 전에 온라인 업데이트(매일 8~22시) 또는 매장 예약 |
-| 다른 통신사로 옮기는 게 나은지 모르겠다 | [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)부터 |
+| 다른 통신사로 옮기는 게 나은지 모르겠다 | [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)부터 |
 
-바꿀 모델이 아직 정해지지 않았다면 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/), [갤럭시A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/)에서 출고가부터 보세요. 기변으로 받을 지원금이 얼마인지는 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)으로 같은 요금제 기준 숫자를 먼저 확인해 두면 매장 견적을 비교하기 쉽습니다.
+바꿀 모델이 아직 정해지지 않았다면 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/), [갤럭시A17 가격](https://note.allthatphone.com/galaxy-a17-price-spec/)에서 출고가부터 보세요. 기변으로 받을 지원금이 얼마인지는 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)으로 같은 요금제 기준 숫자를 먼저 확인해 두면 매장 견적을 비교하기 쉽습니다.

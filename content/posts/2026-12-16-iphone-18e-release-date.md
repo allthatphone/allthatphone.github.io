@@ -44,10 +44,10 @@ sources:
     url: https://www.wikitree.co.kr/articles/1150945
     date: 2026-08-07
   - title: 올댓폰 가격노트 — 아이폰 출시일 모델별 정리(16e·17e 국내 사전주문·출시 확인값)
-    url: https://allthatphone.github.io/iphone-release-date-guide/
+    url: https://note.allthatphone.com/iphone-release-date-guide/
     date: 2026-11-30
   - title: 올댓폰 가격노트 — 아이폰17e 가격·출고가·스펙(출시가·현재 애플 공식가 확인값)
-    url: https://allthatphone.github.io/iphone-17e-price-spec/
+    url: https://note.allthatphone.com/iphone-17e-price-spec/
     date: 2026-11-10
 ---
 
@@ -58,7 +58,7 @@ sources:
 | 구분 | 내용 | 근거 |
 |---|---|---|
 | 확인된 사실 | 애플은 아이폰18e를 발표하지 않았다 | 2026년 12월 16일 기준 공식 발표 없음 |
-| 확인된 사실 | 2026년 가을에는 아이폰18 프로·프로맥스(9월 18일)와 아이폰 듀오(10월 23일)만 국내 출시 | 이 사이트 [아이폰 출시일 정리](https://allthatphone.github.io/iphone-release-date-guide/) 확인값 |
+| 확인된 사실 | 2026년 가을에는 아이폰18 프로·프로맥스(9월 18일)와 아이폰 듀오(10월 23일)만 국내 출시 | 이 사이트 [아이폰 출시일 정리](https://note.allthatphone.com/iphone-release-date-guide/) 확인값 |
 | 확인된 사실 | 보급형 e 모델은 2년 연속 봄에 나왔다(16e 2025년 2월 28일, 17e 2026년 3월 11일) | 같은 글 확인값 |
 | 보도(비공식) | 2027년 1분기 출시, 발표는 3월 또는 4월 | 맥루머스(2026-04-08)가 전한 블룸버그 마크 거먼 보도 |
 | 보도(비공식) | 2027년 봄 일반 아이폰18·18e·에어 2세대 3종 | 맥루머스(2026-06-18) |
@@ -76,7 +76,7 @@ sources:
 | 아이폰17e | 2026년 3월 3일 | 3월 4일(수) 오후 11시 15분 | **2026년 3월 11일(수)** | 8일 |
 | 아이폰18e | 미발표 | 미발표 | 미발표 | — |
 
-두 번 모두 발표 다음 날 국내 사전주문이 열리고, 그로부터 7일 뒤 정식 출시였습니다. 한국은 두 번 다 1차 출시국이었습니다. 18e가 같은 흐름을 따른다는 보장은 없지만, 발표 뉴스를 본 그 주에 사전주문이 열린다고 보고 준비하면 늦지 않습니다. 사전주문 절차는 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)에 단계별로 있습니다.
+두 번 모두 발표 다음 날 국내 사전주문이 열리고, 그로부터 7일 뒤 정식 출시였습니다. 한국은 두 번 다 1차 출시국이었습니다. 18e가 같은 흐름을 따른다는 보장은 없지만, 발표 뉴스를 본 그 주에 사전주문이 열린다고 보고 준비하면 늦지 않습니다. 사전주문 절차는 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)에 단계별로 있습니다.
 
 ## 아이폰18e 가격 — 지금 기준으로 삼을 수 있는 값
 
@@ -85,7 +85,7 @@ sources:
 | 모델 | 시작 용량 | 국내 출시가 | 지금 애플 공식가 | 근거 |
 |---|---|---|---|---|
 | 아이폰16e | 128GB | 99만원(2025년 2월) | — | 이 사이트 출시일 정리 출처(더팩트·주간경향) |
-| 아이폰17e | 256GB | 99만원(2026년 3월) | 115만원(2026년 11월 10일 확인) | [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/) |
+| 아이폰17e | 256GB | 99만원(2026년 3월) | 115만원(2026년 11월 10일 확인) | [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/) |
 | 아이폰17e | 512GB | 두 곳 이상 확인 못 함 | 145만원 | 같은 글 |
 | 아이폰18e | 미발표 | 미정 | 미정 | — |
 
@@ -98,9 +98,9 @@ sources:
 | 아이폰17e | 판매 중 | 115만원 | 지금 가장 싼 새 아이폰 |
 | 아이폰17 | 판매 중 | 145만원 | 120Hz·초광각이 필요하면 |
 | 아이폰18e | 미발표 | 미정 | 2027년 봄 보도(비공식) |
-| 아이폰18(일반) | 미발표 | 미정 | 같은 시기 보도(비공식) — [아이폰18 출시일](https://allthatphone.github.io/iphone-18-release-date/) |
+| 아이폰18(일반) | 미발표 | 미정 | 같은 시기 보도(비공식) — [아이폰18 출시일](https://note.allthatphone.com/iphone-18-release-date/) |
 
-17e와 17 사이 30만원으로 무엇이 달라지는지는 [아이폰17e vs 아이폰17](https://allthatphone.github.io/iphone-17e-vs-iphone-17/)에 항목별로 있습니다. 18e가 나오면 "17e 조건이 어떻게 바뀌는가"도 함께 볼 거리입니다.
+17e와 17 사이 30만원으로 무엇이 달라지는지는 [아이폰17e vs 아이폰17](https://note.allthatphone.com/iphone-17e-vs-iphone-17/)에 항목별로 있습니다. 18e가 나오면 "17e 조건이 어떻게 바뀌는가"도 함께 볼 거리입니다.
 
 ## 아이폰18e를 기다릴까, 아이폰17e를 지금 살까
 
@@ -112,14 +112,14 @@ sources:
 | 초광각 카메라·120Hz가 꼭 필요 | 아이폰17(145만원) | 17e에는 없는 기능, 18e 구성은 미발표 |
 | 부모님·자녀 첫 아이폰 | 지금은 17e, 급하지 않으면 18e 발표 확인 | 전화·메신저·사진 위주면 보급형으로 충분 |
 
-사지 않고 기다리는 동안에는 할부 조건도 미리 계산해 둘 수 있습니다 — [휴대폰 할부 이자 계산](https://allthatphone.github.io/phone-installment-guide/).
+사지 않고 기다리는 동안에는 할부 조건도 미리 계산해 둘 수 있습니다 — [휴대폰 할부 이자 계산](https://note.allthatphone.com/phone-installment-guide/).
 
 ## 아이폰18e를 기다릴 때 미리 해 둘 것
 
-1. **약정 끝나는 날과 남은 할부금 확인.** 봄 출시 무렵 약정이 남아 있으면 위약금이 붙을 수 있습니다 — [위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/).
+1. **약정 끝나는 날과 남은 할부금 확인.** 봄 출시 무렵 약정이 남아 있으면 위약금이 붙을 수 있습니다 — [위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/).
 2. **번호이동·기기변경 중 정하기.** 사전예약 조건은 가입 유형마다 다르게 나옵니다.
-3. **공시지원금과 선택약정 중 어느 쪽이 맞는지 계산법 익혀 두기** — [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/).
-4. **용량 기준 세우기.** 17e는 256GB부터였고, 18e 용량 구성은 미발표입니다 — [아이폰 용량 고르기](https://allthatphone.github.io/iphone-storage-guide/).
-5. **조건은 한 곳만 보지 않기.** 성지 매장 견적, 택배 공동구매, 애플 자급제는 같은 출고가라도 실제 내는 돈이 다릅니다. 고르는 기준은 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/)에 있습니다.
+3. **공시지원금과 선택약정 중 어느 쪽이 맞는지 계산법 익혀 두기** — [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/).
+4. **용량 기준 세우기.** 17e는 256GB부터였고, 18e 용량 구성은 미발표입니다 — [아이폰 용량 고르기](https://note.allthatphone.com/iphone-storage-guide/).
+5. **조건은 한 곳만 보지 않기.** 성지 매장 견적, 택배 공동구매, 애플 자급제는 같은 출고가라도 실제 내는 돈이 다릅니다. 고르는 기준은 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/)에 있습니다.
 
 이 글은 애플의 공개 일정 발표, 국내 출고가 발표, 사전예약 시작 때마다 같은 주소에서 갱신합니다.

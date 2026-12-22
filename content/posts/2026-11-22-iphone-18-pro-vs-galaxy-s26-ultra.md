@@ -95,7 +95,7 @@ sources:
 | 512GB | 220만원 | 229만원 | 249만원 |
 | 1TB | 282만 1,500원 (RAM 16GB) | 259만원 | 279만원 |
 
-S26 울트라는 3월 출시가(256GB 179만 7,400원)에서 10월 1일 인상됐고, 인상폭이 1TB에 몰려(27만 6,100원) 용량이 클수록 아이폰과의 차이가 뒤집힙니다. 인상 내역은 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/), 아이폰 용량별 가격과 할부금은 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)에 있습니다.
+S26 울트라는 3월 출시가(256GB 179만 7,400원)에서 10월 1일 인상됐고, 인상폭이 1TB에 몰려(27만 6,100원) 용량이 클수록 아이폰과의 차이가 뒤집힙니다. 인상 내역은 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/), 아이폰 용량별 가격과 할부금은 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)에 있습니다.
 
 ## 같은 용량끼리 차액 한눈에
 
@@ -133,7 +133,7 @@ S26 울트라는 6.9인치 하나뿐이라, 화면 크기 기준 맞상대는 **
 | 펜 | S펜 내장 | 없음 |
 | 업데이트 | 7년 OS·보안 업데이트(삼성 발표) | 기간 공식 표기 없음 |
 
-카메라 철학이 다릅니다. S26 울트라는 **화소와 망원 단계 수**(3배·5배)로, 아이폰18 프로는 **센서 3개를 모두 4,800만 화소로 맞추고 영상 기능**(4K 120fps 돌비 비전, ProRes RAW, 가변 조리개)으로 차이를 둡니다. 아이폰 라인업 안의 차이는 [아이폰 비교하기](https://allthatphone.github.io/iphone-compare-lineup/)에 정리했습니다.
+카메라 철학이 다릅니다. S26 울트라는 **화소와 망원 단계 수**(3배·5배)로, 아이폰18 프로는 **센서 3개를 모두 4,800만 화소로 맞추고 영상 기능**(4K 120fps 돌비 비전, ProRes RAW, 가변 조리개)으로 차이를 둡니다. 아이폰 라인업 안의 차이는 [아이폰 비교하기](https://note.allthatphone.com/iphone-compare-lineup/)에 정리했습니다.
 
 ## 조건별 결론: 이런 분은 이쪽
 
@@ -152,8 +152,8 @@ S26 울트라는 6.9인치 하나뿐이라, 화면 크기 기준 맞상대는 **
 
 출고가 차이(4만~29만원)보다 **지원금과 판매 조건 차이가 더 클 때가 많습니다.** 두 모델을 공정하게 비교하려면 이 순서로 확인하세요.
 
-1. **같은 가입 유형으로 견적** — 번호이동끼리, 기기변경끼리 비교합니다. 차이는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에 있습니다.
-2. **같은 요금제로 지원금 방식 비교** — 공시지원금과 선택약정 25%(24개월 총액 = 월 요금 × 6) 중 큰 쪽을 고릅니다. [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)·[선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/) 참고.
+1. **같은 가입 유형으로 견적** — 번호이동끼리, 기기변경끼리 비교합니다. 차이는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에 있습니다.
+2. **같은 요금제로 지원금 방식 비교** — 공시지원금과 선택약정 25%(24개월 총액 = 월 요금 × 6) 중 큰 쪽을 고릅니다. [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)·[선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/) 참고.
 3. **할부원금으로 최종 비교** — 출고가 그대로 24개월 할부(연 5.9%)라면 월 납부는 S26 울트라 256GB 약 8만 6,200원, 아이폰18 프로 256GB 약 8만 8,100원, 프로맥스 256GB 약 9만 7,000원입니다.
 4. **요금제·부가서비스 조건 확인** — 같은 할부원금이라도 유지 조건이 붙으면 총비용이 달라집니다.
 
@@ -165,4 +165,4 @@ S26 울트라는 6.9인치 하나뿐이라, 화면 크기 기준 맞상대는 **
 | S26 울트라 1TB 282만 1,500원 | 12만 4,900원 | 17만 6,700원 |
 | 아이폰18 프로 1TB 259만원 | 11만 4,700원 | 16만 2,200원 |
 
-비슷한 가격대의 다른 선택지로는 자급제 전용인 [샤오미 18 프로 맥스](https://allthatphone.github.io/xiaomi-18-pro-max-price-spec/)(256GB 209만 9,000원)와 S26 울트라의 아래 모델 [갤럭시 S26 플러스](https://allthatphone.github.io/galaxy-s26-plus-price-spec/)가 있습니다.
+비슷한 가격대의 다른 선택지로는 자급제 전용인 [샤오미 18 프로 맥스](https://note.allthatphone.com/xiaomi-18-pro-max-price-spec/)(256GB 209만 9,000원)와 S26 울트라의 아래 모델 [갤럭시 S26 플러스](https://note.allthatphone.com/galaxy-s26-plus-price-spec/)가 있습니다.

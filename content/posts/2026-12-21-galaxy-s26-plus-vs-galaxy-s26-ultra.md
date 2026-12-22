@@ -86,7 +86,7 @@ sources:
     date: 2026-12-21
 ---
 
-**먼저 답: 갤럭시 S26 플러스 vs S26 울트라는 256GB 기준 160만 1,600원 vs 194만 7,000원으로 울트라가 34만 5,400원 비쌉니다.** 두 모델은 화면이 둘 다 QHD+이고 배터리도 4,900mAh 대 5,000mAh로 거의 같습니다. 그래서 이 비교의 질문은 "큰 화면이 필요한가"가 아니라 "S펜·2억 화소·5배 망원·스냅드래곤에 34만원을 낼 것인가"입니다. 더 작은 기본형까지 놓고 보려면 [갤럭시 S26 vs S26 울트라](https://allthatphone.github.io/galaxy-s26-vs-galaxy-s26-ultra/)와 [갤럭시 S26 vs S26 플러스](https://allthatphone.github.io/galaxy-s26-vs-galaxy-s26-plus/)를 함께 보세요.
+**먼저 답: 갤럭시 S26 플러스 vs S26 울트라는 256GB 기준 160만 1,600원 vs 194만 7,000원으로 울트라가 34만 5,400원 비쌉니다.** 두 모델은 화면이 둘 다 QHD+이고 배터리도 4,900mAh 대 5,000mAh로 거의 같습니다. 그래서 이 비교의 질문은 "큰 화면이 필요한가"가 아니라 "S펜·2억 화소·5배 망원·스냅드래곤에 34만원을 낼 것인가"입니다. 더 작은 기본형까지 놓고 보려면 [갤럭시 S26 vs S26 울트라](https://note.allthatphone.com/galaxy-s26-vs-galaxy-s26-ultra/)와 [갤럭시 S26 vs S26 플러스](https://note.allthatphone.com/galaxy-s26-vs-galaxy-s26-plus/)를 함께 보세요.
 
 ## 갤럭시 S26 플러스 vs S26 울트라 가격 (2026년 12월 21일 기준)
 
@@ -98,7 +98,7 @@ sources:
 | 256GB 출시가(3월) | 145만 2,000원 | 179만 7,400원 | 34만 5,400원 |
 | 10월 1일 인상폭(256·512GB) | +14만 9,600원 | +14만 9,600원 | 같음 |
 
-두 모델이 같은 금액만큼 올라 출시 때부터 지금까지 차액이 한 번도 바뀌지 않았습니다. 시간이 지나 울트라만 따로 내려간 적이 없으니 "조금 기다리면 울트라 값이 플러스 쪽으로 붙는다"는 기대는 12월 기준으로 근거가 없습니다. 두 모델 가격 이력은 [갤럭시 S26 플러스 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-plus-price-spec/)과 [갤럭시 S26 울트라 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/)에 있습니다.
+두 모델이 같은 금액만큼 올라 출시 때부터 지금까지 차액이 한 번도 바뀌지 않았습니다. 시간이 지나 울트라만 따로 내려간 적이 없으니 "조금 기다리면 울트라 값이 플러스 쪽으로 붙는다"는 기대는 12월 기준으로 근거가 없습니다. 두 모델 가격 이력은 [갤럭시 S26 플러스 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-plus-price-spec/)과 [갤럭시 S26 울트라 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/)에 있습니다.
 
 ## 34만 5,400원이 사 주는 것과 사 주지 않는 것
 
@@ -139,7 +139,7 @@ sources:
 | 울트라 256GB | 194만 7,000원 | S펜·5배 망원·2억 화소·스냅드래곤 | 저장 공간은 256GB |
 | 울트라 512GB | 220만원 | 둘 다 | 플러스 256GB보다 59만 8,400원 더 |
 
-플러스 512GB에 9만 2,400원을 더하면 울트라 256GB입니다. 2억 화소 원본과 5배 망원 사진은 파일이 커서 울트라 256GB를 고르면 클라우드를 함께 쓰는 것이 전제가 됩니다. 폰 안에 사진·영상을 오래 쌓아 두는지는 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)으로 먼저 가늠해 보세요.
+플러스 512GB에 9만 2,400원을 더하면 울트라 256GB입니다. 2억 화소 원본과 5배 망원 사진은 파일이 커서 울트라 256GB를 고르면 클라우드를 함께 쓰는 것이 전제가 됩니다. 폰 안에 사진·영상을 오래 쌓아 두는지는 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)으로 먼저 가늠해 보세요.
 
 ## 차액을 기간으로 나누면
 
@@ -162,7 +162,7 @@ sources:
 | 플러스 512GB 185만 4,600원 | 약 8만 2,110원 | 약 5만 6,340원 |
 | 울트라 512GB 220만원 | 약 9만 7,400원 | 약 6만 6,830원 |
 
-같은 용량끼리 24개월이면 월 약 1만 5,290원, 36개월이면 월 약 1만 490원 차이입니다. 할부원금과 수수료 구조는 [휴대폰 할부 — 할부원금·이자 계산](https://allthatphone.github.io/phone-installment-guide/)에 정리했습니다.
+같은 용량끼리 24개월이면 월 약 1만 5,290원, 36개월이면 월 약 1만 490원 차이입니다. 할부원금과 수수료 구조는 [휴대폰 할부 — 할부원금·이자 계산](https://note.allthatphone.com/phone-installment-guide/)에 정리했습니다.
 
 ## 통신사로 사면: 공동구매 가격표의 S26 울트라 할부원금
 
@@ -174,7 +174,7 @@ sources:
 | SKT | 기기변경 · 베스트109(월 10만 9,000원) | 62만 7,400원 | 가격표 출고가 179만 7,400원 표기 |
 | LG U+ | 번호이동 · 플러스플랜115(월 11만 5,000원) | 76만 7,400원 | 소득활동 특판 자격·증빙 안내 있음(원문 확인) |
 
-가격표 출고가가 인상 전 값(179만 7,400원)으로 적혀 있어, 지금도 같은 조건인지와 요금제 유지 기간은 카페 원문에서 확인해야 합니다. 플러스는 가격표에 없으므로 같은 통신사·같은 요금제로 따로 견적을 받아 할부원금끼리 나란히 놓아야 합니다. 지원금과 요금 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 가입 유형별 차이는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에서 볼 수 있습니다.
+가격표 출고가가 인상 전 값(179만 7,400원)으로 적혀 있어, 지금도 같은 조건인지와 요금제 유지 기간은 카페 원문에서 확인해야 합니다. 플러스는 가격표에 없으므로 같은 통신사·같은 요금제로 따로 견적을 받아 할부원금끼리 나란히 놓아야 합니다. 지원금과 요금 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 가입 유형별 차이는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에서 볼 수 있습니다.
 
 ## 성지에서 S26 플러스·울트라 견적 받을 때 확인할 칸
 
@@ -186,17 +186,17 @@ sources:
 | 자급제 전용 색상(핑크 골드·실버 섀도우)인지 | 이 두 색은 통신사 개통 모델로 살 수 없음 |
 | 요금제 유지 기간·부가서비스·카드 조건 | 조건 붙은 가격은 조건 없는 가격과 같은 줄에 놓지 않음 |
 
-성지 매장 견적이 맞는지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표 읽는 순서는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/)에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
+성지 매장 견적이 맞는지는 올댓폰 카페 인증 시세표에서 같은 조건끼리 맞춰 보세요. 시세표 읽는 순서는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/)에 있습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다.
 
 ## 옆 선택지
 
 | 고민 | 비교할 글 |
 |---|---|
-| 울트라를 아이폰 상위 모델과 비교 | [아이폰18 프로 vs 갤럭시 S26 울트라](https://allthatphone.github.io/iphone-18-pro-vs-galaxy-s26-ultra/) |
-| 울트라 대신 폴더블 | [갤럭시 Z폴드8 vs S26 울트라](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-s26-ultra/) |
-| 전작 울트라 재고와 비교 | [갤럭시 S26 울트라 vs S25 울트라](https://allthatphone.github.io/galaxy-s26-ultra-vs-galaxy-s25-ultra/) |
-| 플러스를 아이폰과 비교 | [갤럭시 S26 플러스 vs 아이폰17](https://allthatphone.github.io/galaxy-s26-plus-vs-iphone-17/) |
-| 플러스 전작과 비교 | [갤럭시 S25 플러스 vs S26 플러스](https://allthatphone.github.io/galaxy-s25-plus-vs-galaxy-s26-plus/) |
+| 울트라를 아이폰 상위 모델과 비교 | [아이폰18 프로 vs 갤럭시 S26 울트라](https://note.allthatphone.com/iphone-18-pro-vs-galaxy-s26-ultra/) |
+| 울트라 대신 폴더블 | [갤럭시 Z폴드8 vs S26 울트라](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-s26-ultra/) |
+| 전작 울트라 재고와 비교 | [갤럭시 S26 울트라 vs S25 울트라](https://note.allthatphone.com/galaxy-s26-ultra-vs-galaxy-s25-ultra/) |
+| 플러스를 아이폰과 비교 | [갤럭시 S26 플러스 vs 아이폰17](https://note.allthatphone.com/galaxy-s26-plus-vs-iphone-17/) |
+| 플러스 전작과 비교 | [갤럭시 S25 플러스 vs S26 플러스](https://note.allthatphone.com/galaxy-s25-plus-vs-galaxy-s26-plus/) |
 
 ## 조건별 결론
 

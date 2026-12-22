@@ -94,7 +94,7 @@ sources:
 
 **한 줄 결론: 화면 큰 휴대폰을 '화면 크기'로만 고르면 6.7인치는 31만 9,000원(갤럭시 A17 LTE)부터 살 수 있고, 바형 최대인 6.9인치는 194만 7,000원(갤럭시 S26 울트라)부터입니다.** 같은 6.7인치 안에서 출고가가 5배 벌어지는데, 그 차이는 화면 크기가 아니라 해상도·주사율·칩·카메라 값입니다. 그래서 이 글은 먼저 "어느 크기가 필요한가"를 정하고, 그다음 "그 크기에서 무엇에 돈을 더 낼 것인가"를 고르는 순서로 정리했습니다.
 
-가격대만 보고 고르려면 [스마트폰 추천 — 가격대별 출고가](https://allthatphone.github.io/phone-by-budget/)가 더 맞습니다. 이 글은 같은 모델들을 **화면 크기순**으로 다시 줄 세운 판입니다.
+가격대만 보고 고르려면 [스마트폰 추천 — 가격대별 출고가](https://note.allthatphone.com/phone-by-budget/)가 더 맞습니다. 이 글은 같은 모델들을 **화면 크기순**으로 다시 줄 세운 판입니다.
 
 ## 화면 큰 휴대폰 크기순 표 — 바형 6.5인치 이상 (2026년 11월 28일)
 
@@ -102,17 +102,17 @@ sources:
 
 | 화면 | 모델 (시작 용량) | 무게 | 해상도·주사율 | 출고가 |
 |---|---|---|---|---|
-| 6.9인치 | [갤럭시 S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/) (256GB, 2025년 출시) | 218g | QHD+ · 120Hz | 169만 8,400원 |
-| 6.9인치 | [갤럭시 S26 울트라](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/) (256GB) | 214g | QHD+ · 1~120Hz | 194만 7,000원 |
-| 6.9인치 | [샤오미 18 프로 맥스](https://allthatphone.github.io/xiaomi-18-pro-max-price-spec/) (12GB+256GB) | 229g | 2624×1208 · 1~120Hz | 209만 9,000원 |
-| 6.9인치 | [아이폰18 프로맥스](https://allthatphone.github.io/iphone-18-pro-price-spec/) (256GB) | 249g | OLED · 최대 120Hz | 219만원 |
-| 6.7인치 | [갤럭시 A17 LTE](https://allthatphone.github.io/galaxy-a17-price-spec/) (128GB) | 190g | 슈퍼 아몰레드 · 최대 90Hz | 31만 9,000원 |
-| 6.7인치 | [갤럭시 A37 5G](https://allthatphone.github.io/galaxy-a37-price-spec/) (128GB) | 196g | FHD+ · 최대 120Hz | 59만 8,400원 |
-| 6.7인치 | [갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/) (256GB) | 193g | FHD+ · 최대 120Hz | 104만 5,000원 |
-| 6.7인치 | [갤럭시 S25 플러스](https://allthatphone.github.io/galaxy-s25-plus-price-spec/) (256GB, 2025년 출시) | 190g | QHD+ · 최대 120Hz | 135만 3,000원 |
-| 6.7인치 | [갤럭시 S25 엣지](https://allthatphone.github.io/galaxy-s25-edge-price-spec/) (256GB, 2025년 출시) | 163g | QHD+ · 1~120Hz | 149만 6,000원 |
-| 6.7인치 | [갤럭시 S26 플러스](https://allthatphone.github.io/galaxy-s26-plus-price-spec/) (256GB) | 190g | QHD+ · 최대 120Hz | 160만 1,600원 |
-| 6.5인치 | [아이폰 에어](https://allthatphone.github.io/iphone-air-price-spec/) (256GB) | 165g | 2736×1260 · 최대 120Hz | 179만원 |
+| 6.9인치 | [갤럭시 S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/) (256GB, 2025년 출시) | 218g | QHD+ · 120Hz | 169만 8,400원 |
+| 6.9인치 | [갤럭시 S26 울트라](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/) (256GB) | 214g | QHD+ · 1~120Hz | 194만 7,000원 |
+| 6.9인치 | [샤오미 18 프로 맥스](https://note.allthatphone.com/xiaomi-18-pro-max-price-spec/) (12GB+256GB) | 229g | 2624×1208 · 1~120Hz | 209만 9,000원 |
+| 6.9인치 | [아이폰18 프로맥스](https://note.allthatphone.com/iphone-18-pro-price-spec/) (256GB) | 249g | OLED · 최대 120Hz | 219만원 |
+| 6.7인치 | [갤럭시 A17 LTE](https://note.allthatphone.com/galaxy-a17-price-spec/) (128GB) | 190g | 슈퍼 아몰레드 · 최대 90Hz | 31만 9,000원 |
+| 6.7인치 | [갤럭시 A37 5G](https://note.allthatphone.com/galaxy-a37-price-spec/) (128GB) | 196g | FHD+ · 최대 120Hz | 59만 8,400원 |
+| 6.7인치 | [갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/) (256GB) | 193g | FHD+ · 최대 120Hz | 104만 5,000원 |
+| 6.7인치 | [갤럭시 S25 플러스](https://note.allthatphone.com/galaxy-s25-plus-price-spec/) (256GB, 2025년 출시) | 190g | QHD+ · 최대 120Hz | 135만 3,000원 |
+| 6.7인치 | [갤럭시 S25 엣지](https://note.allthatphone.com/galaxy-s25-edge-price-spec/) (256GB, 2025년 출시) | 163g | QHD+ · 1~120Hz | 149만 6,000원 |
+| 6.7인치 | [갤럭시 S26 플러스](https://note.allthatphone.com/galaxy-s26-plus-price-spec/) (256GB) | 190g | QHD+ · 최대 120Hz | 160만 1,600원 |
+| 6.5인치 | [아이폰 에어](https://note.allthatphone.com/iphone-air-price-spec/) (256GB) | 165g | 2736×1260 · 최대 120Hz | 179만원 |
 
 - 6.3인치(갤럭시 S26·아이폰17·아이폰18 프로)와 6.1인치(아이폰17e·아이폰16)는 '화면 큰 폰'에서 뺐습니다.
 - S25 울트라·S25 플러스·S25 엣지는 후속 모델이 나온 전작이라 판매처 재고에 따라 구하기 어려울 수 있습니다. 출고가는 각 모델 글의 확인일 기준입니다.
@@ -143,7 +143,7 @@ sources:
 | 화면에서 다른 점 | 엿보기 방지(프라이버시) 디스플레이 · S펜 내장 | 최대 4,000니트 · 후면 2.9인치 보조 화면 | 야외 최대 3,000니트 · 상시표시 |
 | 운영체제 | 안드로이드 | 안드로이드 | iOS |
 
-6.9인치 안에서는 **S26 울트라가 가장 싸고 가장 가볍습니다.** 아이폰을 써야 하는 경우라면 6.9인치는 18 프로맥스 하나뿐입니다. 두 모델 상세 비교는 [아이폰18 프로 vs 갤럭시 S26 울트라](https://allthatphone.github.io/iphone-18-pro-vs-galaxy-s26-ultra/)에 있습니다.
+6.9인치 안에서는 **S26 울트라가 가장 싸고 가장 가볍습니다.** 아이폰을 써야 하는 경우라면 6.9인치는 18 프로맥스 하나뿐입니다. 두 모델 상세 비교는 [아이폰18 프로 vs 갤럭시 S26 울트라](https://note.allthatphone.com/iphone-18-pro-vs-galaxy-s26-ultra/)에 있습니다.
 
 ## 펼쳐서 더 크게 — 폴더블 화면 크기순
 
@@ -151,11 +151,11 @@ sources:
 
 | 펼친 화면 | 접었을 때 화면 | 모델 (256GB) | 무게 | 출고가 |
 |---|---|---|---|---|
-| 8.0형 | 6.5형 | [갤럭시 Z폴드7](https://allthatphone.github.io/galaxy-z-fold7-price-spec/) (2025년 출시) | 215g | 237만 9,300원 |
-| 8.0형 | 6.5형 | [갤럭시 Z폴드8 울트라](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/) | 215g | 257만 7,300원 |
-| 7.6형 | 5.5형 | [갤럭시 Z폴드8](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) | 201g | 227만 8,100원 |
-| 7.6인치 | 5.4인치 | [아이폰 듀오](https://allthatphone.github.io/iphone-duo-price-spec/) | 254g | 329만원 |
-| 6.9형 | 4.1형 | [갤럭시 Z플립8](https://allthatphone.github.io/galaxy-z-flip8-price-spec/) | 180g | 168만 3,000원 |
+| 8.0형 | 6.5형 | [갤럭시 Z폴드7](https://note.allthatphone.com/galaxy-z-fold7-price-spec/) (2025년 출시) | 215g | 237만 9,300원 |
+| 8.0형 | 6.5형 | [갤럭시 Z폴드8 울트라](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/) | 215g | 257만 7,300원 |
+| 7.6형 | 5.5형 | [갤럭시 Z폴드8](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) | 201g | 227만 8,100원 |
+| 7.6인치 | 5.4인치 | [아이폰 듀오](https://note.allthatphone.com/iphone-duo-price-spec/) | 254g | 329만원 |
+| 6.9형 | 4.1형 | [갤럭시 Z플립8](https://note.allthatphone.com/galaxy-z-flip8-price-spec/) | 180g | 168만 3,000원 |
 
 - 폴드8은 4:3 비율이라 펼치면 책처럼 넓고, 폴드8 울트라·폴드7은 8.0형으로 더 큽니다. 접었을 때 6.5형 커버 화면은 일반 바형 폰과 비슷한 폭입니다.
 - 플립8은 펼친 화면이 6.9형으로 S26 울트라와 같은 급이지만 무게는 180g이고, 접으면 주머니 절반 크기입니다. **"큰 화면 + 작게 들고 다니기"** 조합이 필요하면 볼 만합니다.
@@ -204,10 +204,10 @@ sources:
 | 영상·문서를 태블릿처럼 | 갤럭시 Z폴드8 227만 8,100원 | 펼친 7.6형 4:3, 바형보다 면적이 훨씬 넓음 |
 | 큰 화면인데 작게 들고 다니기 | 갤럭시 Z플립8 168만 3,000원 | 펼친 6.9형, 접으면 정사각형에 가까움 |
 
-효도폰·학생폰처럼 화면 말고도 조건(간편 모드·유해 차단)이 붙는 경우는 [효도폰 가격·추천](https://allthatphone.github.io/senior-phone-price-spec/)과 [갤럭시 와이드](https://allthatphone.github.io/galaxy-wide-price-spec/)·[갤럭시 버디](https://allthatphone.github.io/galaxy-buddy-price-spec/) 글에서 세부 사양을 비교할 수 있습니다. 영상·사진을 많이 담는다면 큰 화면만큼 저장 용량도 중요하니 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)도 함께 보세요.
+효도폰·학생폰처럼 화면 말고도 조건(간편 모드·유해 차단)이 붙는 경우는 [효도폰 가격·추천](https://note.allthatphone.com/senior-phone-price-spec/)과 [갤럭시 와이드](https://note.allthatphone.com/galaxy-wide-price-spec/)·[갤럭시 버디](https://note.allthatphone.com/galaxy-buddy-price-spec/) 글에서 세부 사양을 비교할 수 있습니다. 영상·사진을 많이 담는다면 큰 화면만큼 저장 용량도 중요하니 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)도 함께 보세요.
 
 ## 실제로 살 때 — 출고가와 실구매가
 
-위 표는 모두 **출고가(자급제 시작 가격)** 입니다. 통신사로 사면 번호이동·기기변경 여부, 공시지원금과 선택약정 25% 중 무엇을 고르는지에 따라 같은 모델도 실구매가가 크게 달라집니다. 갤럭시 S26처럼 출시 몇 달 뒤 번호이동 지원금이 크게 붙은 사례(이코노미스트 2026년 11월 8일 보도)도 있어, 출고가 순서와 실구매가 순서가 뒤바뀌기도 합니다. 두 선택지 비교는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 정리했습니다.
+위 표는 모두 **출고가(자급제 시작 가격)** 입니다. 통신사로 사면 번호이동·기기변경 여부, 공시지원금과 선택약정 25% 중 무엇을 고르는지에 따라 같은 모델도 실구매가가 크게 달라집니다. 갤럭시 S26처럼 출시 몇 달 뒤 번호이동 지원금이 크게 붙은 사례(이코노미스트 2026년 11월 8일 보도)도 있어, 출고가 순서와 실구매가 순서가 뒤바뀌기도 합니다. 두 선택지 비교는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 정리했습니다.
 
 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 위 모델들의 현재 시세는 카페에서 모델명으로 확인할 수 있습니다(입점 매장 구매는 매장별 조건이 있을 수 있습니다).

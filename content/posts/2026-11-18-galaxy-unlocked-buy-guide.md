@@ -45,7 +45,7 @@ sources:
 
 **한 줄 결론:** 갤럭시 자급제는 **"삼성닷컴에서만 되는 것(전용 색상·삼성카드 24개월 무이자·구독클럽)이 필요한지"**로 구매처를 고르면 됩니다. 필요 없으면 오픈마켓 할인가와 비교하고, 필요하면 결제액이 쿠폰을 뺀 뒤에도 100만원을 넘는지 확인하세요.
 
-자급제와 통신사 구매 중 어느 쪽이 싼지는 [자급제폰 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에서 계산했습니다. 이 글은 **갤럭시를 자급제로 사기로 정한 다음** 어디서, 어떤 조건으로 사는지만 다룹니다. 아이폰은 구매처 구조가 달라 [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 따로 정리했습니다.
+자급제와 통신사 구매 중 어느 쪽이 싼지는 [자급제폰 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에서 계산했습니다. 이 글은 **갤럭시를 자급제로 사기로 정한 다음** 어디서, 어떤 조건으로 사는지만 다룹니다. 아이폰은 구매처 구조가 달라 [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 따로 정리했습니다.
 
 ## 갤럭시자급제폰 구매처별 차이 — 삼성닷컴·삼성스토어·온라인몰
 
@@ -82,13 +82,13 @@ sources:
 
 | 모델(출고가, 11/18 기준) | 24개월 무이자 월 납부 | 연 5.9% 24개월 월 납부 | 24개월 이자 차이 | 9% 할인 시 결제액 → 24개월 무이자 |
 |---|---|---|---|---|
-| [갤럭시 A37](https://allthatphone.github.io/galaxy-a37-price-spec/) 128GB(59만 8,400원) | 대상 아님 | 약 2만 6,490원 | — | 54만 4,544원 → 대상 아님 |
-| [갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/) 256GB(104만 5,000원) | 4만 3,542원 | 약 4만 6,270원 | 약 6만 5,400원 | **95만 950원 → 대상에서 빠짐** |
-| [갤럭시 S26](https://allthatphone.github.io/galaxy-s26-price-spec/) 256GB(140만 3,600원) | 5만 8,483원 | 약 6만 2,150원 | 약 8만 7,900원 | 127만 7,276원 → 대상 |
-| [갤럭시 S26+](https://allthatphone.github.io/galaxy-s26-plus-price-spec/) 256GB(160만 1,600원) | 6만 6,733원 | 약 7만 910원 | 약 10만 300원 | 145만 7,456원 → 대상 |
-| [갤럭시 Z플립8](https://allthatphone.github.io/galaxy-z-flip8-price-spec/) 256GB(168만 3,000원) | 7만 125원 | 약 7만 4,520원 | 약 10만 5,400원 | 153만 1,530원 → 대상 |
-| [갤럭시 S26 울트라](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/) 256GB(194만 7,000원) | 8만 1,125원 | 약 8만 6,200원 | 약 12만 1,900원 | 177만 1,770원 → 대상 |
-| [갤럭시 Z폴드8](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) 256GB(227만 8,100원) | 9만 4,921원 | 약 10만 860원 | 약 14만 2,600원 | 207만 3,071원 → 대상 |
+| [갤럭시 A37](https://note.allthatphone.com/galaxy-a37-price-spec/) 128GB(59만 8,400원) | 대상 아님 | 약 2만 6,490원 | — | 54만 4,544원 → 대상 아님 |
+| [갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/) 256GB(104만 5,000원) | 4만 3,542원 | 약 4만 6,270원 | 약 6만 5,400원 | **95만 950원 → 대상에서 빠짐** |
+| [갤럭시 S26](https://note.allthatphone.com/galaxy-s26-price-spec/) 256GB(140만 3,600원) | 5만 8,483원 | 약 6만 2,150원 | 약 8만 7,900원 | 127만 7,276원 → 대상 |
+| [갤럭시 S26+](https://note.allthatphone.com/galaxy-s26-plus-price-spec/) 256GB(160만 1,600원) | 6만 6,733원 | 약 7만 910원 | 약 10만 300원 | 145만 7,456원 → 대상 |
+| [갤럭시 Z플립8](https://note.allthatphone.com/galaxy-z-flip8-price-spec/) 256GB(168만 3,000원) | 7만 125원 | 약 7만 4,520원 | 약 10만 5,400원 | 153만 1,530원 → 대상 |
+| [갤럭시 S26 울트라](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/) 256GB(194만 7,000원) | 8만 1,125원 | 약 8만 6,200원 | 약 12만 1,900원 | 177만 1,770원 → 대상 |
+| [갤럭시 Z폴드8](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) 256GB(227만 8,100원) | 9만 4,921원 | 약 10만 860원 | 약 14만 2,600원 | 207만 3,071원 → 대상 |
 
 원리금균등, 원 단위 반올림입니다. 연 5.9%는 통신사 단말 할부에 흔히 붙는 이자율(뉴시스)을 비교용으로만 쓴 값이고, 카드 유이자 할부 수수료는 카드사·회원별로 다릅니다. 출고가는 각 모델 글에서 공식 발표·언론 2곳 이상으로 확인한 값입니다.
 
@@ -105,7 +105,7 @@ S26 FE처럼 경계에 걸린 모델은 두 가지 중 고르게 됩니다. 할�
 | 5 | 수령 → 쓰던 유심 옮겨 끼우고 전원 켜기 | 유심 크기는 나노 유심 그대로, eSIM은 통신사 앱에서 |
 | 6 | 받은 날부터 7일 반품 기한 메모, 구독클럽 가입자는 60일 안 IMEI 등록 | IMEI를 늦게 넣으면 삼성케어플러스 혜택 적용이 늦어짐 |
 
-개통 경로(유심 기변·번호이동·신규)별 순서는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 단계표로 정리했습니다.
+개통 경로(유심 기변·번호이동·신규)별 순서는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 단계표로 정리했습니다.
 
 ## 구독클럽은 어디서 산 자급제만 되나
 
@@ -117,7 +117,7 @@ New 갤럭시 AI 구독클럽은 기기를 일정 기간 쓴 뒤 반납하면 �
 | 24개월형 | 25~26개월 차 | 플립8 50% · 폴드8 시리즈·S26 FE 40% |
 | 36개월형 | 37~38개월 차 | 25% |
 
-반납은 전국 민팃 ATM에서 하고, 외관 파손·전원 불량·계정 미삭제 상태면 반납이 안 됩니다. S26 FE 기준 실부담 계산은 [갤럭시 S26 FE 가격](https://allthatphone.github.io/galaxy-s26-fe-price-spec/) 글에 있습니다.
+반납은 전국 민팃 ATM에서 하고, 외관 파손·전원 불량·계정 미삭제 상태면 반납이 안 됩니다. S26 FE 기준 실부담 계산은 [갤럭시 S26 FE 가격](https://note.allthatphone.com/galaxy-s26-fe-price-spec/) 글에 있습니다.
 
 ## 이런 분은 어디서 사면 되나
 
@@ -128,7 +128,7 @@ New 갤럭시 AI 구독클럽은 기기를 일정 기간 쓴 뒤 반납하면 �
 | 카드 상관없이 가장 낮은 결제액 | 오픈마켓 할인가와 삼성닷컴 혜택가 비교 |
 | 2년 뒤 반납하고 새 폰으로 바꿀 계획(폴드8·플립8·S26 FE) | 삼성닷컴 자급제 + 구독클럽 |
 | 오늘 바로 받아야 함 | 삼성스토어 현장 구매·매장 픽업·오늘보장(수도권) |
-| 10만원대 이하 보급형·폴더폰 | 온라인몰·통신사 재고 비교 — [폴더폰 가격](https://allthatphone.github.io/folder-phone-price-spec/) |
-| 번호이동 지원금이 큼 | 자급제보다 통신사 구매가 쌀 수 있음 — [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) |
+| 10만원대 이하 보급형·폴더폰 | 온라인몰·통신사 재고 비교 — [폴더폰 가격](https://note.allthatphone.com/folder-phone-price-spec/) |
+| 번호이동 지원금이 큼 | 자급제보다 통신사 구매가 쌀 수 있음 — [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) |
 
-자급제 중고·미개봉 공기계를 찾는다면 확인할 것이 달라집니다(IMEI 분실·할부 이력 등) — [휴대폰 공기계 구매](https://allthatphone.github.io/unlocked-used-guide/) 글을 보세요.
+자급제 중고·미개봉 공기계를 찾는다면 확인할 것이 달라집니다(IMEI 분실·할부 이력 등) — [휴대폰 공기계 구매](https://note.allthatphone.com/unlocked-used-guide/) 글을 보세요.

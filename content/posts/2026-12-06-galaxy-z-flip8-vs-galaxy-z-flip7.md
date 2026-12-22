@@ -93,7 +93,7 @@ sources:
 
 플립7이 출시된 2025년 7월에는 512GB가 164만 3,400원이라 세대 간 512GB 차이가 29만 2,600원이었습니다. 2026년 4월 1일 삼성이 메모리 가격을 이유로 512GB 이상 모델 출고가를 올리면서(256GB는 제외) 지금은 두 용량의 차이가 똑같아졌습니다. 그래서 고민은 **세대를 먼저 정하고, 용량은 따로** 정하면 됩니다 — 용량 한 단계(25만 3,000원)가 세대 차이(19만 8,000원)보다 큽니다.
 
-모델별 가격 이력은 [갤럭시 Z플립8 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)과 [갤럭시 Z플립7 가격·출고가·스펙](https://allthatphone.github.io/galaxy-z-flip7-price-spec/)에 따로 정리했습니다.
+모델별 가격 이력은 [갤럭시 Z플립8 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)과 [갤럭시 Z플립7 가격·출고가·스펙](https://note.allthatphone.com/galaxy-z-flip7-price-spec/)에 따로 정리했습니다.
 
 ## 그대로인 것 — 플립7을 골라도 잃지 않는 것
 
@@ -153,7 +153,7 @@ sources:
 
 (6개월 합계는 요금제를 6개월 유지한다고 가정한 계산입니다. LG U+ 행은 소득활동 증빙이 필요한 특판 조건이고, SKT 요금제 이름은 원문에서 확인하세요.)
 
-출고가에서 줄어든 금액(101만~110만원)이 세대 차이(19만 8,000원)의 5배가 넘습니다. 즉 **같은 통신사·같은 요금제에서 플립7 할부원금이 58만 3,000원(SKT 기준) 아래로 나오지 않으면, 플립8이 오히려 싸게 사는 셈**입니다. 플립7 공동구매 가격은 이 사이트 자료에 없어 숫자로 비교하지 않았습니다. 지원금 금액 자체는 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)에서, 갤럭시를 지원금·선택약정·삼성닷컴 중 어디로 살지는 [갤럭시 싸게 사는 방법](https://allthatphone.github.io/galaxy-buy-cheap-guide/)에서 계산해 볼 수 있습니다.
+출고가에서 줄어든 금액(101만~110만원)이 세대 차이(19만 8,000원)의 5배가 넘습니다. 즉 **같은 통신사·같은 요금제에서 플립7 할부원금이 58만 3,000원(SKT 기준) 아래로 나오지 않으면, 플립8이 오히려 싸게 사는 셈**입니다. 플립7 공동구매 가격은 이 사이트 자료에 없어 숫자로 비교하지 않았습니다. 지원금 금액 자체는 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)에서, 갤럭시를 지원금·선택약정·삼성닷컴 중 어디로 살지는 [갤럭시 싸게 사는 방법](https://note.allthatphone.com/galaxy-buy-cheap-guide/)에서 계산해 볼 수 있습니다.
 
 ## 통신사·성지에서 플립7과 플립8 견적받을 때
 
@@ -165,15 +165,15 @@ sources:
 | 플립7은 새 제품인지, 재고 색상은 무엇인지 | 지난 모델은 판매처마다 남은 색상·재고가 다름 |
 | 부가서비스·카드·인터넷 결합 조건 | 조건이 붙은 가격은 조건 없는 가격과 같은 줄에 놓으면 안 됨 |
 
-성지 매장에서 받은 견적이 맞는지 확인하려면 올댓폰 카페 인증 시세표와 같은 조건끼리 맞춰 보세요. 공동구매 가격이 어떻게 정해지는지는 [휴대폰 성지 시세](https://allthatphone.github.io/phone-seongji-price-guide/) 글에 정리했습니다.
+성지 매장에서 받은 견적이 맞는지 확인하려면 올댓폰 카페 인증 시세표와 같은 조건끼리 맞춰 보세요. 공동구매 가격이 어떻게 정해지는지는 [휴대폰 성지 시세](https://note.allthatphone.com/phone-seongji-price-guide/) 글에 정리했습니다.
 
 ## 플립보다 위·옆 선택지
 
 | 고민 | 비교할 글 |
 |---|---|
-| 폴드로 올릴까 | [폴드8 vs 플립8](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-flip8/) — 256GB 기준 59만 5,100원 차이 |
-| 폴드도 세대 차이가 같을까 | [폴드8 vs 폴드7](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-fold7/) — 폴드는 신작이 오히려 10만 1,200원 쌈 |
-| 폴더블이 아니어도 될까 | [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/) |
+| 폴드로 올릴까 | [폴드8 vs 플립8](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-flip8/) — 256GB 기준 59만 5,100원 차이 |
+| 폴드도 세대 차이가 같을까 | [폴드8 vs 폴드7](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-fold7/) — 폴드는 신작이 오히려 10만 1,200원 쌈 |
+| 폴더블이 아니어도 될까 | [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/) |
 
 플립7 FE(출시가 119만 9,000원)는 칩·커버 화면(3.4형)·배터리(4,000mAh)가 한 단계 낮은 별도 모델이라 이 비교에서는 뺐고, 차이는 플립7 가격 글 FAQ에 있습니다.
 

@@ -138,7 +138,7 @@ S24 FE는 발표 때 용량을 따로 밝히지 않고 한 가지 가격만 냈�
 | 크기·무게 | 162.0 × 77.3 × 8.0mm · 213g | 147.0 × 70.6 × 7.6mm · 167g |
 | 국내 출시 | 2024년 11월 | 2024년 1월 |
 
-S24 FE는 '싼 S24'라기보다 **큰 화면·큰 배터리를 택하고 밝기·망원 화소·무게를 내준 모델**입니다. 한 손에 쥐는 작은 폰이 필요하면 S24, 영상·배터리가 우선이면 S24 FE가 맞습니다. S24의 용량별 가격과 S25·S26 세대 비교는 [갤럭시 S24 가격](https://allthatphone.github.io/galaxy-s24-price-spec/) 글에 정리했습니다.
+S24 FE는 '싼 S24'라기보다 **큰 화면·큰 배터리를 택하고 밝기·망원 화소·무게를 내준 모델**입니다. 한 손에 쥐는 작은 폰이 필요하면 S24, 영상·배터리가 우선이면 S24 FE가 맞습니다. S24의 용량별 가격과 S25·S26 세대 비교는 [갤럭시 S24 가격](https://note.allthatphone.com/galaxy-s24-price-spec/) 글에 정리했습니다.
 
 ## 할부로 사면 — 24·36개월 월 납부와 이자
 
@@ -150,7 +150,7 @@ S24 FE는 '싼 S24'라기보다 **큰 화면·큰 배터리를 택하고 밝기�
 | 갤럭시 S26 FE | 104만 5,000원 | 4만 6,268원 | 6만 5,431원 | 3만 1,744원 | 9만 7,769원 |
 | 갤럭시 S24 | 115만 5,000원 | 5만 1,138원 | 7만 2,319원 | 3만 5,085원 | 10만 8,061원 |
 
-S24 FE와 S26 FE의 36개월 이자 차이는 9,262원뿐이라, **두 모델의 실제 차이는 출고가 9만 9,000원과 남은 업데이트 2년**으로 보면 됩니다. 자급제로 사서 카드 무이자 할부를 쓰면 이 이자는 없어집니다. 계산 방식과 지원금 받는 법은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/), 지원금과 요금 25% 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 확인하세요.
+S24 FE와 S26 FE의 36개월 이자 차이는 9,262원뿐이라, **두 모델의 실제 차이는 출고가 9만 9,000원과 남은 업데이트 2년**으로 보면 됩니다. 자급제로 사서 카드 무이자 할부를 쓰면 이 이자는 없어집니다. 계산 방식과 지원금 받는 법은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/), 지원금과 요금 25% 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 확인하세요.
 
 ## 지금 S24 FE를 산다면 — 확인할 5가지
 
@@ -162,7 +162,7 @@ S24 FE와 S26 FE의 36개월 이자 차이는 9,262원뿐이라, **두 모델의
 | 4. 남은 업데이트 기간 | 보안 업데이트는 2031년 가을 무렵까지 | 같은 값이면 남은 기간이 긴 S25·S26 FE와 비교 |
 | 5. S26 FE와 가격 차이 | 출고가 차이 9만 9,000원 | 차이가 10만원보다 작으면 S26 FE 쪽이 유리 |
 
-공기계로 산다면 활성화 잠금·IMEI·배터리 상태 확인 순서는 [휴대폰 공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)를 그대로 따르면 됩니다. 256GB가 충분한지 감이 안 오면 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)으로 먼저 계산해 보세요.
+공기계로 산다면 활성화 잠금·IMEI·배터리 상태 확인 순서는 [휴대폰 공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)를 그대로 따르면 됩니다. 256GB가 충분한지 감이 안 오면 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)으로 먼저 계산해 보세요.
 
 ## 조건별 결론 — 이런 분은 이 모델
 
@@ -171,8 +171,8 @@ S24 FE와 S26 FE의 36개월 이자 차이는 9,262원뿐이라, **두 모델의
 | 큰 화면·배터리, 100만원 아래 | S24 FE (재고·공기계) | 6.7인치·4,700mAh, 출고가 94만 6,000원 |
 | 같은 값이면 가볍고 오래 쓸 폰 | S25 FE | 출시가 같고 23g 가벼우며 지원 1년 더 김 |
 | 새 제품, 앞으로 5년 넘게 쓸 폰 | S26 FE | 최신 FE, 엑시노스 2500, 지원 기간 최장 |
-| 한 손에 쥐는 작은 폰 | 갤럭시 S24·S25·S26 | 6.2인치급 — [갤럭시 S25 가격](https://allthatphone.github.io/galaxy-s25-price-spec/)·[갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/) 비교 |
-| 60만원 아래로 충분 | 갤럭시 A 시리즈 | A37 59만 8,400원 — [갤럭시 A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/) |
+| 한 손에 쥐는 작은 폰 | 갤럭시 S24·S25·S26 | 6.2인치급 — [갤럭시 S25 가격](https://note.allthatphone.com/galaxy-s25-price-spec/)·[갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/) 비교 |
+| 60만원 아래로 충분 | 갤럭시 A 시리즈 | A37 59만 8,400원 — [갤럭시 A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/) |
 
 ## 삼성 S24FE 살 때 알아둘 점
 

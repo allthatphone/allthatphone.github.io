@@ -50,7 +50,7 @@ sources:
 
 **한 줄 결론:** 휴대폰개통조회는 **엠세이퍼(msafer.or.kr) → 가입사실현황조회** 한 곳에서 무료로 끝납니다. 그리고 **2026년 11월 20일부터** 신규가입·번호이동·명의변경을 하면 가입제한서비스가 **기본으로 걸리고 모든 통신사에 한 번에 적용**되므로, 다음 개통 전에는 "조회 → 제한 상태 확인 → 해지 → 개통 → 재신청" 순서를 기억해 두면 됩니다.
 
-이 글은 '내 명의로 무엇이 개통돼 있는지'를 확인하고 막는 방법만 다룹니다. 개통 자체의 준비물(신분증·안면인증)은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에, 통신사를 옮기는 절차는 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)에 정리해 두었습니다.
+이 글은 '내 명의로 무엇이 개통돼 있는지'를 확인하고 막는 방법만 다룹니다. 개통 자체의 준비물(신분증·안면인증)은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에, 통신사를 옮기는 절차는 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)에 정리해 두었습니다.
 
 ## '개통 조회'는 두 가지 — 먼저 어느 쪽인지 고르기
 
@@ -112,7 +112,7 @@ sources:
 | 명의변경(가족 회선 넘겨받기) | 막힘 | 해지 → 명의변경 → 재신청 |
 | 같은 통신사 기기변경 | 엠세이퍼 공지에 제한 대상으로 적혀 있지 않음 | 온라인몰은 별도 조건 확인(KT닷컴은 엠세이퍼 가입 시 온라인 기기변경 제한을 안내) |
 
-번호이동 날짜를 잡았다면 **신청 전날까지 해지해 두는 것**이 가장 안전합니다. 신청·해지는 오전 9시~오후 10시에만 되므로, 밤늦게 온라인 번호이동을 하려다 막히면 다음 날 9시까지 기다려야 합니다. 번호이동 사전동의 단계에서 멈추는 경우도 원인이 같을 수 있으니 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)의 제한 조건 표와 함께 보세요. 같은 통신사에 남는다면 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)에 온라인 기기변경 제한 조건을 따로 적어 두었습니다.
+번호이동 날짜를 잡았다면 **신청 전날까지 해지해 두는 것**이 가장 안전합니다. 신청·해지는 오전 9시~오후 10시에만 되므로, 밤늦게 온라인 번호이동을 하려다 막히면 다음 날 9시까지 기다려야 합니다. 번호이동 사전동의 단계에서 멈추는 경우도 원인이 같을 수 있으니 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)의 제한 조건 표와 함께 보세요. 같은 통신사에 남는다면 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)에 온라인 기기변경 제한 조건을 따로 적어 두었습니다.
 
 ## 모르는 회선이 나왔을 때 — 신고 순서
 
@@ -132,18 +132,18 @@ sources:
 | 개인정보 유출 문자를 받았다 | 가입사실현황조회 → 이상 없으면 가입제한 신청(기존 가입자는 자동 아님) |
 | 11월 20일 이후 새로 개통했다 | 가입제한이 기본으로 걸려 있음 — 다음 번호이동·세컨폰 전에 해지 |
 | 개통 중 '가입제한' 때문에 진행이 안 된다 | 본인이 엠세이퍼·앱에서 해지(09~22시) → 판매처에 재진행 요청 |
-| 자녀·부모님 회선을 내 명의로 만들 예정 | 내 제한 해지 → 개통 → 재신청. 미성년자 명의라면 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/) |
-| 세컨폰을 하나 더 개통하려 한다 | 해지 → 개통 → 재신청 순서, 기기 고르기는 [세컨폰 추천](https://allthatphone.github.io/second-phone/) |
-| 공기계를 사서 내 유심만 옮긴다 | 회선이 새로 생기지 않으면 조회 결과도 그대로. 절차는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/) |
+| 자녀·부모님 회선을 내 명의로 만들 예정 | 내 제한 해지 → 개통 → 재신청. 미성년자 명의라면 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/) |
+| 세컨폰을 하나 더 개통하려 한다 | 해지 → 개통 → 재신청 순서, 기기 고르기는 [세컨폰 추천](https://note.allthatphone.com/second-phone/) |
+| 공기계를 사서 내 유심만 옮긴다 | 회선이 새로 생기지 않으면 조회 결과도 그대로. 절차는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/) |
 
-개통을 앞두고 단말을 고르는 중이라면 가격부터 비교하세요. 보급형은 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/), 아이폰은 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)에 출고가를 정리해 두었고, 출고가보다 낮게 사는 경로는 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)과 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에서 비교했습니다.
+개통을 앞두고 단말을 고르는 중이라면 가격부터 비교하세요. 보급형은 [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/), 아이폰은 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)에 출고가를 정리해 두었고, 출고가보다 낮게 사는 경로는 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)과 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에서 비교했습니다.
 
 ## 개통 전후로 함께 보면 좋은 글
 
 | 궁금한 것 | 글 |
 |---|---|
-| 새 번호 개통 조건 | [휴대폰 신규개통 방법](https://allthatphone.github.io/phone-new-line-guide/) |
-| 번호이동 절차 | [SKT 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/) |
-| 개통 준비물·본인확인 | [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) |
-| 자녀 명의 개통 | [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/) |
-| 한 대 더 개통할 때 | [세컨폰 추천](https://allthatphone.github.io/second-phone/) |
+| 새 번호 개통 조건 | [휴대폰 신규개통 방법](https://note.allthatphone.com/phone-new-line-guide/) |
+| 번호이동 절차 | [SKT 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/) |
+| 개통 준비물·본인확인 | [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) |
+| 자녀 명의 개통 | [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/) |
+| 한 대 더 개통할 때 | [세컨폰 추천](https://note.allthatphone.com/second-phone/) |

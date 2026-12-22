@@ -48,7 +48,7 @@ sources:
 
 **한 줄 결론:** 용량은 **지금 쓰는 양 + 앞으로 늘어날 양 + 여유 20%**로 고르고, 클라우드를 쓸 사람은 **256GB**, 클라우드 없이 4K 영상을 많이 찍는 사람은 **512GB**가 기준입니다. 한 단계 올리는 추가금(14만 3,000원~30만원)은 아이클라우드 200GB 2년 요금(10만 5,600원)보다 대부분 큽니다.
 
-핸드폰 용량(저장 공간)은 사진·영상·앱·메신저 파일이 들어가는 곳입니다. 앱 실행 속도와 관련된 메모리(RAM)와는 다른 숫자이고, 산 뒤에는 늘릴 수 없습니다. 그래서 출고가 표에서 가장 고민되는 칸이 용량입니다. 이 글은 '나에게 몇 GB가 맞는지'를 숫자로 정하는 방법과 모델별 추가금을 한곳에 모았습니다. 모델별 전체 출고가는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)·[아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) 등 각 모델 글에 있습니다.
+핸드폰 용량(저장 공간)은 사진·영상·앱·메신저 파일이 들어가는 곳입니다. 앱 실행 속도와 관련된 메모리(RAM)와는 다른 숫자이고, 산 뒤에는 늘릴 수 없습니다. 그래서 출고가 표에서 가장 고민되는 칸이 용량입니다. 이 글은 '나에게 몇 GB가 맞는지'를 숫자로 정하는 방법과 모델별 추가금을 한곳에 모았습니다. 모델별 전체 출고가는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)·[아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) 등 각 모델 글에 있습니다.
 
 ## 핸드폰 용량 기준표 — 128GB·256GB·512GB·1TB 누구에게 맞나
 
@@ -104,7 +104,7 @@ sources:
 | 아이폰18 프로맥스 | 256GB 219만원 | 512GB 249만원 | 30만원 | 1TB +30만원 |
 | 아이폰 듀오 | 256GB 329만원 | 512GB 359만원 | 30만원 | 1TB +60만원, 2TB +90만원 |
 
-삼성은 256GB→512GB 추가금이 S25·S24 14만 3,000원에서 S26 세대 25만 3,000원으로 커졌고, 애플은 모델과 관계없이 한 단계 30만원입니다. 같은 256GB를 더 받는 값으로 보면 S25가 GB당 약 560원, S26이 약 990원, 아이폰17이 약 1,170원입니다. 출고가 전체는 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/), [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/), [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/), [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/), [아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/), [갤럭시 S25 가격](https://allthatphone.github.io/galaxy-s25-price-spec/) 글에서 볼 수 있습니다.
+삼성은 256GB→512GB 추가금이 S25·S24 14만 3,000원에서 S26 세대 25만 3,000원으로 커졌고, 애플은 모델과 관계없이 한 단계 30만원입니다. 같은 256GB를 더 받는 값으로 보면 S25가 GB당 약 560원, S26이 약 990원, 아이폰17이 약 1,170원입니다. 출고가 전체는 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/), [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/), [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/), [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/), [아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/), [갤럭시 S25 가격](https://note.allthatphone.com/galaxy-s25-price-spec/) 글에서 볼 수 있습니다.
 
 ## 아이폰 용량 — 512기가 추가금 vs 아이클라우드 요금
 
@@ -127,7 +127,7 @@ sources:
 | 갤럭시 Z폴드8·Z플립8 | 256GB·512GB(폴드8은 1TB도) | 각 모델 사양표 확인 | 사양표 '외장 메모리' 칸 확인 |
 | 갤럭시 A17 LTE(효도폰·키즈폰·공신폰 기반) | 128GB | 최대 2TB(유심 2번 슬롯과 공유) | 128GB + SD카드로 충분 |
 
-마이크로SD는 사진·영상·음악 같은 파일 보관에 좋지만, 앱은 기본적으로 내장 저장 공간에 설치됩니다. 앱·게임이 많다면 SD카드가 되는 모델이라도 내장 용량을 기준으로 고르세요. 듀얼 유심을 쓰려면 SD카드와 슬롯을 나눠 써야 하는 하이브리드 구조인지도 확인해야 합니다. 보급형 모델 가격은 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글에 정리했습니다.
+마이크로SD는 사진·영상·음악 같은 파일 보관에 좋지만, 앱은 기본적으로 내장 저장 공간에 설치됩니다. 앱·게임이 많다면 SD카드가 되는 모델이라도 내장 용량을 기준으로 고르세요. 듀얼 유심을 쓰려면 SD카드와 슬롯을 나눠 써야 하는 하이브리드 구조인지도 확인해야 합니다. 보급형 모델 가격은 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)·[키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글에 정리했습니다.
 
 ## 조건별 결론
 
@@ -140,4 +140,4 @@ sources:
 | 부모님·자녀 첫 폰 | 128GB + 마이크로SD | 사진 위주라 내장 128GB로 충분 |
 | 지원금·공동구매로 사는 분 | 계산값 그대로 | 실구매가는 용량별로 따로 나오므로, 같은 조건에서 용량별 견적 차이를 위 추가금과 비교 |
 
-용량을 정했다면 실제로 내는 돈은 가입 방법에 따라 달라집니다. 지원금과 할인 방식 차이는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 단말만 사는 방법은 [자급제 vs 통신사 구매](https://allthatphone.github.io/unlocked-vs-carrier/) 글을 참고하세요.
+용량을 정했다면 실제로 내는 돈은 가입 방법에 따라 달라집니다. 지원금과 할인 방식 차이는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 단말만 사는 방법은 [자급제 vs 통신사 구매](https://note.allthatphone.com/unlocked-vs-carrier/) 글을 참고하세요.

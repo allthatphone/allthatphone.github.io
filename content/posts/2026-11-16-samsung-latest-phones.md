@@ -46,29 +46,29 @@ sources:
     url: https://mobile.newsis.com/view/NISX20240130_0002609339
     date: 2024-01-30
   - title: 올댓폰 가격노트 기존 글의 출고가·출시일(S25·S26·S26+·S26 울트라·폴드8·플립8·플립7·S24 FE·A37·A시리즈·와이드·버디·퀀텀, 각 글 출처 참고)
-    url: https://allthatphone.github.io/galaxy-a-series-price-spec/
+    url: https://note.allthatphone.com/galaxy-a-series-price-spec/
     date: 2026-11-16 확인
 ---
 
 **한 줄 결론:** 2026년 11월 16일 기준 **가장 최근 삼성 신형은 갤럭시 S26 FE(9월 4일·104만 5,000원)**, 폴더블 최신은 **폴드8·폴드8 울트라·플립8(8월 7일)**, 플래그십 최신은 **S26 시리즈(3월 11일)**입니다. 다음 신형 S27은 아직 공식 발표 전입니다.
 
-"삼성 최신폰"을 찾는 질문은 사실 두 가지가 섞여 있습니다. 하나는 '지금 나와 있는 것 중 가장 새 모델이 뭐냐', 다른 하나는 '다음 신형은 언제 나오냐'입니다. 앞의 질문은 출시일 순서표로, 뒤의 질문은 시리즈별 출시 주기로 답할 수 있습니다. 가격대별로 어떤 모델이 맞는지는 [스마트폰 추천·비교(가격대별)](https://allthatphone.github.io/phone-by-budget/)에 따로 있습니다.
+"삼성 최신폰"을 찾는 질문은 사실 두 가지가 섞여 있습니다. 하나는 '지금 나와 있는 것 중 가장 새 모델이 뭐냐', 다른 하나는 '다음 신형은 언제 나오냐'입니다. 앞의 질문은 출시일 순서표로, 뒤의 질문은 시리즈별 출시 주기로 답할 수 있습니다. 가격대별로 어떤 모델이 맞는지는 [스마트폰 추천·비교(가격대별)](https://note.allthatphone.com/phone-by-budget/)에 따로 있습니다.
 
 ## 갤럭시 최신폰 출시 순서 — 최근 12개월 국내 출시 모델
 
 | 국내 출시일 | 모델 | 구분 | 출고가(출시 때) | 판매처 | 자세히 |
 |---|---|---|---|---|---|
-| 2026년 9월 4일 | 갤럭시 S26 FE | FE(준플래그십) | 256GB 104만 5,000원 | 삼성닷컴·삼성스토어·통신 3사 | [S24 FE와 FE 3세대 비교](https://allthatphone.github.io/galaxy-s24-fe-price-spec/) |
-| 2026년 8월 25일 | 갤럭시 퀀텀7 | 통신사 전용 | 71만 7,200원 | SK텔레콤 | [퀀텀 1~7세대](https://allthatphone.github.io/galaxy-quantum-price-spec/) |
-| 2026년 8월 7일 | 갤럭시 Z폴드8 | 폴더블(여권형) | 256GB 227만 8,100원 | 삼성닷컴·통신 3사 | [폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) |
+| 2026년 9월 4일 | 갤럭시 S26 FE | FE(준플래그십) | 256GB 104만 5,000원 | 삼성닷컴·삼성스토어·통신 3사 | [S24 FE와 FE 3세대 비교](https://note.allthatphone.com/galaxy-s24-fe-price-spec/) |
+| 2026년 8월 25일 | 갤럭시 퀀텀7 | 통신사 전용 | 71만 7,200원 | SK텔레콤 | [퀀텀 1~7세대](https://note.allthatphone.com/galaxy-quantum-price-spec/) |
+| 2026년 8월 7일 | 갤럭시 Z폴드8 | 폴더블(여권형) | 256GB 227만 8,100원 | 삼성닷컴·통신 3사 | [폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) |
 | 2026년 8월 7일 | 갤럭시 Z폴드8 울트라 | 폴더블 | 256GB 257만 7,300원 | 삼성닷컴·통신 3사 | 폴드8 글 비교표 |
-| 2026년 8월 7일 | 갤럭시 Z플립8 | 폴더블(플립) | 256GB 168만 3,000원 | 삼성닷컴·통신 3사 | [플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/) |
-| 2026년 7월 3일 | 갤럭시 와이드9 / 점프5 | 통신사 전용 | 46만 9,700원 / 54만 5,600원 | SKT / KT | [와이드 세대별](https://allthatphone.github.io/galaxy-wide-price-spec/) |
-| 2026년 6월 19일 | 갤럭시 A37 5G | 보급형 | 128GB 59만 8,400원 | 자급제·통신 3사 | [A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) |
-| 2026년 5월 15일 | 갤럭시 버디5 | 통신사 전용 | 52만 8,000원 | LG유플러스 | [버디 세대별](https://allthatphone.github.io/galaxy-buddy-price-spec/) |
-| 2026년 3월 11일 | 갤럭시 S26·S26+·S26 울트라 | 플래그십 | 256GB 125만 4,000원·145만 2,000원·179만 7,400원 | 삼성닷컴·통신 3사 | [S26](https://allthatphone.github.io/galaxy-s26-price-spec/)·[S26+](https://allthatphone.github.io/galaxy-s26-plus-price-spec/)·[S26 울트라](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/) |
+| 2026년 8월 7일 | 갤럭시 Z플립8 | 폴더블(플립) | 256GB 168만 3,000원 | 삼성닷컴·통신 3사 | [플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/) |
+| 2026년 7월 3일 | 갤럭시 와이드9 / 점프5 | 통신사 전용 | 46만 9,700원 / 54만 5,600원 | SKT / KT | [와이드 세대별](https://note.allthatphone.com/galaxy-wide-price-spec/) |
+| 2026년 6월 19일 | 갤럭시 A37 5G | 보급형 | 128GB 59만 8,400원 | 자급제·통신 3사 | [A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/) |
+| 2026년 5월 15일 | 갤럭시 버디5 | 통신사 전용 | 52만 8,000원 | LG유플러스 | [버디 세대별](https://note.allthatphone.com/galaxy-buddy-price-spec/) |
+| 2026년 3월 11일 | 갤럭시 S26·S26+·S26 울트라 | 플래그십 | 256GB 125만 4,000원·145만 2,000원·179만 7,400원 | 삼성닷컴·통신 3사 | [S26](https://note.allthatphone.com/galaxy-s26-price-spec/)·[S26+](https://note.allthatphone.com/galaxy-s26-plus-price-spec/)·[S26 울트라](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/) |
 | 2025년 12월 12일 | 갤럭시 Z 트라이폴드 | 두 번 접는 폴더블 | 512GB 359만 400원 | 삼성닷컴·지정 매장 20곳 | — |
-| 2025년 11월 7일 | 갤럭시 A17 LTE | 보급형(LTE) | 31만 9,000원 | 자급제·통신 3사 | [A시리즈 라인업](https://allthatphone.github.io/galaxy-a-series-price-spec/) |
+| 2025년 11월 7일 | 갤럭시 A17 LTE | 보급형(LTE) | 31만 9,000원 | 자급제·통신 3사 | [A시리즈 라인업](https://note.allthatphone.com/galaxy-a-series-price-spec/) |
 
 표의 출고가는 **출시 때 발표된 값**입니다. S26 시리즈 세 모델은 2026년 10월 1일 모두 14만 9,600원(울트라 1TB는 27만 6,100원) 올라 지금은 S26 256GB 140만 3,600원, S26+ 256GB 160만 1,600원, S26 울트라 256GB 194만 7,000원입니다. 트라이폴드는 삼성닷컴과 지정 매장에서만 파는 512GB 단일 모델로 나왔고, 이번에 현재 판매 상태는 확인하지 못해 출시 정보만 적었습니다.
 
@@ -106,7 +106,7 @@ sources:
 | 2026년 8월 폴드8·플립8 출시 | 플립7 256GB 공식 인하 없음 | 148만 5,000원 그대로 |
 | 2026년 10월 1일 | S26 시리즈 출고가 인상 | 256GB 기준 모두 14만 9,600원 올라감 |
 
-'신형이 나오면 구형이 싸진다'는 말은 출고가 기준으로는 2026년에 맞지 않았습니다. 구형을 실제로 싸게 사는 경로는 출고가가 아니라 통신사 공시지원금·선택약정과 재고 상황입니다. 두 방식 비교는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 직전 세대 구매 판단은 [갤럭시 S25 가격](https://allthatphone.github.io/galaxy-s25-price-spec/) 글에 정리했습니다.
+'신형이 나오면 구형이 싸진다'는 말은 출고가 기준으로는 2026년에 맞지 않았습니다. 구형을 실제로 싸게 사는 경로는 출고가가 아니라 통신사 공시지원금·선택약정과 재고 상황입니다. 두 방식 비교는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 직전 세대 구매 판단은 [갤럭시 S25 가격](https://note.allthatphone.com/galaxy-s25-price-spec/) 글에 정리했습니다.
 
 ## 신형 사전판매 일정 — 언팩부터 수령까지
 
@@ -116,7 +116,7 @@ sources:
 | 사전판매 | 2월 27일~3월 5일 | 7월 28일~8월 3일 | 삼성닷컴·통신 3사 온라인몰 |
 | 정식 출시 | 3월 11일 | 8월 7일 | 개통 시작일 |
 
-언팩 당일 뉴스룸 보도자료에 국내 사전판매 기간과 출고가가 함께 공지됩니다. 사전판매에는 저장 용량 업그레이드 같은 기간 한정 혜택이 붙는 경우가 많지만, 출고가 자체는 사전판매와 출시 후가 같습니다. 아이폰과 사전판매 방식 차이는 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)에 비교표가 있습니다.
+언팩 당일 뉴스룸 보도자료에 국내 사전판매 기간과 출고가가 함께 공지됩니다. 사전판매에는 저장 용량 업그레이드 같은 기간 한정 혜택이 붙는 경우가 많지만, 출고가 자체는 사전판매와 출시 후가 같습니다. 아이폰과 사전판매 방식 차이는 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)에 비교표가 있습니다.
 
 ## 조건별 결론 — 지금 어떤 삼성 신형을 볼까
 
@@ -127,10 +127,10 @@ sources:
 | 접는 폰 신형 | 폴드8·폴드8 울트라·플립8(8월) — 다음 폴더블은 공식 일정 없음 |
 | 60만원 안쪽 신형 | 갤럭시 A37(6월) 또는 통신사 전용 와이드9·버디5·점프5 |
 | S27을 기다릴지 고민 | 지금 폰이 버티면 언팩 공지(뉴스룸)를 보고 판단, 급하면 S26 + 지원금 비교 |
-| 부모님·학생용 최신 저가폰 | [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 참고 |
+| 부모님·학생용 최신 저가폰 | [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 참고 |
 
-신형은 출고가가 같아도 통신사·가입 유형에 따라 실제로 내는 돈이 달라집니다. 개통 전 준비물과 순서는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+신형은 출고가가 같아도 통신사·가입 유형에 따라 실제로 내는 돈이 달라집니다. 개통 전 준비물과 순서는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 있습니다.
 
 ## 삼성 신형을 성지에서 살 때
 
-신형은 출시 직후 성지 시세가 자주 바뀌므로, 견적을 받은 날짜와 요금제 유지 조건을 함께 적어 두고 비교해야 합니다. 성지가 무엇이고 방문 전에 무엇을 확인하는지는 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에, 김해·부산처럼 원정 구매를 고민한다면 [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/)에 정리했습니다.
+신형은 출시 직후 성지 시세가 자주 바뀌므로, 견적을 받은 날짜와 요금제 유지 조건을 함께 적어 두고 비교해야 합니다. 성지가 무엇이고 방문 전에 무엇을 확인하는지는 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/)에, 김해·부산처럼 원정 구매를 고민한다면 [김해 휴대폰 성지 고르는 법](https://note.allthatphone.com/gimhae-phone-seongji-guide/)에 정리했습니다.

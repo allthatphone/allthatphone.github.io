@@ -49,7 +49,7 @@ sources:
 
 **한 줄 결론:** 통신사를 바꾸면 **받는 것 4가지**(번호이동 지원금·선택약정 새 약정·새 결합할인·VIP 요금제 등급)와 **잃는 것 4가지**(가족결합·장기고객 쿠폰·가입기간 등급·약정 위약금)가 동시에 생깁니다. 2026년 하반기에는 SKT·KT의 대표 가족결합이 신규 가입이나 회선 추가를 막아서, **'옮기면 다시 못 들어가는 할인'**이 있는지가 가장 먼저 볼 항목이 됐습니다.
 
-이 글은 '통신사를 옮기면 무엇이 생기고 무엇이 사라지는지'만 다룹니다. 번호이동과 기기변경의 기본 차이는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/), 옮기는 절차는 [통신사 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)과 [KT 번호이동 방법](https://allthatphone.github.io/kt-mnp-guide/), 위약금 금액은 [번호이동 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/)에 있습니다.
+이 글은 '통신사를 옮기면 무엇이 생기고 무엇이 사라지는지'만 다룹니다. 번호이동과 기기변경의 기본 차이는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/), 옮기는 절차는 [통신사 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)과 [KT 번호이동 방법](https://note.allthatphone.com/kt-mnp-guide/), 위약금 금액은 [번호이동 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/)에 있습니다.
 
 ## 통신사 변경 혜택 한눈에 — 받는 것과 잃는 것
 
@@ -76,11 +76,11 @@ sources:
 | 매장 추가지원금의 조건 | 요금제 유지 기간·부가서비스 조건이 계약서에 적혀 있어야 함 |
 | 지원금 대신 선택약정을 고를 때의 금액 | 지원금이 '월 요금 × 6'보다 작으면 선택약정이 유리 |
 
-지원금과 선택약정 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)의 기준선으로 고르면 됩니다.
+지원금과 선택약정 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)의 기준선으로 고르면 됩니다.
 
 ## 받는 것 2·3·4 — 새 약정, 새 결합, 바로 받는 등급
 
-- **선택약정 새 약정:** 기존 통신사 약정이 이미 끝났다면 옮기면서 25% 할인을 다시 시작합니다. 약정이 남았다면 기존 쪽 할인반환금이 생기므로 '잃는 것 ④'와 같이 봐야 합니다. 신청 방법은 [선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/)에 있습니다.
+- **선택약정 새 약정:** 기존 통신사 약정이 이미 끝났다면 옮기면서 25% 할인을 다시 시작합니다. 약정이 남았다면 기존 쪽 할인반환금이 생기므로 '잃는 것 ④'와 같이 봐야 합니다. 신청 방법은 [선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/)에 있습니다.
 - **새 결합할인:** 가족이 이미 옮겨 갈 통신사를 쓰고 있다면 그쪽 결합에 들어가는 것이 가장 큰 혜택일 수 있습니다. 다만 2026년 하반기 결합 상품이 바뀌어(아래 표), 들어갈 수 있는 결합이 무엇인지 먼저 확인해야 합니다.
 - **VIP 요금제 등급:** SK텔레콤은 베스트·5GX·다이렉트 플랜·0 청년 요금제 같은 VIP 대상 요금제에 가입하면 **가입 다음 달 1일 또는 16일에 자동으로 VIP**가 됩니다. 3G·LTE 요금제는 월정액 7만 5,900원 이상이 조건입니다. 고가 요금제를 쓸 예정이면 '가입기간 리셋으로 등급이 떨어지는 손해'가 거의 없습니다.
 
@@ -146,7 +146,7 @@ SKT로 새로 옮겨 오면 그해에는 SILVER로 시작하고, 가입한 달�
 | VIP 대상 고가 요금제를 쓸 예정 | 멤버십 등급 손해는 작음 — 결합·위약금만 계산 |
 | 가입 10년 이상, 저가 요금제 | 장기 쿠폰·기념일 데이터·등급 손해가 커서 지원금 차이가 커야 이득 |
 
-자급제폰을 사서 요금제만 옮기는 방법도 있습니다. 이때는 받는 것 ①이 없고 ②(선택약정)만 남으므로 [자급제폰 vs 통신사폰](https://allthatphone.github.io/unlocked-vs-carrier/) 비교를 같이 보세요. 지금 시세 기준으로 어떤 모델이 얼마에 나오는지는 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)과 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)·[아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) 글에 출고가를 정리해 두었습니다.
+자급제폰을 사서 요금제만 옮기는 방법도 있습니다. 이때는 받는 것 ①이 없고 ②(선택약정)만 남으므로 [자급제폰 vs 통신사폰](https://note.allthatphone.com/unlocked-vs-carrier/) 비교를 같이 보세요. 지금 시세 기준으로 어떤 모델이 얼마에 나오는지는 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)과 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)·[아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) 글에 출고가를 정리해 두었습니다.
 
 ## 올댓폰에서 번호이동 견적을 받을 때
 

@@ -87,7 +87,7 @@ sources:
 | 512GB (12GB) | 253만 7,700원 | 263만 2,300원 | +9만 4,600원 (2026-04-01) |
 | 1TB (16GB) | 293만 3,700원 | 312만 7,300원 | +19만 3,600원 (2026-04-01) |
 
-4월 인상은 메모리 원가가 오르면서 512GB 이상 모델에만 적용됐습니다. 같은 날 플립7 512GB도 올랐고(자세한 내용은 [갤럭시 Z플립7 가격](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) 글), 10월 1일 2차 인상은 S26 시리즈만 대상이라 폴드7은 4월 가격이 지금까지 유지됩니다. 전작 폴드6 256GB(222만 9,700원)와 비교하면 폴드7 256GB는 출시 때 14만 9,600원 비싸게 나왔습니다.
+4월 인상은 메모리 원가가 오르면서 512GB 이상 모델에만 적용됐습니다. 같은 날 플립7 512GB도 올랐고(자세한 내용은 [갤럭시 Z플립7 가격](https://note.allthatphone.com/galaxy-z-flip7-price-spec/) 글), 10월 1일 2차 인상은 S26 시리즈만 대상이라 폴드7은 4월 가격이 지금까지 유지됩니다. 전작 폴드6 256GB(222만 9,700원)와 비교하면 폴드7 256GB는 출시 때 14만 9,600원 비싸게 나왔습니다.
 
 ## 용량 차이가 벌어졌다 — 256GB vs 512GB vs 1TB
 
@@ -97,7 +97,7 @@ sources:
 | 512GB → 1TB | 39만 6,000원 | 49만 5,000원 | 9만 9,000원 |
 | 256GB → 1TB | 55만 4,400원 | 74만 8,000원 | 19만 3,600원 |
 
-256GB만 가격이 묶여 있어서, 지금 폴드7에서 가장 손해가 적은 선택은 256GB입니다. 512GB는 사진·영상을 폰에 오래 쌓아 두는 경우에만, 1TB는 메모리 16GB가 필요한 업무용일 때만 의미가 있습니다. 사용 패턴별 기준은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 따로 정리했습니다.
+256GB만 가격이 묶여 있어서, 지금 폴드7에서 가장 손해가 적은 선택은 256GB입니다. 512GB는 사진·영상을 폰에 오래 쌓아 두는 경우에만, 1TB는 메모리 16GB가 필요한 업무용일 때만 의미가 있습니다. 사용 패턴별 기준은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 따로 정리했습니다.
 
 ## 폴드7 vs 폴드8 울트라 — 19만 8,000원 차이로 달라지는 것
 
@@ -114,7 +114,7 @@ sources:
 | 유선 충전 | 25W | 최대 45W |
 | 두께 (접음/펼침) · 무게 | 8.9mm / 4.2mm · 215g | 8.9mm / 4.1mm · 215g |
 
-두 모델은 크기·무게·화면 크기가 사실상 같습니다. 차이는 **칩 한 세대, 배터리 600mAh, 충전 속도, 초광각 카메라**로 모입니다. 하루 사용 중 충전이 한 번 더 필요한 편이었다면 19만 8,000원을 더 내고 울트라로 가는 쪽이, 배터리 불만이 없었다면 폴드7 256GB가 합리적입니다. 1TB는 차이가 32만 4,500원으로 커지니 고용량이 필요하면 차라리 울트라 512GB(283만 300원)와 폴드7 1TB(312만 7,300원)를 나란히 놓고 보세요. 울트라 쪽 상세는 [갤럭시 Z폴드8 울트라 가격](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/)에 있습니다.
+두 모델은 크기·무게·화면 크기가 사실상 같습니다. 차이는 **칩 한 세대, 배터리 600mAh, 충전 속도, 초광각 카메라**로 모입니다. 하루 사용 중 충전이 한 번 더 필요한 편이었다면 19만 8,000원을 더 내고 울트라로 가는 쪽이, 배터리 불만이 없었다면 폴드7 256GB가 합리적입니다. 1TB는 차이가 32만 4,500원으로 커지니 고용량이 필요하면 차라리 울트라 512GB(283만 300원)와 폴드7 1TB(312만 7,300원)를 나란히 놓고 보세요. 울트라 쪽 상세는 [갤럭시 Z폴드8 울트라 가격](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/)에 있습니다.
 
 ## 폴드7 vs 폴드8 — 전작이 신작보다 비싼 경우
 
@@ -124,7 +124,7 @@ sources:
 | 512GB | 263만 2,300원 | 253만 1,100원 | 폴드8이 10만 1,200원 쌈 |
 | 1TB | 312만 7,300원 | 315만 2,600원 | 폴드7이 2만 5,300원 쌈 |
 
-이름만 보면 폴드8이 후속작 같지만, 폴드8은 펼치면 4:3 비율 7.6형 화면이 되는 '여권형' 새 계열이고 망원 카메라가 없습니다(5,000만 광각 + 5,000만 초광각). 대신 201g으로 폴드7보다 14g 가볍고 배터리는 4,800mAh로 400mAh 큽니다. 정리하면 **세로로 긴 8형 화면과 3배 망원이 필요하면 폴드7, 가볍고 넓적한 화면이 좋으면 폴드8**입니다. 폴드8 스펙은 [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) 글에서 확인하세요.
+이름만 보면 폴드8이 후속작 같지만, 폴드8은 펼치면 4:3 비율 7.6형 화면이 되는 '여권형' 새 계열이고 망원 카메라가 없습니다(5,000만 광각 + 5,000만 초광각). 대신 201g으로 폴드7보다 14g 가볍고 배터리는 4,800mAh로 400mAh 큽니다. 정리하면 **세로로 긴 8형 화면과 3배 망원이 필요하면 폴드7, 가볍고 넓적한 화면이 좋으면 폴드8**입니다. 폴드8 스펙은 [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) 글에서 확인하세요.
 
 ## 할부로 사면 매달 얼마 — 연 5.9% 원리금 균등 기준
 
@@ -134,7 +134,7 @@ sources:
 | 512GB | 약 11만 6,547원 | 약 16만 4,818원 | 약 7만 9,960원 | 약 24만 6,276원 |
 | 1TB | 약 13만 8,463원 | 약 19만 5,811원 | 약 9만 4,997원 | 약 29만 2,588원 |
 
-출고가 전액을 할부원금으로 잡고 이 사이트 다른 가격 글과 같은 연 5.9%로 계산한 값입니다. 300만원 안팎 기기라 36개월로 나누면 이자만 20만원을 넘깁니다. 공시지원금을 받을지 선택약정 25%를 받을지에 따라 원금과 월 요금이 함께 바뀌니 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)으로 먼저 따져 보세요.
+출고가 전액을 할부원금으로 잡고 이 사이트 다른 가격 글과 같은 연 5.9%로 계산한 값입니다. 300만원 안팎 기기라 36개월로 나누면 이자만 20만원을 넘깁니다. 공시지원금을 받을지 선택약정 25%를 받을지에 따라 원금과 월 요금이 함께 바뀌니 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)으로 먼저 따져 보세요.
 
 ## 이런 분께 폴드7이 맞습니다
 
@@ -146,21 +146,21 @@ sources:
 | S펜으로 필기 | 갤럭시 S26 울트라 | 폴드7·폴드8 울트라 모두 S펜 미지원 |
 | 1TB가 꼭 필요 | 폴드7 1TB vs 폴드8 1TB | 1TB만 폴드7이 2만 5,300원 쌈 |
 
-S펜 모델 가격은 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/)에, 2026년 삼성 신형 전체 순서는 [삼성 핸드폰 신형 정리](https://allthatphone.github.io/samsung-latest-phones/)에 있습니다.
+S펜 모델 가격은 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/)에, 2026년 삼성 신형 전체 순서는 [삼성 핸드폰 신형 정리](https://note.allthatphone.com/samsung-latest-phones/)에 있습니다.
 
 ## 11월에 폴드7 살 때 확인할 것
 
 - **용량 확인:** 견적서의 출고가가 256GB 237만 9,300원인지, 4월 이전 값(512GB 253만 7,700원)을 그대로 쓴 안내인지 확인하세요.
 - **색상 재고:** 1TB는 블루 섀도우·제트 블랙 두 가지뿐이고, 민트는 삼성닷컴·삼성 강남 전용 자급제였습니다. 출시 1년이 지나 색상·용량별 재고는 판매처마다 다릅니다.
-- **자급제 vs 통신사:** 자급제로 사면 선택약정 25%를 받을 수 있습니다. 삼성닷컴·온라인몰 비교는 [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/)을 참고하세요.
+- **자급제 vs 통신사:** 자급제로 사면 선택약정 25%를 받을 수 있습니다. 삼성닷컴·온라인몰 비교는 [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/)을 참고하세요.
 - **사전판매 혜택은 끝났습니다:** 출시 때 256GB→512GB 무상 업그레이드는 2025년 7월 사전 구매 혜택이었습니다. 지금은 용량별 출고가 그대로 비교해야 합니다.
 
 ## 폴드7 고를 때 함께 보면 좋은 글
 
 | 궁금한 것 | 글 |
 |---|---|
-| 신작과 용량별로 나란히 비교 | [폴드8 vs 폴드7 가격·스펙 비교](https://allthatphone.github.io/galaxy-z-fold8-vs-galaxy-z-fold7/) |
-| 신작 폴드8 출고가 | [갤럭시Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/) · [폴드8 울트라 가격](https://allthatphone.github.io/galaxy-z-fold8-ultra-price-spec/) |
-| 같은 세대 플립 가격 | [갤럭시Z플립7 가격](https://allthatphone.github.io/galaxy-z-flip7-price-spec/) |
-| 지원금과 선택약정 중 무엇이 나은지 | [갤럭시 공시지원금으로 싸게 사는 방법](https://allthatphone.github.io/galaxy-buy-cheap-guide/) |
-| 할부 이자 계산 | [휴대폰 할부](https://allthatphone.github.io/phone-installment-guide/) |
+| 신작과 용량별로 나란히 비교 | [폴드8 vs 폴드7 가격·스펙 비교](https://note.allthatphone.com/galaxy-z-fold8-vs-galaxy-z-fold7/) |
+| 신작 폴드8 출고가 | [갤럭시Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/) · [폴드8 울트라 가격](https://note.allthatphone.com/galaxy-z-fold8-ultra-price-spec/) |
+| 같은 세대 플립 가격 | [갤럭시Z플립7 가격](https://note.allthatphone.com/galaxy-z-flip7-price-spec/) |
+| 지원금과 선택약정 중 무엇이 나은지 | [갤럭시 공시지원금으로 싸게 사는 방법](https://note.allthatphone.com/galaxy-buy-cheap-guide/) |
+| 할부 이자 계산 | [휴대폰 할부](https://note.allthatphone.com/phone-installment-guide/) |

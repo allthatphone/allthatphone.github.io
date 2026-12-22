@@ -95,7 +95,7 @@ sources:
 | 12월 기준 남은 보안 업데이트(발표대로라면) | 약 4.9년 | 약 5.5년 | A37이 약 7개월 더 |
 | 판매처 | 삼성닷컴·삼성스토어·통신 3사·오픈마켓 | 삼성닷컴·삼성스토어·통신 3사 | — |
 
-같은 128GB끼리 비교할 수 있다는 점이 앞서 쓴 [갤럭시 A37 vs S26 FE](https://allthatphone.github.io/galaxy-a37-vs-galaxy-s26-fe/) 비교와 다릅니다. 그래서 이 비교는 '용량값'이 섞이지 않고, 순수하게 **기능 차이에 27만 9,400원을 낼지**의 문제입니다. 두 모델 단독 정보는 [갤럭시A17 가격·출고가·스펙](https://allthatphone.github.io/galaxy-a17-price-spec/)과 [갤럭시A37 가격·출고가·스펙](https://allthatphone.github.io/galaxy-a37-price-spec/)에 있습니다.
+같은 128GB끼리 비교할 수 있다는 점이 앞서 쓴 [갤럭시 A37 vs S26 FE](https://note.allthatphone.com/galaxy-a37-vs-galaxy-s26-fe/) 비교와 다릅니다. 그래서 이 비교는 '용량값'이 섞이지 않고, 순수하게 **기능 차이에 27만 9,400원을 낼지**의 문제입니다. 두 모델 단독 정보는 [갤럭시A17 가격·출고가·스펙](https://note.allthatphone.com/galaxy-a17-price-spec/)과 [갤럭시A37 가격·출고가·스펙](https://note.allthatphone.com/galaxy-a37-price-spec/)에 있습니다.
 
 ## 같은 것 — A17로 내려가도 그대로인 부분
 
@@ -138,7 +138,7 @@ sources:
 | 갤럭시 A37 | 약 2만 6,494원 | 약 3만 7,468원 | 약 1만 8,177원 | 약 5만 5,986원 |
 | 차이 | 약 1만 2,370원 | 약 1만 7,494원 | 약 8,487원 | 약 2만 6,141원 |
 
-24개월이면 출고가 차이에 이자 차이가 붙어 A37 쪽이 약 29만 6,900원을 더 냅니다. 삼성닷컴 자급제로 사서 카드 24개월 무이자를 쓰면 이자 줄은 빠집니다. 할부 이자가 어떻게 붙는지, 중간에 갚으면 얼마가 줄어드는지는 [휴대폰 할부 이자 계산](https://allthatphone.github.io/phone-installment-guide/)에 정리했습니다.
+24개월이면 출고가 차이에 이자 차이가 붙어 A37 쪽이 약 29만 6,900원을 더 냅니다. 삼성닷컴 자급제로 사서 카드 24개월 무이자를 쓰면 이자 줄은 빠집니다. 할부 이자가 어떻게 붙는지, 중간에 갚으면 얼마가 줄어드는지는 [휴대폰 할부 이자 계산](https://note.allthatphone.com/phone-installment-guide/)에 정리했습니다.
 
 ## 사는 방법에 따라 순서가 뒤집힌다 — 자급제 vs 통신사 공동구매
 
@@ -158,7 +158,7 @@ sources:
 | 5만원 | 3만 1,750원 | 19만 500원 | 약 6.0개월 |
 | 7만원 | 1만 1,750원 | 7만 500원 | 약 16.2개월 |
 
-요금제를 원래 7만원대 이상 쓰는 사람이라면 A37 공동구매가 A17 자급제보다 싸게 끝날 수 있고, 3만~5만원대 요금이나 알뜰폰을 쓰는 사람이라면 요금제 유지 기간이 반년을 넘는 순간 A17 자급제가 유리해집니다. 실제 요금제 유지 기간과 부가 조건은 카페 원문에서 확인하세요. 구매 방식 자체의 장단점은 [자급제 vs 통신사 비교](https://allthatphone.github.io/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+요금제를 원래 7만원대 이상 쓰는 사람이라면 A37 공동구매가 A17 자급제보다 싸게 끝날 수 있고, 3만~5만원대 요금이나 알뜰폰을 쓰는 사람이라면 요금제 유지 기간이 반년을 넘는 순간 A17 자급제가 유리해집니다. 실제 요금제 유지 기간과 부가 조건은 카페 원문에서 확인하세요. 구매 방식 자체의 장단점은 [자급제 vs 통신사 비교](https://note.allthatphone.com/unlocked-vs-carrier/)와 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
 
 ### 성지에서 A17·A37 견적 받을 때 확인할 칸
 
@@ -169,7 +169,7 @@ sources:
 | 요금제·유지 기간 | 0원 조건의 요금제가 내 사용량보다 비싸지 않은지 | 위 상쇄 시점 표로 유지 기간 비용 계산 |
 | 부가서비스 | 가입·해지 시점 | 가입·해지 시점 |
 
-성지 견적은 같은 통신사·같은 가입 유형끼리 비교해야 의미가 있습니다. 입점 매장 시세는 올댓폰 카페 인증 시세표에서 같은 조건끼리 확인하고, 견적서 읽는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)을 참고하세요.
+성지 견적은 같은 통신사·같은 가입 유형끼리 비교해야 의미가 있습니다. 입점 매장 시세는 올댓폰 카페 인증 시세표에서 같은 조건끼리 확인하고, 견적서 읽는 법은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)을 참고하세요.
 
 ## 누구에게 어느 쪽이 맞나 — 조건별 결론
 
@@ -182,9 +182,9 @@ sources:
 | 주방·욕실·낚시·캠핑 등 물 가까이에서 자주 사용 | **A37** | IP68 vs IP54 |
 | 게임·SNS 스크롤을 오래 함 | **A37** | 120Hz·엑시노스 1480·6GB 메모리 |
 | 월 7만원 이상 요금제를 원래 쓰는 번호이동 고객 | **A37(공동구매)** | 할부원금이 A17 출고가보다 낮아질 수 있음 |
-| 망원 사진·고사양이 필요 | 둘 다 아님 | 망원 없음 → [갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/)부터 |
+| 망원 사진·고사양이 필요 | 둘 다 아님 | 망원 없음 → [갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/)부터 |
 
-용도별 다른 후보는 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/)·[키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/)·[공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글에 있고, 5G가 필요한데 A37 값이 부담이면 LG U+ 전용 [갤럭시 버디5](https://allthatphone.github.io/galaxy-buddy-price-spec/)(52만 8,000원)도 비교해 보세요. 삼성 보급형 전체는 [갤럭시A시리즈 가격](https://allthatphone.github.io/galaxy-a-series-price-spec/)에 한 표로 모았습니다.
+용도별 다른 후보는 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/)·[키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/)·[공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글에 있고, 5G가 필요한데 A37 값이 부담이면 LG U+ 전용 [갤럭시 버디5](https://note.allthatphone.com/galaxy-buddy-price-spec/)(52만 8,000원)도 비교해 보세요. 삼성 보급형 전체는 [갤럭시A시리즈 가격](https://note.allthatphone.com/galaxy-a-series-price-spec/)에 한 표로 모았습니다.
 
 ## 확인하지 못한 항목
 

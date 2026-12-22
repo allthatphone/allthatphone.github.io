@@ -75,7 +75,7 @@ sources:
 | 256GB | 129만원 | 145만원 | +16만원(약 12.4%) |
 | 512GB | — (두 곳 이상 확인 못함) | 175만원 | — |
 
-미국 가격도 799달러에서 899달러로 100달러 올랐습니다. 같은 날 애플은 아이폰16·아이폰17e·아이폰 에어 가격도 100달러씩 올렸지만, 지금 애플 공식 스토어 기준 국내가는 [아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) 256GB 115만원(11/10 확인), [아이폰 에어](https://allthatphone.github.io/iphone-air-price-spec/) 256GB 179만원(11/11 확인)입니다.
+미국 가격도 799달러에서 899달러로 100달러 올랐습니다. 같은 날 애플은 아이폰16·아이폰17e·아이폰 에어 가격도 100달러씩 올렸지만, 지금 애플 공식 스토어 기준 국내가는 [아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) 256GB 115만원(11/10 확인), [아이폰 에어](https://note.allthatphone.com/iphone-air-price-spec/) 256GB 179만원(11/11 확인)입니다.
 
 ## 아이폰17 256GB와 512GB, 30만원 차이를 어떻게 볼까
 
@@ -95,7 +95,7 @@ sources:
 | 아이폰17 512GB 175만원 vs 아이폰18 프로 256GB 199만원 | 24만원 | 용량만 필요하면 아이폰17 512GB, 카메라 망원이 아쉬우면 프로 256GB |
 | 아이폰17 145만원 vs 갤럭시 S26 140만 3,600원 | 4만 6,400원 | 가격으로는 갈리지 않음 — iOS·안드로이드 중 쓰던 쪽, 쓰는 기기(맥·워치 등) 기준으로 결정 |
 
-갤럭시 쪽 자세한 가격은 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/), 위 단계 아이폰은 [아이폰18 프로 가격 총정리](https://allthatphone.github.io/iphone-18-pro-price-spec/)에 정리했습니다.
+갤럭시 쪽 자세한 가격은 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/), 위 단계 아이폰은 [아이폰18 프로 가격 총정리](https://note.allthatphone.com/iphone-18-pro-price-spec/)에 정리했습니다.
 
 ## 아이폰17 스펙에서 알아둘 점
 

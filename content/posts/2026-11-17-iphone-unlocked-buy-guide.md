@@ -57,7 +57,7 @@ sources:
 
 **한 줄 결론:** 아이폰 자급제는 **"어디서 사든 같은 기기, 다른 것은 할부 이자·반품·보상판매"**입니다. 199만원짜리 아이폰18 프로를 무이자로 나누느냐, 연 5.9%로 나누느냐에 따라 24개월 동안 약 12만 4,600원이 갈립니다.
 
-자급제 아이폰은 통신사 요금제 가입 없이 기기만 사는 방식입니다. 통신사 구매와 어느 쪽이 싼지는 [자급제폰 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에서 계산법을 다뤘고, 이 글은 **자급제로 사기로 정한 뒤 "어디서, 어떻게" 사느냐**만 다룹니다.
+자급제 아이폰은 통신사 요금제 가입 없이 기기만 사는 방식입니다. 통신사 구매와 어느 쪽이 싼지는 [자급제폰 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에서 계산법을 다뤘고, 이 글은 **자급제로 사기로 정한 뒤 "어디서, 어떻게" 사느냐**만 다룹니다.
 
 ## 아이폰 자급제 구매처 3곳 — 무엇이 다른가
 
@@ -77,15 +77,15 @@ sources:
 
 | 모델 | 애플 공식가(시작 용량) | 무이자 18~24개월 조건(120만원 이상) 해당 | 글 |
 |---|---|---|---|
-| 아이폰17e | 256GB 115만원 | 해당 안 됨(6~12개월만) | [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/) |
-| 아이폰16 | 128GB 129만원 | 해당 | [아이폰16 가격](https://allthatphone.github.io/iphone-16-price-spec/) |
-| 아이폰17 | 256GB 145만원 | 해당 | [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) |
-| 아이폰 에어 | 256GB 179만원 | 해당 | [아이폰 에어 가격](https://allthatphone.github.io/iphone-air-price-spec/) |
-| 아이폰18 프로 | 256GB 199만원 | 해당 | [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/) |
-| 아이폰18 프로맥스 | 256GB 219만원 | 해당 | [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/) |
-| 아이폰 듀오 | 256GB 329만원 | 해당 | [아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/) |
+| 아이폰17e | 256GB 115만원 | 해당 안 됨(6~12개월만) | [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/) |
+| 아이폰16 | 128GB 129만원 | 해당 | [아이폰16 가격](https://note.allthatphone.com/iphone-16-price-spec/) |
+| 아이폰17 | 256GB 145만원 | 해당 | [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) |
+| 아이폰 에어 | 256GB 179만원 | 해당 | [아이폰 에어 가격](https://note.allthatphone.com/iphone-air-price-spec/) |
+| 아이폰18 프로 | 256GB 199만원 | 해당 | [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/) |
+| 아이폰18 프로맥스 | 256GB 219만원 | 해당 | [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/) |
+| 아이폰 듀오 | 256GB 329만원 | 해당 | [아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/) |
 
-가격은 각 모델 글에서 애플 공식 스토어·언론 2곳 이상으로 확인한 값입니다. 아이폰17 프로·프로맥스와 아이폰15는 애플 공식 판매가 끝나 **리셀러·오픈마켓 재고로만** 자급제를 살 수 있습니다([아이폰17 프로 가격](https://allthatphone.github.io/iphone-17-pro-price-spec/)·[아이폰15 가격](https://allthatphone.github.io/iphone-15-price-spec/)).
+가격은 각 모델 글에서 애플 공식 스토어·언론 2곳 이상으로 확인한 값입니다. 아이폰17 프로·프로맥스와 아이폰15는 애플 공식 판매가 끝나 **리셀러·오픈마켓 재고로만** 자급제를 살 수 있습니다([아이폰17 프로 가격](https://note.allthatphone.com/iphone-17-pro-price-spec/)·[아이폰15 가격](https://note.allthatphone.com/iphone-15-price-spec/)).
 
 '120만원 이상' 열은 2026년 1~3월 애플 무이자 프로모션 조건(6~12개월 40만원 이상, 18~24개월 120만원 이상 — 아시아경제·한국경제 일치)을 적용한 것입니다. 지금 진행 중인 할부 개월 수·카드사는 결제 화면의 할부 안내가 기준입니다.
 
@@ -112,7 +112,7 @@ sources:
 | 3 | 결제(한국 발급 신용·체크카드, 할부는 제휴 신용카드만) | 결제 후에는 결제 수단 변경 불가 — 취소 후 재주문 |
 | 4 | 주문 상태 확인('주문 처리 중'까지 배송지·각인 수정 가능) | '출고 준비 중'부터는 취소·변경 불가 |
 | 5 | 수령(대부분 서명 필요) 또는 매장 픽업(사진 신분증 + 결제 카드나 주문번호) | 제3자 픽업은 미리 이름·이메일 지정 |
-| 6 | 유심 옮기기 또는 eSIM 받기 → 개통 | 경로별 방법은 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/) |
+| 6 | 유심 옮기기 또는 eSIM 받기 → 개통 | 경로별 방법은 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/) |
 | 7 | (보상판매 했다면) 새 기기 받은 날부터 14일 안에 쓰던 기기 발송 | 데이터 삭제·'나의 찾기' 끄기 전에 보내면 검수 지연 |
 
 반품을 생각한다면 4번 단계 이후 '받은 날부터 14일'을 달력에 표시해 두세요. 반품 신청 후 14일 안에 애플 반품센터에 도착해야 하고, 상자·구성품이 모두 있어야 합니다.
@@ -127,6 +127,6 @@ sources:
 | 체크카드만 있음 | 할부 불가 — 일시불이거나 통신사 구매(단말 할부)를 비교 |
 | 쓰던 아이폰을 팔 계획 | 애플 공식 Trade In 견적과 중고 판매가 비교 |
 | 단종 모델(아이폰17 프로·15)을 원함 | 애플 공식은 없음 — 리셀러·오픈마켓 재고, 통신사 재고 |
-| 지원금이 큰 번호이동을 할 수 있음 | 통신사 구매가 더 쌀 수 있음 — [자급제 vs 통신사 계산](https://allthatphone.github.io/unlocked-vs-carrier/) |
+| 지원금이 큰 번호이동을 할 수 있음 | 통신사 구매가 더 쌀 수 있음 — [자급제 vs 통신사 계산](https://note.allthatphone.com/unlocked-vs-carrier/) |
 
-자급제로 사서 통신사에 유심만 옮기면 **선택약정 25%** 요금할인을 받을 수 있습니다(지원금 받은 이력 없는 새 단말). 반대로 통신사 매장에서 사면 단통법 폐지 뒤 추가지원금이 붙는 경우가 있어, 같은 아이폰이라도 가입 방식에 따라 실제 가격이 달라집니다. 새 아이폰을 출시 첫날 받고 싶다면 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)의 일정표를 같이 보세요.
+자급제로 사서 통신사에 유심만 옮기면 **선택약정 25%** 요금할인을 받을 수 있습니다(지원금 받은 이력 없는 새 단말). 반대로 통신사 매장에서 사면 단통법 폐지 뒤 추가지원금이 붙는 경우가 있어, 같은 아이폰이라도 가입 방식에 따라 실제 가격이 달라집니다. 새 아이폰을 출시 첫날 받고 싶다면 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)의 일정표를 같이 보세요.

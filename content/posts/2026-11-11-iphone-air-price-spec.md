@@ -112,7 +112,7 @@ sources:
 
 - **에어 512GB(209만원) > 18 프로 256GB(199만원)**: 10만원 차이로 프로 라인업에 들어갈 수 있습니다.
 - **에어 1TB(269만원) > 18 프로 1TB(259만원)**: 1TB가 꼭 필요하면 아이폰18 프로가 10만원 싸고 카메라·발열 관리도 위입니다.
-- 근거: [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/)(애플 공식가), [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)(2026년 9월 출고가 보도).
+- 근거: [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/)(애플 공식가), [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)(2026년 9월 출고가 보도).
 
 ## 아이폰 에어 vs 아이폰17 — 34만원 더 내고 얻는 것과 잃는 것
 
@@ -127,7 +127,7 @@ sources:
 | 유선 충전 | 30분에 50%(20W 이상) | 20분에 50%(40W 이상) | 급속 충전이 잦은 사람(17 유리) |
 | 유심 | eSIM 전용 | 국내판 nano 유심 + eSIM | 유심을 자주 옮겨 끼우는 사람(17 유리) |
 
-정리하면 34만원으로 사는 것은 **얇기·가벼움, 조금 더 큰 화면, 프로급 칩**이고, 대신 **초광각 카메라·3시간 배터리·유심 슬롯**을 내줍니다. 디자인과 휴대성이 최우선이 아니라면 아이폰17이 가격 대비 손해가 적습니다. 더 싼 선택지는 [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/)(256GB 115만원) 글에 있습니다.
+정리하면 34만원으로 사는 것은 **얇기·가벼움, 조금 더 큰 화면, 프로급 칩**이고, 대신 **초광각 카메라·3시간 배터리·유심 슬롯**을 내줍니다. 디자인과 휴대성이 최우선이 아니라면 아이폰17이 가격 대비 손해가 적습니다. 더 싼 선택지는 [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/)(256GB 115만원) 글에 있습니다.
 
 ## 아이폰 에어 eSIM 전용 — 사기 전에 확인할 3가지
 
@@ -139,7 +139,7 @@ sources:
 | 2. 듀얼 eSIM 쓰기 | 업무용·개인용 두 회선을 eSIM 2개로 동시에 활성화 가능(최대 8개 이상 저장) | 설정 > 셀룰러에서 회선 추가 |
 | 3. 해외 여행·출장 | 현지 유심 대신 현지 eSIM 상품을 써야 함 | 출국 전에 eSIM 상품 구매 |
 
-자급제 아이폰 에어를 직접 개통하는 순서는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)의 eSIM 단계표를 따르면 됩니다.
+자급제 아이폰 에어를 직접 개통하는 순서는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)의 eSIM 단계표를 따르면 됩니다.
 
 ## 아이폰 에어 256GB vs 512GB vs 1TB, 어떤 걸 사야 하나
 
@@ -150,7 +150,7 @@ sources:
 | 4K 영상 촬영을 일처럼 함 | 1TB 대신 아이폰18 프로 1TB 검토 | 18 프로 1TB가 10만원 싸고 카메라가 위 |
 | 아이클라우드 유료 요금제를 이미 씀 | 256GB | 원본을 클라우드에 두면 폰 용량 부담이 작음 |
 
-지금 쓰는 용량을 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 단계별로 있습니다.
+지금 쓰는 용량을 직접 계산하는 방법은 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 단계별로 있습니다.
 
 ## 180만원 안팎, 갤럭시와 비교하면
 
@@ -160,13 +160,13 @@ sources:
 | **아이폰 에어 (256GB)** | **179만원** | — | 가장 얇은 폰이 우선일 때 |
 | 갤럭시 S26 울트라 (256GB) | 194만 7,000원 | +15만 7,000원 | 카메라·S펜이 우선일 때 |
 
-갤럭시 가격 근거는 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)과 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/) 글(10월 인상 후 출고가)에 있습니다.
+갤럭시 가격 근거는 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)과 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/) 글(10월 인상 후 출고가)에 있습니다.
 
 ## 아이폰 에어 실제 구매가 보는 법
 
 - **자급제(애플 공식)**: 256GB 179만원. 출고가를 그대로 내지만 요금제 조건이 없습니다.
-- **통신사 구매**: 출고가에서 공시지원금(또는 선택약정 25% 요금 할인)과 유통점 추가지원금을 뺀 값이 할부원금입니다. 같은 요금제·같은 유지 기간으로 맞춰 비교해야 정확합니다. 계산 방법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
-- **할부 이자**: 통신사 24·36개월 할부에는 이자가 붙습니다. 179만원 기준 이자 계산은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)의 할부이자 표를 참고하세요.
+- **통신사 구매**: 출고가에서 공시지원금(또는 선택약정 25% 요금 할인)과 유통점 추가지원금을 뺀 값이 할부원금입니다. 같은 요금제·같은 유지 기간으로 맞춰 비교해야 정확합니다. 계산 방법은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
+- **할부 이자**: 통신사 24·36개월 할부에는 이자가 붙습니다. 179만원 기준 이자 계산은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)의 할부이자 표를 참고하세요.
 
 ## 조건별 결론 — 아이폰 에어가 맞는 사람
 

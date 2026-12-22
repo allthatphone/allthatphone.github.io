@@ -88,7 +88,7 @@ sources:
 | 512GB | 165만 6,600원 | 220만원 | 54만 3,400원 |
 | 1TB | 없음 | 282만 1,500원 (메모리 16GB) | — |
 
-10월 1일 인상 전 출시가는 S26 256GB 125만 4,000원, 울트라 256GB 179만 7,400원이었습니다. 두 모델이 같은 금액(14만 9,600원)만큼 올라 모델 간 차이는 그대로지만, 울트라 1TB만은 27만 6,100원이 올라 512GB→1TB 차액이 49만 5,000원에서 62만 1,500원으로 벌어졌습니다. 모델별 인상 전후 상세는 [갤럭시 S26 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-price-spec/)과 [갤럭시 S26 울트라 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/)에 정리했습니다.
+10월 1일 인상 전 출시가는 S26 256GB 125만 4,000원, 울트라 256GB 179만 7,400원이었습니다. 두 모델이 같은 금액(14만 9,600원)만큼 올라 모델 간 차이는 그대로지만, 울트라 1TB만은 27만 6,100원이 올라 512GB→1TB 차액이 49만 5,000원에서 62만 1,500원으로 벌어졌습니다. 모델별 인상 전후 상세는 [갤럭시 S26 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-price-spec/)과 [갤럭시 S26 울트라 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/)에 정리했습니다.
 
 ## 예산이 겹치는 구간: S26 512GB vs 울트라 256GB
 
@@ -102,7 +102,7 @@ sources:
 | 울트라 256GB | 194만 7,000원 | +54만 3,400원 |
 | 울트라 512GB | 220만원 | +79만 6,400원 |
 
-S26 512GB에서 울트라 256GB까지는 29만 400원입니다. 저장 공간이 부족해서 고민이라면 이 29만원으로 카메라를 사는 것보다 용량을 사는 편이 체감이 큽니다. 256GB로 몇 년을 쓸 수 있는지는 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에서 먼저 확인해 보세요.
+S26 512GB에서 울트라 256GB까지는 29만 400원입니다. 저장 공간이 부족해서 고민이라면 이 29만원으로 카메라를 사는 것보다 용량을 사는 편이 체감이 큽니다. 256GB로 몇 년을 쓸 수 있는지는 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에서 먼저 확인해 보세요.
 
 ## 할부 월액으로 보면: 한 달 약 2만 4천원
 
@@ -116,7 +116,7 @@ S26 512GB에서 울트라 256GB까지는 29만 400원입니다. 저장 공간이
 | 울트라 512GB | 약 9만 7,400원 | 약 13만 7,800원 |
 | 울트라 1TB | 약 12만 4,900원 | 약 17만 6,700원 |
 
-256GB끼리는 월 약 2만 4,100원, 2년이면 이자 차이까지 약 57만 7천원이 벌어집니다. 선택약정 25%는 기기값이 아니라 요금에서 빠지는 할인이라 두 모델이 똑같이 받습니다. 그래서 격차를 실제로 줄이는 건 **공시지원금이 모델별로 얼마나 다른지**입니다. 계산 방식은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 정리했습니다.
+256GB끼리는 월 약 2만 4,100원, 2년이면 이자 차이까지 약 57만 7천원이 벌어집니다. 선택약정 25%는 기기값이 아니라 요금에서 빠지는 할인이라 두 모델이 똑같이 받습니다. 그래서 격차를 실제로 줄이는 건 **공시지원금이 모델별로 얼마나 다른지**입니다. 계산 방식은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 정리했습니다.
 
 ## 54만원으로 무엇이 달라지나 — 항목별 비교
 
@@ -150,14 +150,14 @@ S26 512GB에서 울트라 256GB까지는 29만 400원입니다. 저장 공간이
 | 아이 행사·공연·여행에서 멀리 있는 대상을 자주 찍음 | 울트라 — 5배 망원 |
 | 회의 메모·서명·필기를 폰으로 처리 | 울트라 — S펜 내장 |
 | 충전 시간을 줄이고 싶고 배터리 사용량이 많음 | 울트라 — 60W·5,000mAh |
-| 화면은 크면 좋겠지만 54만원은 부담 | 중간 [S26 플러스](https://allthatphone.github.io/galaxy-s26-plus-price-spec/)(160만 1,600원, 6.7인치) |
-| 아이폰 최상위 모델과도 고민 중 | [아이폰18 프로 vs S26 울트라 비교](https://allthatphone.github.io/iphone-18-pro-vs-galaxy-s26-ultra/) 참고 |
+| 화면은 크면 좋겠지만 54만원은 부담 | 중간 [S26 플러스](https://note.allthatphone.com/galaxy-s26-plus-price-spec/)(160만 1,600원, 6.7인치) |
+| 아이폰 최상위 모델과도 고민 중 | [아이폰18 프로 vs S26 울트라 비교](https://note.allthatphone.com/iphone-18-pro-vs-galaxy-s26-ultra/) 참고 |
 
 ## 더 싸게 고르는 다른 길
 
-출고가를 낮추고 싶다면 전작이 선택지입니다. [갤럭시 S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/)는 S펜·망원 구성을 갖춘 전작이고, 기본 모델 쪽은 [갤럭시 S25](https://allthatphone.github.io/galaxy-s25-price-spec/)·[갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/)가 더 낮은 가격대입니다. 가격대별로 넓혀 보려면 [스마트폰 추천 — 가격대별 출고가 비교](https://allthatphone.github.io/phone-by-budget/)를 참고하세요.
+출고가를 낮추고 싶다면 전작이 선택지입니다. [갤럭시 S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/)는 S펜·망원 구성을 갖춘 전작이고, 기본 모델 쪽은 [갤럭시 S25](https://note.allthatphone.com/galaxy-s25-price-spec/)·[갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/)가 더 낮은 가격대입니다. 가격대별로 넓혀 보려면 [스마트폰 추천 — 가격대별 출고가 비교](https://note.allthatphone.com/phone-by-budget/)를 참고하세요.
 
-실제로 내는 돈은 출고가보다 **가입 유형(번호이동 vs 기기변경)**과 **판매처 조건(요금제 유지 기간·부가서비스)**에서 더 크게 갈립니다. 조건 차이는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에서 확인할 수 있습니다.
+실제로 내는 돈은 출고가보다 **가입 유형(번호이동 vs 기기변경)**과 **판매처 조건(요금제 유지 기간·부가서비스)**에서 더 크게 갈립니다. 조건 차이는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에서 확인할 수 있습니다.
 
 ## 사기 전 체크리스트
 

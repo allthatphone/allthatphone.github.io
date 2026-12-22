@@ -88,7 +88,7 @@ sources:
 
 한 줄 결론: 지금 파는 아이폰 7종은 **카메라 수(1~3개)**, **동영상 재생 시간(22~43시간)**, **무게(165~254g)** 세 가지로 가장 크게 갈립니다. 별도 **망원 카메라는 아이폰18 프로·프로맥스에만** 있고, **eSIM 전용은 에어·듀오** 두 모델입니다.
 
-아이폰은 이름 순서와 기능 순서가 꼭 맞지 않습니다. 아이폰16이 17e보다 비싸지만 배터리는 더 짧고, 에어는 17보다 비싸지만 카메라가 하나 적습니다. 그래서 '숫자가 크면 더 좋다'로 고르면 원하지 않는 쪽에 돈을 쓰기 쉽습니다. 이 글은 모델별 가격 대신 **무엇이 다른지**만 같은 항목으로 나란히 놓았습니다. 용량별 가격은 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/)에 있습니다.
+아이폰은 이름 순서와 기능 순서가 꼭 맞지 않습니다. 아이폰16이 17e보다 비싸지만 배터리는 더 짧고, 에어는 17보다 비싸지만 카메라가 하나 적습니다. 그래서 '숫자가 크면 더 좋다'로 고르면 원하지 않는 쪽에 돈을 쓰기 쉽습니다. 이 글은 모델별 가격 대신 **무엇이 다른지**만 같은 항목으로 나란히 놓았습니다. 용량별 가격은 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/)에 있습니다.
 
 ## 아이폰 비교표 — 현행 7종 같은 항목으로
 
@@ -105,7 +105,7 @@ sources:
 | 무게 | 170g | 170g | 177g | 165g | 211g | 249g | 254g |
 | 잠금 해제 | Face ID | Face ID | Face ID | Face ID | Face ID | Face ID | Touch ID |
 | 유심 | 유심+eSIM | 유심+eSIM | 확인 전 | eSIM 전용 | 유심+eSIM(국내 보도) | 유심+eSIM(국내 보도) | eSIM 전용 |
-| 자세히 | [17e 글](https://allthatphone.github.io/iphone-17e-price-spec/) | [16 글](https://allthatphone.github.io/iphone-16-price-spec/) | [17 글](https://allthatphone.github.io/iphone-17-price-spec/) | [에어 글](https://allthatphone.github.io/iphone-air-price-spec/) | [18 프로 글](https://allthatphone.github.io/iphone-18-pro-price-spec/) | 18 프로 글에 함께 | [듀오 글](https://allthatphone.github.io/iphone-duo-price-spec/) |
+| 자세히 | [17e 글](https://note.allthatphone.com/iphone-17e-price-spec/) | [16 글](https://note.allthatphone.com/iphone-16-price-spec/) | [17 글](https://note.allthatphone.com/iphone-17-price-spec/) | [에어 글](https://note.allthatphone.com/iphone-air-price-spec/) | [18 프로 글](https://note.allthatphone.com/iphone-18-pro-price-spec/) | 18 프로 글에 함께 | [듀오 글](https://note.allthatphone.com/iphone-duo-price-spec/) |
 
 - '표기 없음'은 애플 공식 사양에 120Hz(프로모션) 표기가 없다는 뜻입니다.
 - 동영상 재생은 애플이 같은 조건으로 잰 공식 '최대' 시간이라 실제 사용 시간과 다르지만, 모델끼리 상대 비교에는 쓸 수 있습니다.
@@ -150,7 +150,7 @@ sources:
 
 ## 개통·연결 차이 — 유심과 USB
 
-- **eSIM 전용(에어·듀오)**: 실물 유심을 꽂을 수 없어 통신사에서 eSIM을 발급받아야 합니다. 자급제로 샀다면 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)의 eSIM 순서를 먼저 보세요.
+- **eSIM 전용(에어·듀오)**: 실물 유심을 꽂을 수 없어 통신사에서 eSIM을 발급받아야 합니다. 자급제로 샀다면 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)의 eSIM 순서를 먼저 보세요.
 - **유심+eSIM(17e·16, 18 프로·프로맥스 국내판 보도)**: 쓰던 유심을 옮겨 끼우는 기존 방식 그대로 됩니다.
 - **USB-C 속도**: 18 프로·프로맥스만 USB 3(최대 10Gb/s)이고, 17e·16·에어는 USB 2(480Mb/s)입니다. 4K 영상을 케이블로 컴퓨터에 자주 옮기면 체감 차이가 큽니다.
 
@@ -166,10 +166,10 @@ sources:
 | 배터리 최우선·큰 화면 | 아이폰18 프로맥스 | 219만원 | 동영상 43시간 · 6.9인치 |
 | 펼치는 화면으로 문서·영상 | 아이폰 듀오 | 329만원 | 7.6인치 폴더블 · 254g · eSIM 전용 |
 
-애플 공식 판매가 끝난 아이폰17 프로·프로맥스는 이 표에서 뺐습니다. 재고로 살 수 있는 판매처가 있으니 프로 라인을 더 싸게 원하면 [아이폰17 프로 가격](https://allthatphone.github.io/iphone-17-pro-price-spec/) 글에서 출시가와 18 프로 차이를 비교해 보세요. 갤럭시까지 넣어 예산별로 고르려면 [스마트폰 추천 가격대별](https://allthatphone.github.io/phone-by-budget/) 글이 있습니다.
+애플 공식 판매가 끝난 아이폰17 프로·프로맥스는 이 표에서 뺐습니다. 재고로 살 수 있는 판매처가 있으니 프로 라인을 더 싸게 원하면 [아이폰17 프로 가격](https://note.allthatphone.com/iphone-17-pro-price-spec/) 글에서 출시가와 18 프로 차이를 비교해 보세요. 갤럭시까지 넣어 예산별로 고르려면 [스마트폰 추천 가격대별](https://note.allthatphone.com/phone-by-budget/) 글이 있습니다.
 
 ## 비교로 모델을 정한 뒤 — 실제 구매가 확인
 
-모델을 골랐다면 남는 것은 '어디서 얼마에 사느냐'입니다. 같은 모델이라도 애플 스토어 자급제, 통신사 공시지원금, 선택약정 25% 중 무엇을 쓰느냐에 따라 2년 총액이 수십만 원 달라집니다. 계산 방법은 [자급제 vs 통신사 구매](https://allthatphone.github.io/unlocked-vs-carrier/)와 [아이폰 자급제 구매](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 정리했습니다.
+모델을 골랐다면 남는 것은 '어디서 얼마에 사느냐'입니다. 같은 모델이라도 애플 스토어 자급제, 통신사 공시지원금, 선택약정 25% 중 무엇을 쓰느냐에 따라 2년 총액이 수십만 원 달라집니다. 계산 방법은 [자급제 vs 통신사 구매](https://note.allthatphone.com/unlocked-vs-carrier/)와 [아이폰 자급제 구매](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 정리했습니다.
 
 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 고른 아이폰의 현재 공동구매가와 입점 매장 시세는 아래 올댓폰 카페 안내에서 모델별로 확인할 수 있습니다(입점 매장 구매는 매장별 조건이 있을 수 있습니다).

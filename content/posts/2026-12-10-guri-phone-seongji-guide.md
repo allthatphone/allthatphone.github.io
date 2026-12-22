@@ -37,10 +37,10 @@ sources:
     url: https://www.newstomato.com/readnews.aspx?no=1309037
     date: 2026-08
   - title: 올댓폰 가격노트 — 핸드폰 개통 방법(2026년 7월 6일부터 신규가입·번호이동 본인 추가 인증, 같은 통신사 기기변경 제외 — 사이트 확인값)
-    url: https://allthatphone.github.io/phone-activation-guide/
+    url: https://note.allthatphone.com/phone-activation-guide/
     date: 2026-12-08
   - title: 올댓폰 가격노트 — 택배 공동구매 실구매가 표(2026년 12월 7일 기준 가격표 확인값)
-    url: https://allthatphone.github.io/group-buy-prices/
+    url: https://note.allthatphone.com/group-buy-prices/
     date: 2026-12-07
   - title: 뉴시스 — 휴대폰 지원금 규제 사라진다(페이백 포함 지원금 계약서 기재)
     url: https://www.newsis.com/view/NISX20250718_0003257008
@@ -49,7 +49,7 @@ sources:
 
 **한 줄 결론:** 구리 휴대폰 성지에서 **가족 폰을 여러 대 바꿀 때**는 회선마다 할부원금만 비교하면 계산이 틀립니다. 누가 통신사를 옮기느냐에 따라 **남은 가족의 결합 할인이 줄어들 수 있어서**, "기기값 차이 ÷ 줄어드는 월 할인"으로 손익분기 개월 수를 먼저 구해야 합니다. 그리고 번호이동하는 사람은 **명의자 본인 인증**이 필요하니 개통 날짜를 가족 일정에 맞춰야 합니다.
 
-성지는 추가지원금을 많이 줘서 할부원금이 낮은 판매점을 부르는 말입니다. 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에, 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에 있습니다. 이 글은 경기도 구리에서 **가족 2~5명이 한꺼번에 폰을 바꾸는 경우**만 다룹니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
+성지는 추가지원금을 많이 줘서 할부원금이 낮은 판매점을 부르는 말입니다. 뜻과 찾는 법은 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/)에, 시세표를 같은 조건으로 맞추는 법은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에 있습니다. 이 글은 경기도 구리에서 **가족 2~5명이 한꺼번에 폰을 바꾸는 경우**만 다룹니다. 이 사이트는 매장 이름·위치·순위·좌표를 싣지 않습니다.
 
 ## 구리 휴대폰 성지에 가족이 함께 갈 때 먼저 정할 3가지
 
@@ -59,7 +59,7 @@ sources:
 | 2 | 회선마다 번호이동인지 기기변경인지 | 번호이동 견적이 더 낮아도 결합 할인이 줄면 손해일 수 있음 | 아래 손익 계산표 |
 | 3 | 명의자가 누구인지, 개통 날 올 수 있는지 | 신규가입·번호이동은 명의자 본인 추가 인증 필요 | 아래 명의자별 준비물 표 |
 
-1번에서 결합 상품 이름을 모르면 견적을 받아도 비교가 안 됩니다. 결합이 없다면 회선마다 가장 낮은 견적을 고르면 되고, 결합이 있다면 아래 계산을 거쳐야 합니다. 통신사를 바꿀 때 받는 것·잃는 것 전체 목록은 [휴대폰 통신사 변경 혜택](https://allthatphone.github.io/carrier-switch-benefits-guide/)에 따로 정리했습니다.
+1번에서 결합 상품 이름을 모르면 견적을 받아도 비교가 안 됩니다. 결합이 없다면 회선마다 가장 낮은 견적을 고르면 되고, 결합이 있다면 아래 계산을 거쳐야 합니다. 통신사를 바꿀 때 받는 것·잃는 것 전체 목록은 [휴대폰 통신사 변경 혜택](https://note.allthatphone.com/carrier-switch-benefits-guide/)에 따로 정리했습니다.
 
 ## 2026년에 바뀐 가족 결합 — 구리 성지 견적 전에 알아 둘 것
 
@@ -104,7 +104,7 @@ SK텔레콤 공식 안내의 요즘가족결합(휴대폰만 결합) 금액입�
 - 결론: 이 예시에서는 **10개월 이상 같은 결합을 유지할 가족이라면 SKT에 남는 쪽**이, 그보다 짧으면 옮기는 쪽이 유리합니다. 24개월로 보면 남는 쪽이 7만 2,400원(12만원 − 4만 7,600원) 덜 냅니다.
 - 6개월 뒤 두 사람 모두 같은 금액의 요금제로 낮춘다고 가정했습니다. 유지 기간과 이후 요금제는 가격표에 없으니 실제 조건은 원문과 계약서로 확인하세요.
 - 기존 결합이 T끼리 온가족할인처럼 **가입기간에 따른 정률 할인**이면 줄어드는 금액이 훨씬 클 수 있고, 다시 들어갈 수 없습니다. 이 경우 명세서의 결합 할인 금액을 그대로 넣어 계산하세요.
-- 번호이동과 기기변경 견적 차이 자체를 보는 법은 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)에 있습니다. 갤럭시 S26 출고가와 스펙은 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)에서 볼 수 있습니다.
+- 번호이동과 기기변경 견적 차이 자체를 보는 법은 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)에 있습니다. 갤럭시 S26 출고가와 스펙은 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)에서 볼 수 있습니다.
 
 ## 가족 모두 함께 옮길 때 — 확인할 4가지
 
@@ -115,7 +115,7 @@ SK텔레콤 공식 안내의 요즘가족결합(휴대폰만 결합) 금액입�
 | 옮겨 간 통신사의 결합 가입 가능 상품 | 2026년에 결합 상품이 여러 번 바뀜 | (매장에) "개통 날 결합까지 같이 해 주시나요?" |
 | 가족관계 서류 | 결합 신청에 필요 | 발급 3개월 이내 가족관계증명서 또는 주민등록표등본 |
 
-남은 약정 위약금을 회선별로 조회하는 법은 [핸드폰 위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/)에 있습니다. 가족 회선이 몇 개인지 헷갈리면 [내 명의 휴대폰 회선 조회](https://allthatphone.github.io/phone-line-lookup-guide/)로 먼저 확인하세요.
+남은 약정 위약금을 회선별로 조회하는 법은 [핸드폰 위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/)에 있습니다. 가족 회선이 몇 개인지 헷갈리면 [내 명의 휴대폰 회선 조회](https://note.allthatphone.com/phone-line-lookup-guide/)로 먼저 확인하세요.
 
 ## 구리 핸드폰 성지 견적 — 회선별로 받는 표
 
@@ -145,9 +145,9 @@ SK텔레콤 공식 안내의 요즘가족결합(휴대폰만 결합) 금액입�
 | 새 번호(신규가입) | **필요** | 위와 같음 | 자녀 첫 폰 등 |
 | 미성년 자녀 회선 | 필요(유형에 따라) | 법정대리인 동의·가족관계 서류 | 서류 목록은 통신사 안내로 확인 |
 
-(2026년 7월 6일부터 통신 3사·알뜰폰의 매장·온라인 개통에 적용 — [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/) 확인값)
+(2026년 7월 6일부터 통신 3사·알뜰폰의 매장·온라인 개통에 적용 — [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/) 확인값)
 
-번호이동 개통은 전산이 닫히는 시간이 있으니, 가족 여럿을 한 번에 처리하려면 [핸드폰 개통 시간](https://allthatphone.github.io/phone-activation-hours-guide/)을 보고 이른 시간으로 잡으세요.
+번호이동 개통은 전산이 닫히는 시간이 있으니, 가족 여럿을 한 번에 처리하려면 [핸드폰 개통 시간](https://note.allthatphone.com/phone-activation-hours-guide/)을 보고 이른 시간으로 잡으세요.
 
 ## 구리 휴대폰 성지에서 가족 개통 때 자주 막히는 지점
 
@@ -160,8 +160,8 @@ SK텔레콤 공식 안내의 요즘가족결합(휴대폰만 결합) 금액입�
 | 기존 T끼리 온가족할인 가구에 새 회선을 넣으려 함 | 2026년 8월 1일부터 회선 추가 종료 | 새 회선은 다른 결합 상품 가능 여부를 통신사에 확인 |
 | 한 회선에만 부가서비스가 붙어 있음 | 회선별 조건을 놓침 | 개통 당일 회선마다 가입 내역 확인 후 해지 가능일 메모 |
 
-매장 방문 없이 택배로 받는 방식은 [온라인 휴대폰 성지 이용법](https://allthatphone.github.io/online-phone-seongji-guide/)에서, 다른 경기도 지역의 성지 비교 순서는 [분당 휴대폰 성지 고르는 법](https://allthatphone.github.io/bundang-phone-seongji-guide/)에서 다른 각도로 다룹니다.
+매장 방문 없이 택배로 받는 방식은 [온라인 휴대폰 성지 이용법](https://note.allthatphone.com/online-phone-seongji-guide/)에서, 다른 경기도 지역의 성지 비교 순서는 [분당 휴대폰 성지 고르는 법](https://note.allthatphone.com/bundang-phone-seongji-guide/)에서 다른 각도로 다룹니다.
 
 ## 올댓폰에서 구리 성지 시세 보기
 
-올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. **요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매**이고, 입점 매장(성지) 방문 구매는 매장마다 유지 조건이 있을 수 있습니다. 구리 지역 매장 시세는 카페 인증 시세표에서 기준일과 함께 확인하고, 12월 7일 택배 공동구매 값은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다. 카페 구분과 인증 기준은 [올댓폰 카페 소개](https://allthatphone.github.io/about/)에서 볼 수 있습니다.
+올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. **요금제·부가서비스 강제가 없는 것은 카페가 직접 운영하는 택배 공동구매**이고, 입점 매장(성지) 방문 구매는 매장마다 유지 조건이 있을 수 있습니다. 구리 지역 매장 시세는 카페 인증 시세표에서 기준일과 함께 확인하고, 12월 7일 택배 공동구매 값은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다. 카페 구분과 인증 기준은 [올댓폰 카페 소개](https://note.allthatphone.com/about/)에서 볼 수 있습니다.

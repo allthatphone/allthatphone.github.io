@@ -59,10 +59,10 @@ sources:
     url: https://cafe.naver.com/cutebell/3152862
     date: 2026-11-30
   - title: 올댓폰 가격노트 — 아이폰 출시일 모델별 정리(국내 출시·사전주문 확인값)
-    url: https://allthatphone.github.io/iphone-release-date-guide/
+    url: https://note.allthatphone.com/iphone-release-date-guide/
     date: 2026-11-30
   - title: 올댓폰 가격노트 — 아이폰17 가격·출고가·스펙(현재 애플 공식가 확인값)
-    url: https://allthatphone.github.io/iphone-17-price-spec/
+    url: https://note.allthatphone.com/iphone-17-price-spec/
     date: 2026-11-30
 ---
 
@@ -73,7 +73,7 @@ sources:
 | 구분 | 내용 | 근거 |
 |---|---|---|
 | 확인된 사실 | 애플은 일반 아이폰18 공개 일정을 발표하지 않았다 | 2026년 12월 2일 기준 공식 발표 없음 |
-| 확인된 사실 | 아이폰18 프로·프로맥스 2026년 9월 18일, 아이폰 듀오 10월 23일 국내 출시 | 이 사이트 [아이폰 출시일 정리](https://allthatphone.github.io/iphone-release-date-guide/) 확인값 |
+| 확인된 사실 | 아이폰18 프로·프로맥스 2026년 9월 18일, 아이폰 듀오 10월 23일 국내 출시 | 이 사이트 [아이폰 출시일 정리](https://note.allthatphone.com/iphone-release-date-guide/) 확인값 |
 | 확인된 사실 | 2025년부터 봄에도 아이폰이 나왔다(16e 2월 28일, 17e 3월 11일) | 같은 글 확인값 |
 | 보도(비공식) | 일반형은 2027년 초, 이르면 3월 | 9to5맥(2026-08-20) |
 | 보도(비공식) | 2027년 봄에 아이폰18·18e·에어 2세대 3종 | 맥루머스(2026-06-18) |
@@ -96,7 +96,7 @@ sources:
 | 아이폰18e | 미발표 | 2027년 봄 보도(비공식) | 미정 |
 | 아이폰 에어 2세대 | 미발표 | 2027년 봄 보도(비공식) | 미정 |
 
-판매 중인 세 모델 가격은 이 사이트 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)·[아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/) 글에서 국내 출고가로 확인한 값입니다. 그래서 "아이폰18 가격"을 찾는 분이 실제로 지금 살 수 있는 '18'은 프로 이상뿐이고, 일반형 자리는 [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/)이 맡고 있습니다.
+판매 중인 세 모델 가격은 이 사이트 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)·[아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/) 글에서 국내 출고가로 확인한 값입니다. 그래서 "아이폰18 가격"을 찾는 분이 실제로 지금 살 수 있는 '18'은 프로 이상뿐이고, 일반형 자리는 [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/)이 맡고 있습니다.
 
 ## 봄에 나온 아이폰 선례 — 발표부터 국내 출시까지
 
@@ -108,7 +108,7 @@ sources:
 | 아이폰17e | 확인값 없음 | 2026년 3월 4일(수) 오후 11시 15분 | 2026년 3월 11일(수) | 7일 |
 | 아이폰18(일반) | 미발표 | 미발표 | 미발표 | — |
 
-두 번 모두 사전주문이 열리고 7일 뒤 국내 출시였고, 한국이 1차 출시국에 들어간 뒤(아이폰16부터)는 해외보다 몇 주 늦는 일도 없었습니다. 일반 아이폰18이 같은 흐름을 따른다는 보장은 없지만, 발표 뉴스가 나오면 그 주나 다음 주에 사전주문이 열린다고 보고 준비하는 편이 안전합니다. 자세한 절차는 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)에 있습니다.
+두 번 모두 사전주문이 열리고 7일 뒤 국내 출시였고, 한국이 1차 출시국에 들어간 뒤(아이폰16부터)는 해외보다 몇 주 늦는 일도 없었습니다. 일반 아이폰18이 같은 흐름을 따른다는 보장은 없지만, 발표 뉴스가 나오면 그 주나 다음 주에 사전주문이 열린다고 보고 준비하는 편이 안전합니다. 자세한 절차는 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)에 있습니다.
 
 참고로 맥루머스는 2025년 5월부터 '일반형이 프로보다 약 6개월 늦는 일정'을 전해 왔습니다. 아이폰18 프로 국내 출시(2026년 9월 18일)에서 6개월이면 2027년 3월 중순 무렵인데, 이것은 계산일 뿐 날짜 근거가 아닙니다.
 
@@ -137,7 +137,7 @@ sources:
 | 올댓폰 할인 | 안내 글에 조합별 가격표 없음 — 금액 적지 않음 | 안내 글에 조합별 가격표 없음 — 금액 적지 않음 |
 | 요금제·유지 조건 | 안내 글에서 확인 못 함 | 안내 글에서 확인 못 함 |
 
-통신사 공시지원금·선택약정 25%·제휴카드 할인은 카페 할인과 별개인 통신사 혜택이라 위 표에 넣지 않았습니다. 두 가지를 어떻게 고르는지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글에 있습니다.
+통신사 공시지원금·선택약정 25%·제휴카드 할인은 카페 할인과 별개인 통신사 혜택이라 위 표에 넣지 않았습니다. 두 가지를 어떻게 고르는지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글에 있습니다.
 
 ## 아이폰18을 기다릴까, 지금 살까 — 조건별 정리
 
@@ -149,13 +149,13 @@ sources:
 | 얇고 가벼운 폰 | 아이폰 에어(179만원) 또는 에어 2세대 대기 | 2세대는 보도 단계, 시기 미정 |
 | 예산이 100만원대 초반 | 아이폰17e, 또는 봄 18e 보도 확인 | 18e도 미발표 |
 
-모델별 지금 가격을 한눈에 보려면 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/)를, 성지·카페·자급제 중 어디서 사는 게 맞는지는 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/)을 보세요.
+모델별 지금 가격을 한눈에 보려면 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/)를, 성지·카페·자급제 중 어디서 사는 게 맞는지는 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/)을 보세요.
 
 ## 아이폰18을 기다릴 때 미리 해 둘 것
 
-1. **약정 끝나는 날과 남은 할부금 확인.** 통신사 앱에서 봅니다. 봄 출시 무렵 약정이 남아 있으면 위약금이 붙을 수 있습니다 — [위약금 조회 방법](https://allthatphone.github.io/phone-penalty-check-guide/).
+1. **약정 끝나는 날과 남은 할부금 확인.** 통신사 앱에서 봅니다. 봄 출시 무렵 약정이 남아 있으면 위약금이 붙을 수 있습니다 — [위약금 조회 방법](https://note.allthatphone.com/phone-penalty-check-guide/).
 2. **번호이동인지 기기변경인지 정하기.** 사전예약 조건은 가입 유형마다 다르게 나옵니다.
-3. **용량 정해 두기.** 아이폰17·18 프로는 국내에서 256GB부터 팔았습니다. 일반 아이폰18 용량 구성은 미발표입니다 — [아이폰 용량 고르기](https://allthatphone.github.io/iphone-storage-guide/).
+3. **용량 정해 두기.** 아이폰17·18 프로는 국내에서 256GB부터 팔았습니다. 일반 아이폰18 용량 구성은 미발표입니다 — [아이폰 용량 고르기](https://note.allthatphone.com/iphone-storage-guide/).
 4. **발표 소식이 나오면 사전예약 시작일 +7일을 출시일로 계산.** 지난 봄 모델 두 번 모두 그랬습니다.
 5. **조건은 한 곳만 보지 않기.** 성지 매장 시세, 택배 공동구매, 애플 자급제는 같은 출고가라도 실제 내는 돈이 다릅니다.
 

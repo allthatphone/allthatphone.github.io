@@ -86,19 +86,19 @@ sources:
 
 한 줄 결론: 지금 파는 아이폰은 **가로 71.5~78.0mm**, **무게 165~254g** 안에 있고, 손에 쥐는 폭으로 나누면 **71mm대(17e·16·17·18 프로) / 74.7mm(에어) / 78.0mm(18 프로맥스) / 84.1mm(듀오 접힘)** 네 덩어리입니다. 아이폰15·16을 쓰던 분은 17e·16·17·18 프로 중 무엇을 골라도 가로는 0.4mm 이내로 같습니다.
 
-화면 인치는 대각선 길이라서 손에 쥐는 느낌을 그대로 보여 주지 못합니다. 6.5인치 에어가 6.3인치 아이폰17보다 12g 가볍고, 6.3인치 18 프로가 같은 6.3인치 아이폰17보다 34g 무거운 것처럼 인치와 무게는 따로 움직입니다. 그래서 이 글은 애플 공식 기술 사양의 **높이·가로·두께·무게**만으로 비교하고, 쓰던 모델에서 바꿀 때 몇 mm·몇 g 달라지는지 계산해 두었습니다. 기능·카메라 차이는 [아이폰 비교하기](https://allthatphone.github.io/iphone-compare-lineup/) 글에 따로 있습니다.
+화면 인치는 대각선 길이라서 손에 쥐는 느낌을 그대로 보여 주지 못합니다. 6.5인치 에어가 6.3인치 아이폰17보다 12g 가볍고, 6.3인치 18 프로가 같은 6.3인치 아이폰17보다 34g 무거운 것처럼 인치와 무게는 따로 움직입니다. 그래서 이 글은 애플 공식 기술 사양의 **높이·가로·두께·무게**만으로 비교하고, 쓰던 모델에서 바꿀 때 몇 mm·몇 g 달라지는지 계산해 두었습니다. 기능·카메라 차이는 [아이폰 비교하기](https://note.allthatphone.com/iphone-compare-lineup/) 글에 따로 있습니다.
 
 ## 아이폰 크기 비교표 — 지금 파는 7종 (2026년 12월 2일 기준)
 
 | 모델 | 화면 | 높이 | 가로 | 두께 | 무게 | 시작가 |
 |---|---|---|---|---|---|---|
-| [아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/) | 6.1인치 | 146.7mm | 71.5mm | 7.80mm | 170g | 115만원 |
-| [아이폰16](https://allthatphone.github.io/iphone-16-price-spec/) | 6.1인치 | 147.6mm | 71.6mm | 7.80mm | 170g | 129만원 |
-| [아이폰17](https://allthatphone.github.io/iphone-17-price-spec/) | 6.3인치 | 149.6mm | 71.5mm | 7.95mm | 177g | 145만원 |
-| [아이폰18 프로](https://allthatphone.github.io/iphone-18-pro-price-spec/) | 6.3인치 | 150.0mm | 71.9mm | 8.75mm | 211g | 199만원 |
-| [아이폰 에어](https://allthatphone.github.io/iphone-air-price-spec/) | 6.5인치 | 156.2mm | 74.7mm | 5.64mm | 165g | 179만원 |
+| [아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/) | 6.1인치 | 146.7mm | 71.5mm | 7.80mm | 170g | 115만원 |
+| [아이폰16](https://note.allthatphone.com/iphone-16-price-spec/) | 6.1인치 | 147.6mm | 71.6mm | 7.80mm | 170g | 129만원 |
+| [아이폰17](https://note.allthatphone.com/iphone-17-price-spec/) | 6.3인치 | 149.6mm | 71.5mm | 7.95mm | 177g | 145만원 |
+| [아이폰18 프로](https://note.allthatphone.com/iphone-18-pro-price-spec/) | 6.3인치 | 150.0mm | 71.9mm | 8.75mm | 211g | 199만원 |
+| [아이폰 에어](https://note.allthatphone.com/iphone-air-price-spec/) | 6.5인치 | 156.2mm | 74.7mm | 5.64mm | 165g | 179만원 |
 | 아이폰18 프로맥스 | 6.9인치 | 163.4mm | 78.0mm | 8.75mm | 249g | 219만원 |
-| [아이폰 듀오](https://allthatphone.github.io/iphone-duo-price-spec/) 접힘 | 바깥 5.4인치 | 117.8mm | 84.1mm | 11.3mm | 254g | 329만원 |
+| [아이폰 듀오](https://note.allthatphone.com/iphone-duo-price-spec/) 접힘 | 바깥 5.4인치 | 117.8mm | 84.1mm | 11.3mm | 254g | 329만원 |
 | 아이폰 듀오 펼침 | 안쪽 7.6인치 | 117.8mm | 164.6mm | 5.2mm | 254g | — |
 
 표는 높이 순이 아니라 **손에 쥐는 가로 폭이 좁은 순**에 가깝게 놓았습니다. 한 손 조작이 편한지는 높이보다 가로 폭과 무게가 더 크게 좌우하기 때문입니다.
@@ -183,8 +183,8 @@ cm 값은 인치×2.54로 계산한 대략값입니다. 애플은 모서리가 �
 | 주머니 세로 길이가 짧아야 함 | 아이폰 듀오 | 접으면 117.8mm, 대신 폭·두께·무게가 가장 큼 |
 | 아이폰15·16 플러스에서 비슷하게 | 아이폰 에어 | 높이·가로 약간 작고 34~36g 가벼움 |
 
-크기를 정했다면 용량도 같이 정해야 견적을 받을 수 있습니다. 모델마다 용량 한 단계가 30만원이라 크기 차이보다 돈 차이가 더 클 수 있으니 [아이폰 용량 고르기](https://allthatphone.github.io/iphone-storage-guide/)를 함께 보세요. 큰 화면을 브랜드 상관없이 찾는다면 [화면 큰 휴대폰 추천](https://allthatphone.github.io/big-screen-phone-guide/) 글에 갤럭시 울트라·폴드와 함께 정리돼 있습니다.
+크기를 정했다면 용량도 같이 정해야 견적을 받을 수 있습니다. 모델마다 용량 한 단계가 30만원이라 크기 차이보다 돈 차이가 더 클 수 있으니 [아이폰 용량 고르기](https://note.allthatphone.com/iphone-storage-guide/)를 함께 보세요. 큰 화면을 브랜드 상관없이 찾는다면 [화면 큰 휴대폰 추천](https://note.allthatphone.com/big-screen-phone-guide/) 글에 갤럭시 울트라·폴드와 함께 정리돼 있습니다.
 
 ## 크기 비교로 모델을 정한 뒤 — 실제 구매가
 
-같은 모델이라도 애플 스토어 자급제, 통신사 공시지원금, 선택약정 할인 중 무엇을 쓰느냐에 따라 실제로 내는 돈이 달라집니다. 쓰던 아이폰에서 같은 통신사로 바꾸는 경우라면 [아이폰 기기변경 방법](https://allthatphone.github.io/iphone-upgrade-guide/)의 순서를, 구매 경로별 계산은 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/)을 참고하세요. 크기는 매장에서 직접 쥐어 보는 것이 가장 정확하니, 후보를 두 개로 좁혀 실물을 비교한 뒤 견적을 받는 순서를 권합니다.
+같은 모델이라도 애플 스토어 자급제, 통신사 공시지원금, 선택약정 할인 중 무엇을 쓰느냐에 따라 실제로 내는 돈이 달라집니다. 쓰던 아이폰에서 같은 통신사로 바꾸는 경우라면 [아이폰 기기변경 방법](https://note.allthatphone.com/iphone-upgrade-guide/)의 순서를, 구매 경로별 계산은 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/)을 참고하세요. 크기는 매장에서 직접 쥐어 보는 것이 가장 정확하니, 후보를 두 개로 좁혀 실물을 비교한 뒤 견적을 받는 순서를 권합니다.

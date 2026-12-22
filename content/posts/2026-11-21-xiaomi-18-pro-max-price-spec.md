@@ -118,7 +118,7 @@ sources:
 | 무게 | 229g (블루 234g) | 214g | 249g |
 | 국내 구매 | 자급제(공식몰·쿠팡·네이버) | 통신사 + 자급제 | 통신사 + 자급제 |
 
-숫자만 보면 **샤오미는 배터리(7,050mAh)와 충전 속도(유선 100W)가 셋 중 가장 크고, 무게는 S26 울트라와 아이폰18 프로맥스 사이**입니다. 반대로 S26 울트라는 S펜과 망원 2개, 7년 OS 업데이트가 있고, 아이폰은 iOS 생태계가 장점입니다. S26 울트라의 10월 인상 내용은 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/), 아이폰18 프로맥스 용량별 가격은 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/)과 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/)에 있습니다.
+숫자만 보면 **샤오미는 배터리(7,050mAh)와 충전 속도(유선 100W)가 셋 중 가장 크고, 무게는 S26 울트라와 아이폰18 프로맥스 사이**입니다. 반대로 S26 울트라는 S펜과 망원 2개, 7년 OS 업데이트가 있고, 아이폰은 iOS 생태계가 장점입니다. S26 울트라의 10월 인상 내용은 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/), 아이폰18 프로맥스 용량별 가격은 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/)과 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/)에 있습니다.
 
 ## 출고가 차이만 따로 보면
 
@@ -129,7 +129,7 @@ sources:
 | 샤오미 출고가 − 아이폰18 프로맥스 | −9만 1,000원 | −9만 1,000원 |
 | 샤오미 사전판매가 − 아이폰18 프로맥스 | −29만 1,000원 | −29만 1,000원 |
 
-갤럭시·아이폰은 통신사에서 사면 공시지원금이나 판매처 할인이 출고가에서 빠지는 경우가 많습니다. 샤오미는 통신사 판매가 없어 이런 할인이 없으므로, **자급제 기준 가격끼리 비교해야 공정합니다.** 자급제와 통신사 구매의 차이는 [자급제 vs 통신사](https://allthatphone.github.io/unlocked-vs-carrier/)를 참고하세요.
+갤럭시·아이폰은 통신사에서 사면 공시지원금이나 판매처 할인이 출고가에서 빠지는 경우가 많습니다. 샤오미는 통신사 판매가 없어 이런 할인이 없으므로, **자급제 기준 가격끼리 비교해야 공정합니다.** 자급제와 통신사 구매의 차이는 [자급제 vs 통신사](https://note.allthatphone.com/unlocked-vs-carrier/)를 참고하세요.
 
 ## 256GB vs 512GB — 30만원 차이를 낼지
 
@@ -140,7 +140,7 @@ sources:
 | 2억 화소 원본(풀 해상도)으로 자주 찍음 | 512GB | 2억 화소 메인·망원 원본 사진은 한 장 크기가 큼 |
 | 3년 이상 쓸 계획 + 게임 여러 개 | 512GB | 외장 메모리 슬롯이 사양에 없음 |
 
-용량별로 어느 정도 찍으면 차는지는 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)에 정리했습니다.
+용량별로 어느 정도 찍으면 차는지는 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)에 정리했습니다.
 
 ## 할부로 사면 매달 얼마 — 연 5.9% 원리금 균등 기준
 
@@ -156,10 +156,10 @@ sources:
 ## 샤오미 18 프로 맥스 살 때 확인할 것
 
 - **사전판매 마감:** 20만원 할인은 11월 23일 23:59(공식 페이지)까지입니다. 24일부터는 출고가 209만 9,000원으로 돌아가고 대신 정식 판매 혜택(케이스·스탠드·보증)이 붙습니다.
-- **개통 방식:** 자급제폰이라 기계를 산 뒤 쓰던 통신사 유심을 옮겨 끼우거나 eSIM을 새로 받아 씁니다. 공식 사양은 나노 유심·eSIM 듀얼 심을 지원하지만 지역별로 다르다고 적혀 있으니 국내판 구성을 구매 전에 확인하세요. 새로 가입·번호이동을 같이 한다면 [휴대폰 온라인 개통 방법](https://allthatphone.github.io/phone-online-activation-guide/)을 참고하세요.
-- **요금 할인:** 통신사 공시지원금은 받을 수 없으니, 자급제로 산 폰으로 선택약정(요금 25% 할인)을 받을 수 있는지 가입 통신사에서 확인하세요. 계산 방법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+- **개통 방식:** 자급제폰이라 기계를 산 뒤 쓰던 통신사 유심을 옮겨 끼우거나 eSIM을 새로 받아 씁니다. 공식 사양은 나노 유심·eSIM 듀얼 심을 지원하지만 지역별로 다르다고 적혀 있으니 국내판 구성을 구매 전에 확인하세요. 새로 가입·번호이동을 같이 한다면 [휴대폰 온라인 개통 방법](https://note.allthatphone.com/phone-online-activation-guide/)을 참고하세요.
+- **요금 할인:** 통신사 공시지원금은 받을 수 없으니, 자급제로 산 폰으로 선택약정(요금 25% 할인)을 받을 수 있는지 가입 통신사에서 확인하세요. 계산 방법은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
 - **확인 못 한 항목:** 교통카드·간편결제 지원, OS 업데이트 보장 기간, 충전기 동봉 여부는 국내 공식 자료에서 찾지 못했습니다. 이 기능이 중요하면 판매 페이지 상세 설명을 꼭 보세요.
-- **같은 예산의 다른 선택:** 200만원 안팎 최신 플래그십을 통신사 혜택과 함께 사고 싶다면 [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/)이나 [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/)도 함께 비교해 보세요.
+- **같은 예산의 다른 선택:** 200만원 안팎 최신 플래그십을 통신사 혜택과 함께 사고 싶다면 [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/)이나 [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/)도 함께 비교해 보세요.
 
 ## 이런 분께 맞습니다
 

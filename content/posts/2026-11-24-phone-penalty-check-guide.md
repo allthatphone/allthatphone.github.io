@@ -61,7 +61,7 @@ sources:
 
 **한 줄 결론:** 번호이동 위약금은 **지금 쓰는 통신사**에서 조회합니다. 통신사 앱 MY(나의 가입 정보), 휴대폰에서 거는 **114(무료)**, 매장 세 곳 중 하나에서 ① 공시지원금 위약금 또는 선택약정 할인반환금 ② 남은 단말 할부금 ③ 이번 달 요금·미납, 세 줄을 받아 적으면 옮길 때 나갈 돈이 모두 나옵니다.
 
-이 글은 '얼마가 청구되는지 확인하는 순서'만 다룹니다. 지원금과 선택약정 중 무엇을 고를지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/), 옮길지 남을지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/), 실제 번호이동 절차는 [통신사 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)에 있습니다.
+이 글은 '얼마가 청구되는지 확인하는 순서'만 다룹니다. 지원금과 선택약정 중 무엇을 고를지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/), 옮길지 남을지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/), 실제 번호이동 절차는 [통신사 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)에 있습니다.
 
 ## 번호이동할 때 청구서에 붙는 돈 4가지
 
@@ -100,7 +100,7 @@ SK텔레콤의 메뉴 경로는 T world 공지(2025년 7월 1일 점검 안내)�
 
 2단계에서 날짜를 정하는 이유는 위약금이 **일 단위로 줄어들기** 때문입니다. 약정 180일 직전이라면 며칠만 기다려도 '전액 반환'에서 '비율 반환'으로 바뀌어 차이가 큽니다. 반대로 약정 종료가 한두 달 남았다면 위약금보다 기다리는 동안 내는 요금이 적은지 비교해 보세요.
 
-번호이동을 신청하면 지금 통신사가 사전동의 문자(또는 ARS)를 보내 해지되는 계약과 사라지는 혜택을 확인하게 합니다. 이 단계는 '동의'를 받는 절차라, 금액 비교는 그 전에 위 5단계로 끝내 두는 것이 안전합니다. 사전동의 ARS 번호와 처리 시간은 [통신사 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)에 정리했습니다.
+번호이동을 신청하면 지금 통신사가 사전동의 문자(또는 ARS)를 보내 해지되는 계약과 사라지는 혜택을 확인하게 합니다. 이 단계는 '동의'를 받는 절차라, 금액 비교는 그 전에 위 5단계로 끝내 두는 것이 안전합니다. 사전동의 ARS 번호와 처리 시간은 [통신사 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)에 정리했습니다.
 
 ## 번호이동 위약금 직접 계산 — 공식 산식과 예시
 
@@ -157,10 +157,10 @@ SK텔레콤 T 지원금약정과 KT 선택약정 안내의 산식은 구조가 �
 | 내 상황 | 다음 할 일 |
 |---|---|
 | 약정 180일이 안 됐다 | 180일이 지나는 날짜를 확인하고, 그 뒤 위약금과 비교 |
-| 공시지원금 위약금이 20만원 이상 남았다 | 새 통신사 견적에서 위약금을 빼고 비교([휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)) |
+| 공시지원금 위약금이 20만원 이상 남았다 | 새 통신사 견적에서 위약금을 빼고 비교([휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)) |
 | 선택약정만 쓰고 있고 만료가 가깝다 | 만료 후 이동, 또는 같은 통신사 재약정 유예 |
-| 같은 통신사에 남을 생각이다 | [SKT 기기변경 방법](https://allthatphone.github.io/skt-upgrade-guide/), [KT 기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/) |
-| 약정이 끝난 폰으로 요금만 줄이고 싶다 | [선택약정 25% 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/) |
-| 새 폰 가격부터 보고 싶다 | [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) |
+| 같은 통신사에 남을 생각이다 | [SKT 기기변경 방법](https://note.allthatphone.com/skt-upgrade-guide/), [KT 기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/) |
+| 약정이 끝난 폰으로 요금만 줄이고 싶다 | [선택약정 25% 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/) |
+| 새 폰 가격부터 보고 싶다 | [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) |
 
 위약금과 할부 잔액을 다 확인했다면, 새 폰의 실제 구매가는 공식 출고가에서 지원금을 뺀 값과 매장 조건으로 정해집니다. 올댓폰 카페에서는 회원들이 받은 매장 견적을 비교해 볼 수 있습니다.

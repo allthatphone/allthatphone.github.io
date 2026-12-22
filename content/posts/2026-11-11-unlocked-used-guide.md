@@ -75,7 +75,7 @@ sources:
 
 **한 줄 결론:** 휴대폰 공기계는 **"어디서 사느냐"가 곧 보증과 위험을 정합니다.** 보증을 지키려면 새 자급제나 제조사 인증중고폰(갤럭시 S24 256GB 88만 9,900원, 새 제품보다 26만 5,100원 낮음), 더 싸게 사려면 안심거래 인증 업체 중고, 가장 싼 개인 직거래는 계정 잠금·분실 여부·구입일 증빙 세 가지를 확인한 뒤에만 사세요.
 
-공기계는 개통된 회선이 없는 휴대폰을 말합니다. 산 뒤에 쓰던 유심을 꽂거나 새로 가입해 개통합니다. 이 글은 **어떤 공기계를 어디서 살지**를 다루고, 개통 단계는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/), 통신사 약정과의 비용 비교는 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에 따로 정리했습니다.
+공기계는 개통된 회선이 없는 휴대폰을 말합니다. 산 뒤에 쓰던 유심을 꽂거나 새로 가입해 개통합니다. 이 글은 **어떤 공기계를 어디서 살지**를 다루고, 개통 단계는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/), 통신사 약정과의 비용 비교는 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에 따로 정리했습니다.
 
 ## 휴대폰 공기계 5가지 — 한 표로 비교
 
@@ -112,7 +112,7 @@ sources:
 | 갤럭시 S24 울트라 256GB | 130만 7,900원 | — | — |
 | 갤럭시 S24 울트라 1TB | 148만 6,100원 | — | 뉴스룸 '최대 64만원 낮음' |
 
-인증중고폰 가격은 삼성전자 뉴스룸, S24 256GB 값은 전자신문 보도와도 같습니다. 새 제품 출고가는 [갤럭시 S24 가격](https://allthatphone.github.io/galaxy-s24-price-spec/) 글에서 확인한 값이고, 울트라 출고가는 이 사이트에서 따로 확인하지 않아 비워 뒀습니다. 2026년 11월 11일 삼성닷컴에는 [갤럭시 S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/) 인증중고폰 상품 페이지도 있지만 '상품 정보 확인만 가능'으로 표시돼 현재 판매가는 알 수 없습니다.
+인증중고폰 가격은 삼성전자 뉴스룸, S24 256GB 값은 전자신문 보도와도 같습니다. 새 제품 출고가는 [갤럭시 S24 가격](https://note.allthatphone.com/galaxy-s24-price-spec/) 글에서 확인한 값이고, 울트라 출고가는 이 사이트에서 따로 확인하지 않아 비워 뒀습니다. 2026년 11월 11일 삼성닷컴에는 [갤럭시 S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/) 인증중고폰 상품 페이지도 있지만 '상품 정보 확인만 가능'으로 표시돼 현재 판매가는 알 수 없습니다.
 
 삼성닷컴 상품 페이지 기준 인증중고폰은 **교환 없이 반품(환급)만** 되고, 단순 변심 반품은 받은 날부터 7일 이내입니다. 외관에 미세한 흠집이 있을 수 있고, 구성품에 충전기 플러그는 들어 있지 않습니다.
 
@@ -169,12 +169,12 @@ sources:
 | 국내 미출시 모델·색상이 꼭 필요 | ⑤ 해외판 | 보증 1년·eSIM 제한을 감수할 때만 |
 | 보급형으로도 충분 | 새 자급제 보급형 | 갤럭시 A37 128GB 59만 8,400원 — 중고 플래그십과 가격 비교 |
 
-새 보급형과 중고 플래그십 중 고민된다면 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/)과 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)을 같이 보세요. 저장 공간 때문에 중고 용량을 고를 때는 [핸드폰 용량 고르는 법](https://allthatphone.github.io/phone-storage-guide/)이 기준이 됩니다.
+새 보급형과 중고 플래그십 중 고민된다면 [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/)과 [가격대별 스마트폰 추천](https://note.allthatphone.com/phone-by-budget/)을 같이 보세요. 저장 공간 때문에 중고 용량을 고를 때는 [핸드폰 용량 고르는 법](https://note.allthatphone.com/phone-storage-guide/)이 기준이 됩니다.
 
 ## 공기계 산 뒤 — 개통과 요금 할인
 
-1. **개통**: 같은 통신사·같은 번호면 쓰던 유심을 옮겨 끼웁니다. 번호이동·신규는 새 유심이나 eSIM으로 가입합니다. 아이폰은 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에 단계·비용표가 있습니다.
-2. **선택약정 신청**: 공시지원금을 받지 않은 단말이면 요금 25% 할인을 받을 수 있습니다. 중고폰은 통신사마다 대상 기준이 달라(SK텔레콤은 최초 개통 후 24개월) 고객센터에서 IMEI로 조회합니다. 계산은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글에서 할 수 있습니다.
+1. **개통**: 같은 통신사·같은 번호면 쓰던 유심을 옮겨 끼웁니다. 번호이동·신규는 새 유심이나 eSIM으로 가입합니다. 아이폰은 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에 단계·비용표가 있습니다.
+2. **선택약정 신청**: 공시지원금을 받지 않은 단말이면 요금 25% 할인을 받을 수 있습니다. 중고폰은 통신사마다 대상 기준이 달라(SK텔레콤은 최초 개통 후 24개월) 고객센터에서 IMEI로 조회합니다. 계산은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글에서 할 수 있습니다.
 3. **단말 보험**: 분실·파손 보험은 단말 기준이라 바뀐 공기계로 다시 가입 여부를 확인합니다. 인증중고폰은 삼성케어플러스 파손 보장형에 가입할 수 있습니다(삼성전자 뉴스룸).
 
-새 폰을 통신사 개통 조건까지 묶어 더 싸게 사고 싶다면, 공기계 대신 카페 공동구매 견적과 2년 총비용을 비교해 보세요. 비교 방법은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)과 [핸드폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에 있습니다.
+새 폰을 통신사 개통 조건까지 묶어 더 싸게 사고 싶다면, 공기계 대신 카페 공동구매 견적과 2년 총비용을 비교해 보세요. 비교 방법은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)과 [핸드폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에 있습니다.

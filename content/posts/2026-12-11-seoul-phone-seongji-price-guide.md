@@ -25,7 +25,7 @@ faq:
     a: 출고가가 바뀐 뒤에도 이전 출고가로 만든 가격표가 함께 남아 있기 때문입니다. 12월 7일 가격표의 아이폰17 256GB SKT·KT 줄은 출고가 128만 7,000원(인상 전 가격표)으로, LG U+ 줄은 145만 2,000원으로 표기돼 있습니다. 출고가가 다른 줄끼리는 할부원금만으로 비교하지 말고, 적용 조건을 원문에서 확인하세요.
 sources:
   - title: 올댓폰 가격노트 — 택배 공동구매 실구매가 표(2026년 12월 2일·12월 7일 기준 가격표 확인값, 카페 원문 가격표)
-    url: https://allthatphone.github.io/group-buy-prices/
+    url: https://note.allthatphone.com/group-buy-prices/
     date: 2026-12-07
   - title: 경향신문 — 단통법 폐지 후 첫 주말, 휴대폰 성지에선(강변·신도림 테크노마트 현장, 갤럭시 Z플립7 번호이동 지원금 SKT·KT 110만·LG U+ 120만원, 공통지원금 50만 + 추가지원금 50만~70만원, 고가 요금제·LG U+ 부가서비스 조건)
     url: https://www.khan.co.kr/article/202507271701001
@@ -93,9 +93,9 @@ sources:
 
 1. **닷새 동안 28줄 중 21줄은 같은 조건·같은 값이었습니다.** 금액이 내려간 줄은 KT 4줄(S26 울트라·S25 울트라 각 12만원, 폴드8 10만원, 아이폰17)과 SKT 폴드8 기기변경 1줄이고, 새로 생긴 줄 1개(A37 KT)·요금제 기준이 바뀐 줄 1개(S25 FE)가 있습니다. 같은 기간 SKT·LG U+ 번호이동 줄은 하나도 움직이지 않았습니다.
 2. **같은 모델이라도 통신사별 차이가 큽니다.** 갤럭시 S26 울트라는 KT 43만 7,400원과 LG U+ 76만 7,400원이 33만원 차이, 갤럭시 S25 울트라는 KT 26만 8,400원과 LG U+ 85만 8,400원이 59만원 차이입니다. 서울 매장 견적도 통신사를 바꿔 다시 받아 볼 이유가 여기 있습니다.
-3. **0원 줄은 요금제 조건을 함께 봐야 합니다.** 갤럭시 S26 0원은 월 9만 5,000원(LG U+)·11만원(KT) 요금제 조건이고, S25 FE 0원은 12월 7일에 월 6만 9,000원 요금제 기준으로 바뀌었습니다. 0원 조건의 2년 총비용은 [공짜폰 조건 계산](https://allthatphone.github.io/free-phone-guide/)에 있습니다.
+3. **0원 줄은 요금제 조건을 함께 봐야 합니다.** 갤럭시 S26 0원은 월 9만 5,000원(LG U+)·11만원(KT) 요금제 조건이고, S25 FE 0원은 12월 7일에 월 6만 9,000원 요금제 기준으로 바뀌었습니다. 0원 조건의 2년 총비용은 [공짜폰 조건 계산](https://note.allthatphone.com/free-phone-guide/)에 있습니다.
 
-모델별 출고가와 용량별 차이는 [아이폰18 프로 가격](https://allthatphone.github.io/iphone-18-pro-price-spec/), [갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/), [갤럭시 S25 울트라 가격](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/), [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/)에서 확인하세요.
+모델별 출고가와 용량별 차이는 [아이폰18 프로 가격](https://note.allthatphone.com/iphone-18-pro-price-spec/), [갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/), [갤럭시 S25 울트라 가격](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/), [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/)에서 확인하세요.
 
 ## 서울 성지 시세가 크게 움직인 6번의 때 — 현장 보도로 본 기록
 
@@ -123,7 +123,7 @@ sources:
 | 제조사·유통 행사 기간 | 할부원금이 아니라 환급·상품권으로 혜택이 붙음(2026년 6~7월) | 행사 혜택은 시세표 금액과 따로 계산(받는 시점·형태 확인) |
 | 사건이 없는 평시(12월 지금) | 12/2→12/7 닷새 동안 28줄 중 21줄 같은 값, 움직인 건 KT 일부 | 이미 0원·저가 줄이 있는 모델은 기다릴 이유가 작음 — 같은 조건으로 오늘 값만 확인 |
 
-시세가 매일 조금씩 바뀌는 구조(판매장려금 일 단위 변동)와 비교 7칸은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에 따로 정리했습니다. 이 글은 서울에서 시세표를 들고 '지금 살지, 언제 다시 볼지'를 정하는 데 집중합니다.
+시세가 매일 조금씩 바뀌는 구조(판매장려금 일 단위 변동)와 비교 7칸은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에 따로 정리했습니다. 이 글은 서울에서 시세표를 들고 '지금 살지, 언제 다시 볼지'를 정하는 데 집중합니다.
 
 ## 서울에서 이 시세표로 매장 견적을 비교하는 4단계
 
@@ -134,7 +134,7 @@ sources:
 | 3 | 받은 견적에 요금제 유지 기간·부가서비스·카드 조건이 붙었는지 확인하고, 붙었다면 그 비용을 더해 위 줄과 비교 | "부가서비스·제휴카드 없이 하면 얼마인가요? 요금제는 몇 개월 유지인가요?" |
 | 4 | 개통 당일 계약서 할부원금이 문자 견적과 같은지 확인 | "계약서에 할부원금과 추가지원금이 적혀 있나요?" |
 
-3단계의 '할부원금 + 의무 기간 요금' 계산 예시는 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에, 개통 당일 확인할 것은 [신림 성지 개통 당일 체크리스트](https://allthatphone.github.io/sillim-phone-seongji-guide/)에 있습니다. 서울 안에서도 매장까지 가기 어렵다면 [온라인 휴대폰 성지 이용법](https://allthatphone.github.io/online-phone-seongji-guide/)의 택배 개통 절차를 보세요.
+3단계의 '할부원금 + 의무 기간 요금' 계산 예시는 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에, 개통 당일 확인할 것은 [신림 성지 개통 당일 체크리스트](https://note.allthatphone.com/sillim-phone-seongji-guide/)에 있습니다. 서울 안에서도 매장까지 가기 어렵다면 [온라인 휴대폰 성지 이용법](https://note.allthatphone.com/online-phone-seongji-guide/)의 택배 개통 절차를 보세요.
 
 ## 서울 성지 시세는 다른 지역과 다를까
 
@@ -144,7 +144,7 @@ sources:
 | 그런데 왜 매장마다 다른가 | 판매점 추가지원금은 통신사 판매장려금에서 나오고, 장려금 정책은 매장·날짜마다 다름. 신도림 상인은 단통법 폐지 뒤 장려금 정책이 온라인으로 옮겨 갔다고 봄(디지털데일리 2025-09-12) | 서울 오프라인 견적과 온라인·택배 견적을 같은 날 함께 받아 봄 |
 | 계약서에 무엇이 적혀야 하나 | 페이백을 포함한 모든 지원금은 계약서에 적어야 하고, 단통법 폐지 뒤 새 계약서에는 지원금 주체·조건·위약금이 적힘(뉴시스 2025-07-18, 경향신문 2025-07-27) | 구두 약속(나중에 돌려준다는 현금)은 비교 금액에서 뺌 |
 
-지역별 지원금 수준을 방통위 조사값으로 본 내용은 [부산 휴대폰 성지 찾는 순서](https://allthatphone.github.io/busan-phone-seongji-guide/)에 있습니다. 성지라는 말의 뜻과 은어는 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)을 보세요.
+지역별 지원금 수준을 방통위 조사값으로 본 내용은 [부산 휴대폰 성지 찾는 순서](https://note.allthatphone.com/busan-phone-seongji-guide/)에 있습니다. 성지라는 말의 뜻과 은어는 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/)을 보세요.
 
 ## 자주 막히는 지점
 
@@ -152,9 +152,9 @@ sources:
 |---|---|---|
 | 서울 시세표 금액으로 개통이 안 됨 | 기준일이 지났거나 조건 한 칸(가입 유형·요금제)이 다름 | 시세표 줄의 기준일과 조건을 그대로 문자로 보내 오늘 값을 다시 받음 |
 | 같은 아이폰17인데 출고가가 두 가지 | 인상 전·후 가격표가 함께 남아 있음 | 출고가가 같은 줄끼리만 할부원금 비교 |
-| 0원 견적인데 첫 달 요금이 큼 | 고가 요금제 유지 조건 | 월 요금 × 유지 개월을 더해 비교([공짜폰 조건 계산](https://allthatphone.github.io/free-phone-guide/)) |
+| 0원 견적인데 첫 달 요금이 큼 | 고가 요금제 유지 조건 | 월 요금 × 유지 개월을 더해 비교([공짜폰 조건 계산](https://note.allthatphone.com/free-phone-guide/)) |
 | '증빙서류 필요' 줄 | 소득활동 특판 등 별도 자격 조건 | 서류를 낼 수 없으면 그 줄은 비교에서 뺌 |
-| 기기변경 줄이 없는 모델 | 가격표에 번호이동 조건만 있음 | 기기변경으로 받을 값은 따로 요청(통신사 공시지원금은 [공시지원금 조회 방법](https://allthatphone.github.io/subsidy-lookup-guide/)으로 확인) |
+| 기기변경 줄이 없는 모델 | 가격표에 번호이동 조건만 있음 | 기기변경으로 받을 값은 따로 요청(통신사 공시지원금은 [공시지원금 조회 방법](https://note.allthatphone.com/subsidy-lookup-guide/)으로 확인) |
 | 행사 환급을 할부원금에서 빼서 계산함 | 상품권·환급은 받는 시점과 형태가 다름 | 할부원금과 행사 혜택은 따로 적어 두고 받은 뒤에 합산 |
 
 ## 정리
@@ -162,4 +162,4 @@ sources:
 - 서울 휴대폰 성지 시세표는 **조건이 붙은 줄**만 비교에 씁니다. 12월 7일 기준 갤럭시 S26 256GB는 KT·LG U+ 번호이동 0원, 아이폰18 프로 256GB는 LG U+ 86만 1,000원, S26 울트라 256GB는 KT 43만 7,400원입니다.
 - 12월 2일→7일 사이 움직인 줄은 28줄 중 5줄(KT 4·SKT 1)뿐이었습니다. 평시에는 기다리기보다 같은 조건으로 오늘 값을 확인하는 편이 빠릅니다.
 - 서울 성지 시세가 크게 움직인 때는 공통지원금 인상·경쟁사 위약금 면제·제조사 행사 같은 사건이 있을 때였습니다.
-- 최신 택배 공동구매 값은 [실구매가 표](https://allthatphone.github.io/group-buy-prices/)에서, 서울 입점 매장 시세는 올댓폰 카페 인증 시세표에서 확인하세요.
+- 최신 택배 공동구매 값은 [실구매가 표](https://note.allthatphone.com/group-buy-prices/)에서, 서울 입점 매장 시세는 올댓폰 카페 인증 시세표에서 확인하세요.

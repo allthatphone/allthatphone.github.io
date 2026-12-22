@@ -54,7 +54,7 @@ sources:
 
 **한 줄 결론: 휴대폰 온라인 개통은 '주문 → 서류 심사 → 배송 → 셀프개통' 4단계이고, 늦어지는 지점은 거의 항상 '심사 완료 시각'과 '셀프개통 처리 시간'입니다.** SK텔레콤은 월~토 오후 6시 전에 심사가 끝나야 당일 배송되고, KT 유심 셀프개통은 번호이동이 오전 10시~오후 8시에만 처리됩니다. 이 두 시각만 알고 주문하면 "폰은 왔는데 개통이 안 된다"는 상황 대부분을 피할 수 있습니다.
 
-준비물(신분증·추가 본인 확인)과 개통 종류별 차이는 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 먼저 정리했습니다. 이 글은 **통신사 공식 온라인몰에서 사서 집에서 개통하는 경우**만, 통신사별 시간표와 막히는 지점 위주로 다룹니다.
+준비물(신분증·추가 본인 확인)과 개통 종류별 차이는 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 먼저 정리했습니다. 이 글은 **통신사 공식 온라인몰에서 사서 집에서 개통하는 경우**만, 통신사별 시간표와 막히는 지점 위주로 다룹니다.
 
 ## 휴대폰 온라인 개통 vs 매장 개통 — 무엇이 다른가
 
@@ -68,7 +68,7 @@ sources:
 | 지원금 | 몰에 표시된 공통지원금·추가지원금 | 매장별로 다름 |
 | 반품 | 미개통·미개봉이면 배송일 포함 7일 내 철회(SKT) | 매장 규정 |
 
-온라인 개통이 매장보다 빠른 경우는 많지 않습니다. 대신 **매장에서 요금제·부가서비스 권유를 받지 않고, 표시된 조건 그대로 산다**는 점이 차이입니다. 실구매가 자체를 비교하려면 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)과 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)을 같이 보세요.
+온라인 개통이 매장보다 빠른 경우는 많지 않습니다. 대신 **매장에서 요금제·부가서비스 권유를 받지 않고, 표시된 조건 그대로 산다**는 점이 차이입니다. 실구매가 자체를 비교하려면 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)과 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)을 같이 보세요.
 
 ## 휴대폰 온라인 개통 4단계 — 단계마다 걸리는 시간
 
@@ -134,7 +134,7 @@ KT 다이렉트샵 화면(2026년 11월 21일 확인)은 **자급제폰·중고�
 | 네이버스토어 | 7,700원(KT 전용 NFC 유심) | 일반 택배 |
 | 편의점 'KT 바로유심' | 8,800원(KT 공용 NFC 유심) | 세븐일레븐·GS25·CU·이마트24 재고 있으면 즉시 |
 
-eSIM을 지원하는 폰이면 유심을 기다리지 않아도 됩니다. KT 안내 기준 지원 기종은 아이폰 XS 이상, 갤럭시 S23 시리즈 이상·Z4 시리즈 이상·A35 시리즈 이상입니다. 아이폰 자급제폰은 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에서 eSIM 전환 순서를 따로 다뤘습니다.
+eSIM을 지원하는 폰이면 유심을 기다리지 않아도 됩니다. KT 안내 기준 지원 기종은 아이폰 XS 이상, 갤럭시 S23 시리즈 이상·Z4 시리즈 이상·A35 시리즈 이상입니다. 아이폰 자급제폰은 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에서 eSIM 전환 순서를 따로 다뤘습니다.
 
 ## LG U+ 온라인 개통 — 유샵(U+Shop)
 
@@ -160,15 +160,15 @@ LG유플러스 공식 온라인몰은 **유샵**입니다. 2021년 1월 LG유플
 | 금요일 밤에 주문했다 | 토요일 오전 심사가 끝나면 토요일에 받을 수 있지만, 토요일 오후로 밀리면 월요일 배송. 급하면 평일 오전 주문 |
 | 번호이동인데 오늘 꼭 써야 한다 | 오전에 주문·심사를 끝내고 당일 배송 선택, 개통은 10~19시 사이 |
 | 데이터 옮기기가 걱정된다 | SKT 행복배송처럼 방문 서비스가 있는 배송을 고르거나 매장 구매 |
-| 자급제폰을 이미 샀다 | 유심(또는 eSIM)만 온라인으로 가입 — [갤럭시 자급제폰 구매 방법](https://allthatphone.github.io/galaxy-unlocked-buy-guide/)·[아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/) |
+| 자급제폰을 이미 샀다 | 유심(또는 eSIM)만 온라인으로 가입 — [갤럭시 자급제폰 구매 방법](https://note.allthatphone.com/galaxy-unlocked-buy-guide/)·[아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/) |
 | 최근 90일 안에 번호를 옮겼다 | 온라인 가입이 막힐 수 있음 — 매장 상담 |
-| 미성년자 명의 | 온라인 셀프개통 대신 매장, 서류는 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/) |
+| 미성년자 명의 | 온라인 셀프개통 대신 매장, 서류는 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/) |
 
-번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/), 통신사별 신청 순서는 [SKT 번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)·[KT 기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)에 있습니다.
+번호이동과 기기변경 중 무엇이 유리한지는 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/), 통신사별 신청 순서는 [SKT 번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)·[KT 기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)에 있습니다.
 
 ## 휴대폰 온라인 개통이 막히는 지점 5가지
 
-1. **가입제한서비스가 켜져 있음** — 2026년 11월 20일부터 개통 때 기본으로 켜집니다. KT는 셀프개통 전에 PASS 앱이나 엠세이퍼에서 온라인 가입 제한을 풀라고 안내합니다. 내 명의 회선 확인은 [휴대폰 개통 조회 방법](https://allthatphone.github.io/phone-line-lookup-guide/) 참고.
+1. **가입제한서비스가 켜져 있음** — 2026년 11월 20일부터 개통 때 기본으로 켜집니다. KT는 셀프개통 전에 PASS 앱이나 엠세이퍼에서 온라인 가입 제한을 풀라고 안내합니다. 내 명의 회선 확인은 [휴대폰 개통 조회 방법](https://note.allthatphone.com/phone-line-lookup-guide/) 참고.
 2. **개통 완료 문자 전에 유심을 넣음** — SKT는 완료 문자를 받은 뒤 넣으라고 안내합니다. 이미 넣었다면 문자 확인 후 다시 재부팅합니다.
 3. **처리 시간 밖에 신청함** — 저녁 8시 이후·일요일 신청은 다음 영업일에 처리됩니다.
 4. **자동 개통을 잊음** — 데이터를 옮기기 전에 자동 개통되면 이전 폰 유심이 끊깁니다. 백업은 폰 받은 날 끝내 두세요.
@@ -176,4 +176,4 @@ LG유플러스 공식 온라인몰은 **유샵**입니다. 2021년 1월 LG유플
 
 ## 모델 가격과 실제 구매가
 
-온라인몰 가격은 출고가에서 몰에 표시된 지원금을 뺀 값입니다. 모델별 출고가는 [아이폰 가격](https://allthatphone.github.io/iphone-price-lineup/)·[갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)·[갤럭시 A17 가격](https://allthatphone.github.io/galaxy-a17-price-spec/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 택배 공동구매도 폰을 받은 뒤 개통하는 구조라 이 글의 '처리 시간·자동 개통' 주의점이 그대로 통합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다. 자세한 방식은 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에 있습니다.
+온라인몰 가격은 출고가에서 몰에 표시된 지원금을 뺀 값입니다. 모델별 출고가는 [아이폰 가격](https://note.allthatphone.com/iphone-price-lineup/)·[갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)·[갤럭시 A17 가격](https://note.allthatphone.com/galaxy-a17-price-spec/)에 정리했습니다. 올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 택배 공동구매도 폰을 받은 뒤 개통하는 구조라 이 글의 '처리 시간·자동 개통' 주의점이 그대로 통합니다. 입점 매장 구매는 매장별 조건이 있을 수 있습니다. 자세한 방식은 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에 있습니다.

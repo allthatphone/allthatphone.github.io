@@ -139,11 +139,11 @@ sources:
 | 출고가 | 29만 7,000원 (2017년) | 168만 3,000원 (256GB, 2026년) |
 | 쓰는 사람 | 통화·문자 위주 | 최신 스마트폰 전체 기능 |
 
-접는 스마트폰 가격은 [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)과 [갤럭시 Z폴드8 가격](https://allthatphone.github.io/galaxy-z-fold8-price-spec/)에 정리했습니다. 일반 스마트폰까지 예산별로 보려면 [가격대별 스마트폰 추천](https://allthatphone.github.io/phone-by-budget/)을 참고하세요.
+접는 스마트폰 가격은 [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)과 [갤럭시 Z폴드8 가격](https://note.allthatphone.com/galaxy-z-fold8-price-spec/)에 정리했습니다. 일반 스마트폰까지 예산별로 보려면 [가격대별 스마트폰 추천](https://note.allthatphone.com/phone-by-budget/)을 참고하세요.
 
 ## 2G폰 대신 LTE 폴더폰을 사야 하는 이유
 
-국내 2G 서비스는 KT 2012년, SK텔레콤 2020년, LG유플러스 2021년 6월 30일 순으로 모두 끝났습니다. 그래서 중고로 '2G 폴더폰'이나 '옛날 폴더폰'을 구해도 지금은 개통이 되지 않습니다. LG유플러스 2G에 남아 있던 019 번호도 이때 함께 쓸 수 없게 됐습니다. 지금 파는 폴더폰은 모두 LTE용이고, 요금제도 LTE 요금제로 가입합니다. 2026년부터는 LTE폰이라도 통화를 3G로 하는(HD Voice 미지원) 구형 모델은 SK텔레콤·KT에서 새로 개통되지 않으니, 개통 가능 여부는 [2G폰개통 방법](https://allthatphone.github.io/folder-phone-activation-guide/)에서 먼저 확인하세요.
+국내 2G 서비스는 KT 2012년, SK텔레콤 2020년, LG유플러스 2021년 6월 30일 순으로 모두 끝났습니다. 그래서 중고로 '2G 폴더폰'이나 '옛날 폴더폰'을 구해도 지금은 개통이 되지 않습니다. LG유플러스 2G에 남아 있던 019 번호도 이때 함께 쓸 수 없게 됐습니다. 지금 파는 폴더폰은 모두 LTE용이고, 요금제도 LTE 요금제로 가입합니다. 2026년부터는 LTE폰이라도 통화를 3G로 하는(HD Voice 미지원) 구형 모델은 SK텔레콤·KT에서 새로 개통되지 않으니, 개통 가능 여부는 [2G폰개통 방법](https://note.allthatphone.com/folder-phone-activation-guide/)에서 먼저 확인하세요.
 
 ## 폴더폰 개통 — 통신사로 살 때와 자급제(공기계)로 살 때
 

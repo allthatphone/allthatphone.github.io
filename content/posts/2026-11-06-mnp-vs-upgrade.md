@@ -96,7 +96,7 @@ sources:
 
 예를 들어(설명용 가정) 번호이동 지원금이 기기변경보다 20만원 많아도, 월 1만원 결합할인을 24개월 잃으면 ②만 24만원이라 오히려 4만원 손해입니다. 반대로 결합할인이 없고 약정도 끝난 회선이면 ②~⑤가 거의 0이라 ①이 그대로 이득이 됩니다.
 
-선택약정 25% 할인을 받고 있는 회선은 ④를 꼭 확인하세요. 할인반환금 구조와 자급제폰으로 바꿀 때의 계산은 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에 정리했습니다.
+선택약정 25% 할인을 받고 있는 회선은 ④를 꼭 확인하세요. 할인반환금 구조와 자급제폰으로 바꿀 때의 계산은 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에 정리했습니다.
 
 ## 이런 분은 기기변경, 이런 분은 번호이동
 
@@ -110,7 +110,7 @@ sources:
 | 요금 체납이 있음 | 기기변경(체납 정리 후) | 체납 중에는 번호이동 대상에서 빠짐 |
 | 자급제폰을 이미 샀음 | 유심 기기변경 | 단말 지원금이 없어 번호이동 이점이 줄어듦, 선택약정으로 요금 할인 |
 
-모델을 먼저 정했다면 출고가부터 확인하세요. 같은 지원금이라도 출고가가 다르면 할부원금이 달라집니다. [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/), [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/)에 용량별 출고가 표가 있습니다.
+모델을 먼저 정했다면 출고가부터 확인하세요. 같은 지원금이라도 출고가가 다르면 할부원금이 달라집니다. [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/), [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/)에 용량별 출고가 표가 있습니다.
 
 ## 번호이동 절차 — 기존 통신사는 따로 해지하지 않는다
 

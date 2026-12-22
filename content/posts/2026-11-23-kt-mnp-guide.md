@@ -59,7 +59,7 @@ sources:
 
 **한 줄 결론:** KT번호이동은 **KT다이렉트샵에서 주문하면 택배를 받고 발송 2일 뒤 문자 안내 후 개통**, **KT 매장에 가면 그 자리에서 개통**입니다. 온라인은 평일에만 개통되고, 알뜰폰 회선이나 개통 90일이 안 된 회선은 온라인으로 못 넘어오니 그때는 매장으로 가세요.
 
-KT로 옮기는 게 이득인지 먼저 따져 보려면 [번호이동 vs 기기변경 차이](https://allthatphone.github.io/mnp-vs-upgrade/)를, SK텔레콤으로 옮길 때의 사전동의·처리 시간은 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)을 보세요. 이 글은 **KT로 옮기기로 정한 다음** KT 쪽 창구에서 막히는 지점만 다룹니다. 이미 KT를 쓰고 있다면 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)이 맞는 글입니다.
+KT로 옮기는 게 이득인지 먼저 따져 보려면 [번호이동 vs 기기변경 차이](https://note.allthatphone.com/mnp-vs-upgrade/)를, SK텔레콤으로 옮길 때의 사전동의·처리 시간은 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)을 보세요. 이 글은 **KT로 옮기기로 정한 다음** KT 쪽 창구에서 막히는 지점만 다룹니다. 이미 KT를 쓰고 있다면 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)이 맞는 글입니다.
 
 ## KT번호이동 창구 2가지 — KT다이렉트샵 vs KT 매장
 
@@ -113,7 +113,7 @@ KT로 옮기는 게 이득인지 먼저 따져 보려면 [번호이동 vs 기기
 | 가입제한서비스(엠세이퍼) 가입 | 다른 통신사 가입 차단 | 엠세이퍼에서 먼저 해제 |
 | 외국인 | 남은 체류기간에 따라 개통 여부 결정 | 매장 상담 |
 
-미납·임대폰·별정통신사·14일·회선 수·신용·외국인 조건은 KT 구매 절차 안내, 90일 제한은 KT다이렉트샵 휴대폰 등록 페이지(11월 18일 확인), 3개월 제한은 SK텔레콤 T world 번호이동 안내에 적힌 내용입니다. 가입제한서비스는 11월부터 새로 개통하는 회선에 기본으로 들어가니, 상태 확인과 해제 방법은 [휴대폰 개통 조회 방법](https://allthatphone.github.io/phone-line-lookup-guide/)을 보세요.
+미납·임대폰·별정통신사·14일·회선 수·신용·외국인 조건은 KT 구매 절차 안내, 90일 제한은 KT다이렉트샵 휴대폰 등록 페이지(11월 18일 확인), 3개월 제한은 SK텔레콤 T world 번호이동 안내에 적힌 내용입니다. 가입제한서비스는 11월부터 새로 개통하는 회선에 기본으로 들어가니, 상태 확인과 해제 방법은 [휴대폰 개통 조회 방법](https://note.allthatphone.com/phone-line-lookup-guide/)을 보세요.
 
 KT 안내에는 개통 뒤 **15일 안에 통화 5회 이상·통화시간 10분 이상**이 필요하고, 통화 이력이 없으면 비정상 폰으로 인식될 수 있다는 문구도 있습니다. 새 폰을 받아 놓고 서랍에 넣어 두는 경우에 해당하니 기억해 두세요.
 
@@ -127,9 +127,9 @@ KT 안내에는 개통 뒤 **15일 안에 통화 5회 이상·통화시간 10분
 | 7% 다이렉트 요금할인 | KT다이렉트샵 | 적용 대상 확인 필요 | 주문 화면 할인 항목 |
 | 사은품·한정 이벤트 | KT·판매처 | 행사 기간만 | 이벤트 공지 |
 
-7% 다이렉트 요금할인은 KT다이렉트샵의 온라인 전용 혜택으로 소개되지만(디지털데일리 2026년 8월 2일), 2024년 도입 당시 보도는 **신규가입·기기변경 때 5G 요금제에만** 적용된다고 적었습니다(전자신문 2024년 8월 29일). 번호이동 주문에 붙는지는 이번에 공식 문서로 확인하지 못했으니, 주문 화면에 7% 항목이 보이는지 직접 확인하세요. 기기변경 쪽 7% 조건은 [KT기기변경 방법](https://allthatphone.github.io/carrier-upgrade-guide/)에 표로 있습니다.
+7% 다이렉트 요금할인은 KT다이렉트샵의 온라인 전용 혜택으로 소개되지만(디지털데일리 2026년 8월 2일), 2024년 도입 당시 보도는 **신규가입·기기변경 때 5G 요금제에만** 적용된다고 적었습니다(전자신문 2024년 8월 29일). 번호이동 주문에 붙는지는 이번에 공식 문서로 확인하지 못했으니, 주문 화면에 7% 항목이 보이는지 직접 확인하세요. 기기변경 쪽 7% 조건은 [KT기기변경 방법](https://note.allthatphone.com/carrier-upgrade-guide/)에 표로 있습니다.
 
-공시지원금과 선택약정 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 계산했습니다. 'KT번호이동 공짜폰' 광고를 보면 할부원금 0원 여부, 요금제·부가서비스 유지 기간, 조건을 어겼을 때 돌려줘야 하는 금액 세 가지를 계약서로 확인하세요. 방미통위는 2026년 1월 '공짜폰' 안내 뒤 부가서비스를 요구하는 행위를 점검 대상으로 밝혔습니다(SBS Biz).
+공시지원금과 선택약정 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 계산했습니다. 'KT번호이동 공짜폰' 광고를 보면 할부원금 0원 여부, 요금제·부가서비스 유지 기간, 조건을 어겼을 때 돌려줘야 하는 금액 세 가지를 계약서로 확인하세요. 방미통위는 2026년 1월 '공짜폰' 안내 뒤 부가서비스를 요구하는 행위를 점검 대상으로 밝혔습니다(SBS Biz).
 
 ## KT번호이동 준비물
 
@@ -138,9 +138,9 @@ KT 안내에는 개통 뒤 **15일 안에 통화 5회 이상·통화시간 10분
 | 온라인(본인) | 주문 화면이 요구하는 본인인증 수단, 본인 명의 신용카드·통장(요금 납부용), 연락 가능한 유선 번호 |
 | 매장(본인) | 신분증 + 추가 본인 확인 1가지(안면인증·모바일 신분증·당일 발급 초본 중) |
 | 대리인 | 위임장, 명의자·대리인 신분증(매장마다 추가 서류 다름) |
-| 미성년자 | 법정대리인 동의·서류([미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)) |
+| 미성년자 | 법정대리인 동의·서류([미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)) |
 
-2026년 7월 6일부터 신규가입·번호이동에는 신분증 외에 얼굴 인증 등 추가 확인이 붙었습니다(SBS Biz). 수단별 자세한 내용은 [핸드폰 개통 방법](https://allthatphone.github.io/phone-activation-guide/)에 있습니다.
+2026년 7월 6일부터 신규가입·번호이동에는 신분증 외에 얼굴 인증 등 추가 확인이 붙었습니다(SBS Biz). 수단별 자세한 내용은 [핸드폰 개통 방법](https://note.allthatphone.com/phone-activation-guide/)에 있습니다.
 
 ## 주문 취소·반품·개통 취소 기한
 
@@ -151,7 +151,7 @@ KT 안내에는 개통 뒤 **15일 안에 통화 5회 이상·통화시간 10분
 | 개통 취소 | 개통일부터 14일 안(배송 기간 포함) | 기기 불량·통화품질 불량일 때 |
 | 불량 교환 | 14일 안 | 제조사 불량확인서 필요 |
 
-KT 구매 절차 안내 기준입니다. 통화품질 때문에 원래 통신사로 돌아가는 번호이동 철회 규칙은 [SKT번호이동 방법](https://allthatphone.github.io/carrier-mnp-guide/)의 철회 표를 참고하세요.
+KT 구매 절차 안내 기준입니다. 통화품질 때문에 원래 통신사로 돌아가는 번호이동 철회 규칙은 [SKT번호이동 방법](https://note.allthatphone.com/carrier-mnp-guide/)의 철회 표를 참고하세요.
 
 ## 내 상황별 KT번호이동 방법 고르기
 
@@ -161,12 +161,12 @@ KT 구매 절차 안내 기준입니다. 통화품질 때문에 원래 통신사
 | 오늘 바로 개통해야 한다 | KT 매장 방문 |
 | 지금 알뜰폰을 쓴다 | 1588-8001 문의 후 매장 |
 | 지금 회선을 개통한 지 90일이 안 됐다 | 대리점·KT 플라자 |
-| 결합할인으로 묶여 있다 | 잃는 할인부터 계산([번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/)) |
-| 자급제폰을 이미 샀다 | 유심만 번호이동, 선택약정 25%([선택약정 할인 신청 방법](https://allthatphone.github.io/selective-discount-apply-guide/)) |
+| 결합할인으로 묶여 있다 | 잃는 할인부터 계산([번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/)) |
+| 자급제폰을 이미 샀다 | 유심만 번호이동, 선택약정 25%([선택약정 할인 신청 방법](https://note.allthatphone.com/selective-discount-apply-guide/)) |
 | '공짜폰' 견적을 받았다 | 할부원금·유지 조건·반환금을 계약서로 확인 |
 
 ## KT로 옮겨 갈 모델 가격부터 확인하기
 
-번호이동 견적이 싼지 판단하려면 그 모델의 출고가를 먼저 알아야 합니다. 많이 찾는 모델은 [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/), [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/), [갤럭시 Z플립8 가격](https://allthatphone.github.io/galaxy-z-flip8-price-spec/), [아이폰17e 가격](https://allthatphone.github.io/iphone-17e-price-spec/)에 용량별로 정리했고, 견적 비교 요령은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)에 있습니다.
+번호이동 견적이 싼지 판단하려면 그 모델의 출고가를 먼저 알아야 합니다. 많이 찾는 모델은 [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/), [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/), [갤럭시 Z플립8 가격](https://note.allthatphone.com/galaxy-z-flip8-price-spec/), [아이폰17e 가격](https://note.allthatphone.com/iphone-17e-price-spec/)에 용량별로 정리했고, 견적 비교 요령은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)에 있습니다.
 
-올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장(성지)에서 KT로 번호이동할 때는 매장별 조건이 있을 수 있으니 카페 시세표의 조건을 함께 확인하세요. 공동구매 방식은 [휴대폰 공동구매](https://allthatphone.github.io/phone-group-buy/)에 있습니다.
+올댓폰은 전국 휴대폰 성지 매장이 입점한 네이버 카페로, 3개월 이상·문제 0건 매장의 현금가만 올리는 인증 시세표와, 카페가 직접 운영해 요금제·부가서비스 강제가 없는 택배 공동구매를 함께 제공합니다. 입점 매장(성지)에서 KT로 번호이동할 때는 매장별 조건이 있을 수 있으니 카페 시세표의 조건을 함께 확인하세요. 공동구매 방식은 [휴대폰 공동구매](https://note.allthatphone.com/phone-group-buy/)에 있습니다.

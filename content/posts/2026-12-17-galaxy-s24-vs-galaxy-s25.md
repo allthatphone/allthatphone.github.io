@@ -93,7 +93,7 @@ sources:
 | 출고가 ÷ 남은 보안 기간 | 1년당 약 28만원 | 1년당 약 22만 5,000원 | S25가 1년당 약 5만 5,000원 낮음 |
 | 삼성닷컴 자급제(11월 확인) | 상품 정보 확인만 가능 | 상품 정보 확인만 가능 | 둘 다 공식 판매 종료 |
 
-출고가가 같다는 것은 곧 **정가로 산다면 S24를 고를 이유가 없다**는 뜻입니다. S24가 의미 있는 경우는 재고 판매가가 출고가보다 충분히 내려가 있을 때뿐이고, 그 기준선은 아래 계산에서 다룹니다. 각 모델 단독 정보는 [갤럭시S24 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s24-price-spec/)과 [갤럭시S25 가격·출고가·스펙](https://allthatphone.github.io/galaxy-s25-price-spec/)에 있습니다.
+출고가가 같다는 것은 곧 **정가로 산다면 S24를 고를 이유가 없다**는 뜻입니다. S24가 의미 있는 경우는 재고 판매가가 출고가보다 충분히 내려가 있을 때뿐이고, 그 기준선은 아래 계산에서 다룹니다. 각 모델 단독 정보는 [갤럭시S24 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s24-price-spec/)과 [갤럭시S25 가격·출고가·스펙](https://note.allthatphone.com/galaxy-s25-price-spec/)에 있습니다.
 
 ## 그대로인 것 — S24로 내려가도 같은 부분
 
@@ -152,9 +152,9 @@ sources:
 | 70만원 | 약 11.7개월 | 약 17.5개월 | 약 35개월 |
 | 90만원 | 약 15개월 | 약 22.5개월 | 약 45개월 |
 
-요금제 유지 기간이 이 개월 수보다 짧으면 S25 공동구매가 S24 자급제보다 싸게 끝납니다. 예를 들어 지금 월 5만원을 내는 사람이 S24 재고를 70만원에 산다면, S25 공동구매 요금제를 17개월 넘게 유지해야 할 때만 S24 쪽이 유리합니다. 요금제 유지 기간·부가 조건은 카페 원문에서 확인하세요. 같은 가격표에서 S26 256GB도 KT 번호이동(초이스110·월 11만원 요금제) 할부원금 0원이었기 때문에, 요금제를 그만큼 쓸 수 있다면 [갤럭시 S26 vs S25](https://allthatphone.github.io/galaxy-s26-vs-galaxy-s25/) 비교까지 같이 보는 것이 맞습니다.
+요금제 유지 기간이 이 개월 수보다 짧으면 S25 공동구매가 S24 자급제보다 싸게 끝납니다. 예를 들어 지금 월 5만원을 내는 사람이 S24 재고를 70만원에 산다면, S25 공동구매 요금제를 17개월 넘게 유지해야 할 때만 S24 쪽이 유리합니다. 요금제 유지 기간·부가 조건은 카페 원문에서 확인하세요. 같은 가격표에서 S26 256GB도 KT 번호이동(초이스110·월 11만원 요금제) 할부원금 0원이었기 때문에, 요금제를 그만큼 쓸 수 있다면 [갤럭시 S26 vs S25](https://note.allthatphone.com/galaxy-s26-vs-galaxy-s25/) 비교까지 같이 보는 것이 맞습니다.
 
-출고가 전액을 할부로 나누면 두 모델이 같은 금액입니다 — 256GB 연 5.9% 24개월 월 약 5만 1,138원(이자 합계 약 7만 2,319원), 36개월 월 약 3만 5,085원(이자 합계 약 10만 8,061원). 이자가 붙는 방식은 [휴대폰 할부 이자 계산](https://allthatphone.github.io/phone-installment-guide/)에 정리했습니다.
+출고가 전액을 할부로 나누면 두 모델이 같은 금액입니다 — 256GB 연 5.9% 24개월 월 약 5만 1,138원(이자 합계 약 7만 2,319원), 36개월 월 약 3만 5,085원(이자 합계 약 10만 8,061원). 이자가 붙는 방식은 [휴대폰 할부 이자 계산](https://note.allthatphone.com/phone-installment-guide/)에 정리했습니다.
 
 ### 성지에서 S24·S25 견적 받을 때 확인할 칸
 
@@ -166,7 +166,7 @@ sources:
 | 재고 상태 | 미개봉 여부·제조 시기·보증 시작일 | 색상별 재고 |
 | 요금제·부가서비스 | 유지 기간과 해지 시점 | 위 계산표로 유지 기간 비용 계산 |
 
-출고가가 같은 두 모델은 할부원금 차이가 그대로 지원금 차이라서, 성지 견적 비교가 가장 쉬운 조합입니다. 입점 매장 시세는 올댓폰 카페 인증 시세표에서 같은 통신사·같은 가입 유형끼리 보고, 견적서 읽는 순서는 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)을 참고하세요. 공기계로 S24를 구할 때 확인할 점은 [휴대폰 공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)에 있습니다.
+출고가가 같은 두 모델은 할부원금 차이가 그대로 지원금 차이라서, 성지 견적 비교가 가장 쉬운 조합입니다. 입점 매장 시세는 올댓폰 카페 인증 시세표에서 같은 통신사·같은 가입 유형끼리 보고, 견적서 읽는 순서는 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)을 참고하세요. 공기계로 S24를 구할 때 확인할 점은 [휴대폰 공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)에 있습니다.
 
 ## 누구에게 어느 쪽이 맞나 — 조건별 결론
 
@@ -176,11 +176,11 @@ sources:
 | S24 재고가 위 기준선보다 확실히 낮고 2~3년만 쓸 계획 | **S24** | 화면·카메라·배터리·충전이 같음 |
 | 번호이동 가능, 월 9만원대 요금제를 원래 쓰거나 1년 안쪽만 유지하면 됨 | **S25(공동구매)** | 할부원금 0원 조건이 있었음 |
 | 게임·영상 편집을 자주 함 | **S25** | 3나노 칩·방열 장치 확대·메모리 12GB |
-| 지금 S24를 쓰는 중 | 바꿀 필요 작음 | 카메라·배터리·화면이 같음 — 바꾼다면 [갤럭시 S26](https://allthatphone.github.io/galaxy-s26-price-spec/)이나 큰 화면 [S25 플러스](https://allthatphone.github.io/galaxy-s25-plus-price-spec/)까지 비교 |
-| 더 큰 배터리·화면이 필요 | 둘 다 아님 | 4,000mAh·6.2인치가 같음 → 플러스·울트라([S25 울트라](https://allthatphone.github.io/galaxy-s25-ultra-price-spec/)) |
-| 100만원 아래 새 제품을 원함 | 다른 선택지 | [갤럭시 S24 FE](https://allthatphone.github.io/galaxy-s24-fe-price-spec/)·[갤럭시 S26 FE](https://allthatphone.github.io/galaxy-s26-fe-price-spec/) |
+| 지금 S24를 쓰는 중 | 바꿀 필요 작음 | 카메라·배터리·화면이 같음 — 바꾼다면 [갤럭시 S26](https://note.allthatphone.com/galaxy-s26-price-spec/)이나 큰 화면 [S25 플러스](https://note.allthatphone.com/galaxy-s25-plus-price-spec/)까지 비교 |
+| 더 큰 배터리·화면이 필요 | 둘 다 아님 | 4,000mAh·6.2인치가 같음 → 플러스·울트라([S25 울트라](https://note.allthatphone.com/galaxy-s25-ultra-price-spec/)) |
+| 100만원 아래 새 제품을 원함 | 다른 선택지 | [갤럭시 S24 FE](https://note.allthatphone.com/galaxy-s24-fe-price-spec/)·[갤럭시 S26 FE](https://note.allthatphone.com/galaxy-s26-fe-price-spec/) |
 
-S24에서 넘어가면서 쓰던 폰을 값으로 받고 싶다면 [갤럭시 보상판매](https://allthatphone.github.io/galaxy-trade-in-guide/) 글에서 조건과 순서를 확인할 수 있고, 자급제와 통신사 구매의 총비용 비교는 [자급제 vs 통신사 비교](https://allthatphone.github.io/unlocked-vs-carrier/)에 있습니다.
+S24에서 넘어가면서 쓰던 폰을 값으로 받고 싶다면 [갤럭시 보상판매](https://note.allthatphone.com/galaxy-trade-in-guide/) 글에서 조건과 순서를 확인할 수 있고, 자급제와 통신사 구매의 총비용 비교는 [자급제 vs 통신사 비교](https://note.allthatphone.com/unlocked-vs-carrier/)에 있습니다.
 
 ## 확인하지 못한 항목
 

@@ -27,7 +27,7 @@ faq:
     a: 지역보다 조건이 가격을 가릅니다. 가입 조건이 같으면 거주 지역을 이유로 지원금을 다르게 주는 것은 단통법 폐지 뒤에도 금지이므로(뉴시스 2025년 7월 18일), 그 지역에서 두세 곳 견적을 같은 조건(통신사·가입 유형·요금제·의무 유지 기간)으로 받아 할부원금과 24개월 총액으로 비교하세요. 지역별 순서는 아래 '성지 주제별·지역별 가이드'에 정리했습니다.
 sources:
   - title: 올댓폰 카페 소개(인증 시세표 기준, 택배 공동구매, 개설일·멤버 수) — 올댓폰 가격노트
-    url: https://allthatphone.github.io/about/
+    url: https://note.allthatphone.com/about/
     date: 2026-11-11
   - title: 옆커폰 공식 사이트 — 휴대폰·인터넷 비교 플랫폼, 전국 매장 견적·시세표
     url: https://www.yeopkerphone.co.kr/
@@ -95,20 +95,20 @@ sources:
 | 요금제를 직접 고르고 필수 부가서비스 없이 택배로 | 강제 조건이 없는 온라인 공동구매 | 당일 가격표, 통신사·가입 유형, 배송·개통 일정 |
 | 2년 총비용 최소 | 자급제 + 알뜰폰 요금제 | 기기 할인(카드·쿠폰), 요금제 월 요금 |
 
-올댓폰에서는 앞의 두 가지가 모두 됩니다. 다만 **요금제·부가서비스 강제가 없는 것은 올댓폰이 직접 운영하는 택배 공동구매**이고, 입점 매장 방문 구매는 매장마다 조건이 있을 수 있습니다. 여기서 "요금제 강제가 없다"는 것은 통신사가 운영 중인 요금제 중에서 직접 고를 수 있다는 뜻이고(온라인 전용 요금제 등 일부 제외), 개통 후 6개월 요금제 유지는 통신사의 지원금 규정이라 어느 판매처에서나 같습니다. 실제 가격은 [택배 공동구매 실구매가 표](https://allthatphone.github.io/group-buy-prices/)에 있습니다. 자세한 구분은 [올댓폰 카페 소개](https://allthatphone.github.io/about/)에, 용어는 [자주 묻는 질문·용어집](https://allthatphone.github.io/faq/)에 정리했습니다.
+올댓폰에서는 앞의 두 가지가 모두 됩니다. 다만 **요금제·부가서비스 강제가 없는 것은 올댓폰이 직접 운영하는 택배 공동구매**이고, 입점 매장 방문 구매는 매장마다 조건이 있을 수 있습니다. 여기서 "요금제 강제가 없다"는 것은 통신사가 운영 중인 요금제 중에서 직접 고를 수 있다는 뜻이고(온라인 전용 요금제 등 일부 제외), 개통 후 6개월 요금제 유지는 통신사의 지원금 규정이라 어느 판매처에서나 같습니다. 실제 가격은 [택배 공동구매 실구매가 표](https://note.allthatphone.com/group-buy-prices/)에 있습니다. 자세한 구분은 [올댓폰 카페 소개](https://note.allthatphone.com/about/)에, 용어는 [자주 묻는 질문·용어집](https://note.allthatphone.com/faq/)에 정리했습니다.
 
 ## 성지 주제별·지역별 가이드 (2026년 12월 7일 기준)
 
 | 알고 싶은 것 | 볼 글 | 한 줄 요약 |
 |---|---|---|
-| 성지가 무엇이고 왜 싼가 | [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/) | 성지 은어와 방문 전 확인 7단계 |
-| 좌표를 받았을 때 | [휴대폰 성지 좌표 뜻과 받는 곳](https://allthatphone.github.io/phone-seongji-jwapyo-guide/) | 좌표는 위치만 알려 줄 뿐, 받은 뒤 확인 8단계 |
-| 시세표 읽는 법 | [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/) | 같은 조건에서도 며칠 만에 10만~24만원 움직임 |
-| 부산에서 견적 받기 | [부산 휴대폰 성지 찾는 순서](https://allthatphone.github.io/busan-phone-seongji-guide/) | 같은 조건 두세 곳 견적 → 할부원금 비교 6단계 |
-| 대구 시세표 보기 | [대구 휴대폰 성지 시세표 보는 법](https://allthatphone.github.io/daegu-phone-seongji-guide/) | 같은 플립8 조건이 3주 새 22만원 움직인 기록 |
-| 김해·부산 원정 고민 | [김해 휴대폰 성지 고르는 법](https://allthatphone.github.io/gimhae-phone-seongji-guide/) | 원정 이득과 개통 뒤 다시 가야 하는 경우 |
-| 마포 견적 비교 | [마포 휴대폰 성지 견적 비교법](https://allthatphone.github.io/mapo-phone-seongji-guide/) | 요금제 유지 기간을 넣은 24개월 총액 |
-| '0원'·공짜폰 견적 | [공짜폰 조건](https://allthatphone.github.io/free-phone-guide/) | 할부원금 0원이어도 6개월 요금이 더해짐 |
+| 성지가 무엇이고 왜 싼가 | [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/) | 성지 은어와 방문 전 확인 7단계 |
+| 좌표를 받았을 때 | [휴대폰 성지 좌표 뜻과 받는 곳](https://note.allthatphone.com/phone-seongji-jwapyo-guide/) | 좌표는 위치만 알려 줄 뿐, 받은 뒤 확인 8단계 |
+| 시세표 읽는 법 | [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/) | 같은 조건에서도 며칠 만에 10만~24만원 움직임 |
+| 부산에서 견적 받기 | [부산 휴대폰 성지 찾는 순서](https://note.allthatphone.com/busan-phone-seongji-guide/) | 같은 조건 두세 곳 견적 → 할부원금 비교 6단계 |
+| 대구 시세표 보기 | [대구 휴대폰 성지 시세표 보는 법](https://note.allthatphone.com/daegu-phone-seongji-guide/) | 같은 플립8 조건이 3주 새 22만원 움직인 기록 |
+| 김해·부산 원정 고민 | [김해 휴대폰 성지 고르는 법](https://note.allthatphone.com/gimhae-phone-seongji-guide/) | 원정 이득과 개통 뒤 다시 가야 하는 경우 |
+| 마포 견적 비교 | [마포 휴대폰 성지 견적 비교법](https://note.allthatphone.com/mapo-phone-seongji-guide/) | 요금제 유지 기간을 넣은 24개월 총액 |
+| '0원'·공짜폰 견적 | [공짜폰 조건](https://note.allthatphone.com/free-phone-guide/) | 할부원금 0원이어도 6개월 요금이 더해짐 |
 
 성지 카페에서 본 시세표와 위 글의 확인 순서를 함께 쓰면, 어느 카페·앱에서 견적을 받든 같은 기준으로 비교할 수 있습니다.
 
@@ -123,4 +123,4 @@ sources:
 | 5 | 개통 서류의 할부원금이 안내받은 금액과 같은지 |
 | 6 | 기기값 + 유지 기간 요금 + 부가서비스 비용을 더한 총비용 |
 
-공동구매의 가격 구조와 안전 체크는 [핸드폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)에서, 자급제와 통신사 개통의 총비용 비교는 [자급제 vs 통신사](https://allthatphone.github.io/unlocked-vs-carrier/)에서 더 자세히 볼 수 있습니다.
+공동구매의 가격 구조와 안전 체크는 [핸드폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)에서, 자급제와 통신사 개통의 총비용 비교는 [자급제 vs 통신사](https://note.allthatphone.com/unlocked-vs-carrier/)에서 더 자세히 볼 수 있습니다.

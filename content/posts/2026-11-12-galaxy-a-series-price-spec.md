@@ -128,7 +128,7 @@ sources:
 | A37 5G | 갤럭시 A37 5G (그대로) | 자급제·통신 3사 |
 | A57 5G | 일반판 국내 출시 발표 없음 — 퀀텀7을 A57 기반으로 소개한 해외 보도 있음 | SKT 전용(퀀텀7) |
 
-A 뒤 숫자는 클수록 윗급입니다. 국내에서는 17과 37만 일반판으로 나오고, 27·57급은 통신사 한 곳이 이름을 바꿔 파는 구조가 이어지고 있습니다. 2025년에도 A56이 SKT 전용으로 나왔다고 딜사이트가 짚었습니다. 키즈폰 세 모델의 차이는 [키즈폰 가격](https://allthatphone.github.io/kids-phone-price-spec/) 글에서 따로 비교했습니다.
+A 뒤 숫자는 클수록 윗급입니다. 국내에서는 17과 37만 일반판으로 나오고, 27·57급은 통신사 한 곳이 이름을 바꿔 파는 구조가 이어지고 있습니다. 2025년에도 A56이 SKT 전용으로 나왔다고 딜사이트가 짚었습니다. 키즈폰 세 모델의 차이는 [키즈폰 가격](https://note.allthatphone.com/kids-phone-price-spec/) 글에서 따로 비교했습니다.
 
 ## A17 LTE vs A37 vs 퀀텀7 — 공식 발표로 확인되는 차이
 
@@ -145,7 +145,7 @@ A 뒤 숫자는 클수록 윗급입니다. 국내에서는 17과 37만 일반판
 | 업데이트 | OS 6회 · 보안 6년 | OS 6회 · 보안 6년 | 발표문 미기재 |
 | 판매처 | 삼성닷컴·삼성스토어·통신 3사·오픈마켓 | 삼성닷컴·삼성스토어·통신 3사 | T다이렉트샵·T월드 매장 |
 
-A17 LTE와 A37은 **화면 크기·배터리·업데이트 기간이 같고**, 27만 9,400원 차이는 5G·120Hz 화면·IP68 방수에서 나옵니다. 퀀텀7은 SKT 발표문 기준으로 더 얇고 가벼우며 45W 충전을 지원하지만, 화면·프로세서·배터리는 공식 발표문에 적혀 있지 않아 비교표에서 비웠습니다. A37 한 모델만 자세히 보려면 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/) 글에 A36 대비 인상폭과 128GB 용량 판단까지 정리했습니다.
+A17 LTE와 A37은 **화면 크기·배터리·업데이트 기간이 같고**, 27만 9,400원 차이는 5G·120Hz 화면·IP68 방수에서 나옵니다. 퀀텀7은 SKT 발표문 기준으로 더 얇고 가벼우며 45W 충전을 지원하지만, 화면·프로세서·배터리는 공식 발표문에 적혀 있지 않아 비교표에서 비웠습니다. A37 한 모델만 자세히 보려면 [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/) 글에 A36 대비 인상폭과 128GB 용량 판단까지 정리했습니다.
 
 ## 통신사 할부로 사면 — 모델별 24·36개월 월 납부와 이자
 
@@ -160,7 +160,7 @@ A17 LTE와 A37은 **화면 크기·배터리·업데이트 기간이 같고**, 2
 | 갤럭시 A37 | 59만 8,400원 | 2만 6,494원 | 3만 7,468원 | 1만 8,177원 | 5만 5,986원 |
 | SKT 퀀텀7 | 71만 7,200원 | 3만 1,754원 | 4만 4,906원 | 2만 1,786원 | 6만 7,101원 |
 
-일반판(A17 LTE·A37)은 자급제로 사서 카드 무이자 할부를 쓰면 이 이자가 없어지고, 통신사 구매는 공시지원금이나 선택약정(요금 25% 할인)이 붙는 대신 요금제 유지 조건이 생깁니다. 계산 방식은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/), 두 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/) 글을 보세요.
+일반판(A17 LTE·A37)은 자급제로 사서 카드 무이자 할부를 쓰면 이 이자가 없어지고, 통신사 구매는 공시지원금이나 선택약정(요금 25% 할인)이 붙는 대신 요금제 유지 조건이 생깁니다. 계산 방식은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/), 두 할인 중 무엇이 나은지는 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/) 글을 보세요.
 
 ## 고르는 순서 — 질문 3개로 좁히기
 
@@ -170,21 +170,21 @@ A17 LTE와 A37은 **화면 크기·배터리·업데이트 기간이 같고**, 2
 | 2 | 통신사를 그대로 둘 건가, 자급제로 살 건가 | 자급제·통신사 자유 → A37. 통신사 유지 → 3번으로 |
 | 3 | 내 통신사 전용판이 있는가 | SKT → 와이드9 또는 퀀텀7, KT → 점프5, LG U+ → 버디5와 A37 견적 비교 |
 
-통신사 전용판은 같은 통신사 기기변경이나 그 통신사로 번호이동할 때만 살 수 있습니다. 통신사를 옮길 계획이면 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) 글로 어느 쪽 지원금이 큰지 먼저 보고, 자급제가 맞는지 헷갈리면 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/) 글의 계산표를 쓰면 됩니다.
+통신사 전용판은 같은 통신사 기기변경이나 그 통신사로 번호이동할 때만 살 수 있습니다. 통신사를 옮길 계획이면 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) 글로 어느 쪽 지원금이 큰지 먼저 보고, 자급제가 맞는지 헷갈리면 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/) 글의 계산표를 쓰면 됩니다.
 
 ## 조건별 결론 — 이런 분은 이 모델
 
 | 이런 분 | 결론 | 이유 |
 |---|---|---|
 | 통화·카톡·유튜브 위주, LTE 요금제 | 갤럭시 A17 LTE | 가장 낮은 31만 9,000원, 화면·배터리는 A37과 같음 |
-| 부모님폰 | A17 LTE 또는 통신사 전용판 | 쉬운 사용 모드 지원, 자세한 비교는 [효도폰 가격](https://allthatphone.github.io/senior-phone-price-spec/) |
-| 중고등학생 공부폰 | A17 LTE + 사용 시간 관리 | [공신폰 가격](https://allthatphone.github.io/study-phone-price-spec/) 글의 차단 설정과 함께 |
+| 부모님폰 | A17 LTE 또는 통신사 전용판 | 쉬운 사용 모드 지원, 자세한 비교는 [효도폰 가격](https://note.allthatphone.com/senior-phone-price-spec/) |
+| 중고등학생 공부폰 | A17 LTE + 사용 시간 관리 | [공신폰 가격](https://note.allthatphone.com/study-phone-price-spec/) 글의 차단 설정과 함께 |
 | 5G, 자급제, 3년 이상 쓸 폰 | 갤럭시 A37 | 일반판 유일 5G, IP68, 업데이트 6년 |
 | SKT 유지, 얇고 가벼운 폰 | 퀀텀7 | 6.9mm·179g·45W 충전(SKT 발표) |
 | SKT 유지, 가격 우선 | 와이드9 | 전용판 중 가장 낮은 46만 9,700원 |
-| 60만원으로 부족, 카메라·성능 중요 | A 시리즈 대신 S26 FE·S26 | [갤럭시 S26 가격](https://allthatphone.github.io/galaxy-s26-price-spec/)과 비교 |
+| 60만원으로 부족, 카메라·성능 중요 | A 시리즈 대신 S26 FE·S26 | [갤럭시 S26 가격](https://note.allthatphone.com/galaxy-s26-price-spec/)과 비교 |
 
-가격대 전체에서 아이폰까지 놓고 보려면 [스마트폰 추천(가격대별)](https://allthatphone.github.io/phone-by-budget/) 글을, 새 자급제 대신 중고 공기계를 고민 중이면 [휴대폰 공기계 구매 가이드](https://allthatphone.github.io/unlocked-used-guide/)를 참고하세요.
+가격대 전체에서 아이폰까지 놓고 보려면 [스마트폰 추천(가격대별)](https://note.allthatphone.com/phone-by-budget/) 글을, 새 자급제 대신 중고 공기계를 고민 중이면 [휴대폰 공기계 구매 가이드](https://note.allthatphone.com/unlocked-used-guide/)를 참고하세요.
 
 ## 갤럭시 A시리즈 살 때 알아둘 점
 

@@ -54,7 +54,7 @@ sources:
 
 **한 줄 결론:** 핸드폰 개통은 **"번호나 통신사가 바뀌는가"**로 준비물이 갈립니다. 새 번호(신규)·통신사 변경(번호이동)은 2026년 7월 6일부터 신분증 + 추가 본인 확인 1가지가 필요하고, 같은 통신사에서 폰만 바꾸는 기기변경은 예전처럼 신분증 확인으로 끝납니다.
 
-개통은 휴대폰에 회선(전화번호)을 연결해 쓸 수 있게 만드는 절차입니다. 단말을 어디서 살지(자급제·통신사·공동구매)는 개통 방법과 별개라, 아직 정하지 못했다면 [자급제 vs 통신사 구매 비교](https://allthatphone.github.io/unlocked-vs-carrier/)를 먼저 보세요. 아이폰 공기계처럼 단말을 따로 산 경우의 유심·eSIM 단계는 [아이폰 공기계 개통 방법](https://allthatphone.github.io/unlocked-iphone-activation/)에 자세히 있습니다.
+개통은 휴대폰에 회선(전화번호)을 연결해 쓸 수 있게 만드는 절차입니다. 단말을 어디서 살지(자급제·통신사·공동구매)는 개통 방법과 별개라, 아직 정하지 못했다면 [자급제 vs 통신사 구매 비교](https://note.allthatphone.com/unlocked-vs-carrier/)를 먼저 보세요. 아이폰 공기계처럼 단말을 따로 산 경우의 유심·eSIM 단계는 [아이폰 공기계 개통 방법](https://note.allthatphone.com/unlocked-iphone-activation/)에 자세히 있습니다.
 
 ## 핸드폰 개통 방법 — 개통 종류별 준비물 한눈에
 
@@ -64,7 +64,7 @@ sources:
 | 번호이동 | 통신사 변경, 번호 유지 | 필요 | **필요** | 새 통신사 유심 또는 eSIM | 미성년자 글의 통신사별 안내 확인 |
 | 기기변경(같은 통신사) | 단말만 변경 | 필요 | 불필요 | 쓰던 유심 그대로 가능 | 할부 기기변경은 동의 필요 |
 
-추가 본인 확인의 적용 범위(신규·번호이동, 같은 통신사 기기변경 제외)와 '통신 3사·알뜰폰의 매장·온라인 전 채널' 적용은 SBS Biz(7월 6일)·천지일보(6월 30일) 보도가 같습니다. 미성년자 서류는 [미성년자 핸드폰 개통 방법](https://allthatphone.github.io/minor-phone-activation/)에 따로 정리했습니다.
+추가 본인 확인의 적용 범위(신규·번호이동, 같은 통신사 기기변경 제외)와 '통신 3사·알뜰폰의 매장·온라인 전 채널' 적용은 SBS Biz(7월 6일)·천지일보(6월 30일) 보도가 같습니다. 미성년자 서류는 [미성년자 핸드폰 개통 방법](https://note.allthatphone.com/minor-phone-activation/)에 따로 정리했습니다.
 
 ## 휴대폰 신규개통·번호이동 추가 본인 확인 3가지 — 무엇을 고를까
 
@@ -122,18 +122,18 @@ sources:
 | 해지 | 개통 단계에서 거부 가능. 이미 걸린 제한은 엠세이퍼·PASS·카카오뱅크·통신사 직영점에서 본인이 직접, 오전 9시~오후 10시(대리 불가) |
 | 개통에 미치는 영향 | 걸려 있으면 다른 통신사로 번호이동·새 회선 신규가 막힘 → 개통 전에 해제 |
 
-이 제도가 생기면서 "번호이동 신청이 진행되지 않는다"는 경우의 원인이 하나 늘었습니다. 개통 단계에서 막히면 미납·회선 수 제한과 함께 가입제한 여부를 먼저 확인하세요. 조회·해지 순서와 11월 20일 전후 차이는 [휴대폰개통조회 방법](https://allthatphone.github.io/phone-line-lookup-guide/)에 따로 정리했습니다.
+이 제도가 생기면서 "번호이동 신청이 진행되지 않는다"는 경우의 원인이 하나 늘었습니다. 개통 단계에서 막히면 미납·회선 수 제한과 함께 가입제한 여부를 먼저 확인하세요. 조회·해지 순서와 11월 20일 전후 차이는 [휴대폰개통조회 방법](https://note.allthatphone.com/phone-line-lookup-guide/)에 따로 정리했습니다.
 
 ## 조건별 결론
 
 | 이런 경우 | 이렇게 |
 |---|---|
 | 같은 통신사에서 폰만 바꿈 | 기기변경 — 추가 인증 없음, 쓰던 유심 옮기면 바로 |
-| 통신사를 옮겨 지원금을 받고 싶음 | 번호이동 — 신분증 + 추가 확인 1가지, 평일·토요일 10:00~20:00 사이에 진행. 조건 비교는 [번호이동 vs 기기변경](https://allthatphone.github.io/mnp-vs-upgrade/) |
+| 통신사를 옮겨 지원금을 받고 싶음 | 번호이동 — 신분증 + 추가 확인 1가지, 평일·토요일 10:00~20:00 사이에 진행. 조건 비교는 [번호이동 vs 기기변경](https://note.allthatphone.com/mnp-vs-upgrade/) |
 | 첫 휴대폰·스마트폰이 없음 | 신규 — 개통 당일 주민등록초본 발급해서 매장 방문 |
 | 얼굴 인증이 싫음 | 모바일 신분증 앱을 미리 발급 |
 | 내 명의 회선이 걱정됨 | 엠세이퍼 가입사실현황조회 → 모르는 회선은 통신사에 신고 → 가입제한 |
-| 개통은 했는데 요금 할인을 고르지 못함 | [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에서 24개월 총액 비교 |
-| 아직 모델을 못 골랐음 | 가격대별 [스마트폰 추천](https://allthatphone.github.io/phone-by-budget/), 보급형은 [갤럭시 A37 가격](https://allthatphone.github.io/galaxy-a37-price-spec/)·아이폰은 [아이폰17 가격](https://allthatphone.github.io/iphone-17-price-spec/) |
+| 개통은 했는데 요금 할인을 고르지 못함 | [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에서 24개월 총액 비교 |
+| 아직 모델을 못 골랐음 | 가격대별 [스마트폰 추천](https://note.allthatphone.com/phone-by-budget/), 보급형은 [갤럭시 A37 가격](https://note.allthatphone.com/galaxy-a37-price-spec/)·아이폰은 [아이폰17 가격](https://note.allthatphone.com/iphone-17-price-spec/) |
 
-개통 절차는 어디서 사든 같지만, 매장 개통은 요금제·부가서비스 조건이 붙는 경우가 많습니다. 단말 구매와 개통을 한 번에 하면서 조건을 비교하고 싶다면 [휴대폰 공동구매란](https://allthatphone.github.io/phone-group-buy/)과 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)을 함께 보세요.
+개통 절차는 어디서 사든 같지만, 매장 개통은 요금제·부가서비스 조건이 붙는 경우가 많습니다. 단말 구매와 개통을 한 번에 하면서 조건을 비교하고 싶다면 [휴대폰 공동구매란](https://note.allthatphone.com/phone-group-buy/)과 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)을 함께 보세요.

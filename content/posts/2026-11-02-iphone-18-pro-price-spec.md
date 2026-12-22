@@ -50,13 +50,13 @@ faq:
   - q: 출고가 그대로 내고 사야 하나요?
     a: 아닙니다. 통신사로 사면 번호이동·기기변경 여부와 지원금 방식(공시지원금 또는 선택약정)에 따라 실제로 내는 할부원금이 출고가보다 낮아질 수 있습니다. 모델별 실제 가격은 공동구매 가격표에서 확인하세요.
   - q: 아이폰18 프로 출시일과 사전예약 기간은 언제였나요?
-    a: 통신 3사 사전예약은 2026년 9월 12일부터 17일까지였고, 국내 출시·개통은 9월 18일(금)이었습니다. 사전예약 혜택은 아이폰 사전예약 방법 글(https://allthatphone.github.io/iphone-preorder-guide/)에 정리했습니다.
+    a: 통신 3사 사전예약은 2026년 9월 12일부터 17일까지였고, 국내 출시·개통은 9월 18일(금)이었습니다. 사전예약 혜택은 아이폰 사전예약 방법 글(https://note.allthatphone.com/iphone-preorder-guide/)에 정리했습니다.
   - q: 아이폰18 프로 공시지원금은 얼마인가요? 선택약정이 나은가요?
     a: 출시일 공시지원금은 통신 3사 공통 최대 45만원으로 발표됐습니다. 선택약정 25%는 24개월 동안 월 요금의 6배를 할인받는 셈이라, 월 7만 5,000원보다 비싼 요금제를 쓰면 선택약정 할인이 45만원보다 커집니다. 지원금은 요금제·시기에 따라 바뀝니다.
   - q: 아이폰18 프로 24개월 할부면 한 달에 얼마인가요?
     a: 출고가 그대로 연 5.9% 할부이자(원리금균등)로 계산하면 256GB 199만원은 월 약 8만 8,100원, 24개월 이자 약 12만 4,600원입니다. 512GB는 월 약 10만 1,400원, 1TB는 월 약 11만 4,700원입니다. 지원금을 받으면 할부원금이 줄어 월 납부액도 줄어듭니다.
   - q: 아이폰18 프로와 갤럭시 S26 울트라는 가격이 얼마나 차이 나나요?
-    a: 256GB 기준 아이폰18 프로 199만원, 갤럭시 S26 울트라 194만 7,000원(2026년 10월 1일 인상 후)으로 아이폰18 프로가 4만 3,000원 비쌉니다. 1TB는 반대로 S26 울트라가 23만 1,500원 비싸며, 용량·화면별 비교는 아이폰18 프로 vs 갤럭시 S26 울트라 글(https://allthatphone.github.io/iphone-18-pro-vs-galaxy-s26-ultra/)에 있습니다.
+    a: 256GB 기준 아이폰18 프로 199만원, 갤럭시 S26 울트라 194만 7,000원(2026년 10월 1일 인상 후)으로 아이폰18 프로가 4만 3,000원 비쌉니다. 1TB는 반대로 S26 울트라가 23만 1,500원 비싸며, 용량·화면별 비교는 아이폰18 프로 vs 갤럭시 S26 울트라 글(https://note.allthatphone.com/iphone-18-pro-vs-galaxy-s26-ultra/)에 있습니다.
   - q: 아이폰18 프로맥스 1TB는 얼마인가요?
     a: 아이폰18 프로맥스 1TB 국내 출고가는 279만원입니다. 2TB는 보도마다 값이 달라(289만원 / 379만원) 확인될 때까지 적지 않았습니다.
 sources:
@@ -114,11 +114,11 @@ sources:
 | 갤럭시 Z폴드8 | 227만 8,100원 | +28만 8,100원 |
 | 아이폰 듀오 | 329만원 | +130만원 |
 
-자세한 비교는 [아이폰17 프로 가격](https://allthatphone.github.io/iphone-17-pro-price-spec/)·[아이폰 에어 가격](https://allthatphone.github.io/iphone-air-price-spec/)·[갤럭시 S26 울트라 가격](https://allthatphone.github.io/galaxy-s26-ultra-price-spec/)·[아이폰 듀오 가격](https://allthatphone.github.io/iphone-duo-price-spec/) 글에 있습니다.
+자세한 비교는 [아이폰17 프로 가격](https://note.allthatphone.com/iphone-17-pro-price-spec/)·[아이폰 에어 가격](https://note.allthatphone.com/iphone-air-price-spec/)·[갤럭시 S26 울트라 가격](https://note.allthatphone.com/galaxy-s26-ultra-price-spec/)·[아이폰 듀오 가격](https://note.allthatphone.com/iphone-duo-price-spec/) 글에 있습니다.
 
 ## 용량별 24개월 할부 월 납부액
 
-지원금 없이 출고가 전액을 24개월 할부(연 5.9%, 원리금균등)로 낼 때의 계산입니다. 통신 3사 할부이자율 산식은 [휴대폰 싸게 사는 법](https://allthatphone.github.io/buy-phone-cheap/)에 정리했습니다.
+지원금 없이 출고가 전액을 24개월 할부(연 5.9%, 원리금균등)로 낼 때의 계산입니다. 통신 3사 할부이자율 산식은 [휴대폰 싸게 사는 법](https://note.allthatphone.com/buy-phone-cheap/)에 정리했습니다.
 
 | 모델·용량 | 출고가 | 월 납부(약) | 24개월 이자(약) |
 |---|---|---|---|
@@ -140,8 +140,8 @@ sources:
 | 9만원 | 54만원 | 선택약정이 유리 |
 | 10만 9,000원 | 65만 4,000원 | 선택약정이 유리 |
 
-실제 공시지원금은 요금제마다 다르게 붙으므로, 내가 쓸 요금제의 지원금 금액을 먼저 확인하고 위 기준선과 비교하세요. 자세한 판단법은 [공시지원금 vs 선택약정](https://allthatphone.github.io/subsidy-vs-discount/)에 있습니다.
+실제 공시지원금은 요금제마다 다르게 붙으므로, 내가 쓸 요금제의 지원금 금액을 먼저 확인하고 위 기준선과 비교하세요. 자세한 판단법은 [공시지원금 vs 선택약정](https://note.allthatphone.com/subsidy-vs-discount/)에 있습니다.
 
 ## 아이폰18 프로를 성지에서 살 때
 
-성지 시세표에 적힌 아이폰18 프로 금액은 통신사·번호이동/기기변경·요금제·의무 유지 기간이 정해진 값이라, 출고가 199만원과 바로 비교하면 안 됩니다. 시세표 칸을 같은 조건으로 맞춰 읽는 법은 [휴대폰 성지 시세 보는 법](https://allthatphone.github.io/phone-seongji-price-guide/)에, '성지'라는 말의 뜻과 방문 전 확인 순서는 [핸드폰 성지 뜻과 찾는 법](https://allthatphone.github.io/phone-seongji-guide/)에 정리했습니다.
+성지 시세표에 적힌 아이폰18 프로 금액은 통신사·번호이동/기기변경·요금제·의무 유지 기간이 정해진 값이라, 출고가 199만원과 바로 비교하면 안 됩니다. 시세표 칸을 같은 조건으로 맞춰 읽는 법은 [휴대폰 성지 시세 보는 법](https://note.allthatphone.com/phone-seongji-price-guide/)에, '성지'라는 말의 뜻과 방문 전 확인 순서는 [핸드폰 성지 뜻과 찾는 법](https://note.allthatphone.com/phone-seongji-guide/)에 정리했습니다.

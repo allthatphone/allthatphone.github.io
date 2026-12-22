@@ -93,7 +93,7 @@ sources:
 
 **한 줄 결론:** 아이폰 출시일은 **"9월 발표 → 다음다음 주 금요일 국내 출시"**로 기억하면 됩니다. 한국은 아이폰16(2024년 9월 20일)부터 미국과 같은 날 아이폰을 받는 1차 출시국이고, 가장 최근 출시는 아이폰 듀오(2026년 10월 23일), 최신 보급형은 아이폰17e(2026년 3월 11일)입니다.
 
-'출시일'을 찾는 이유는 대개 둘입니다. 지금 파는 모델이 얼마나 오래됐는지 알고 싶거나, 다음 모델을 기다릴지 정하려는 것입니다. 이 글은 두 질문에 국내 날짜만으로 답합니다. 모델별 지금 가격은 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/)에, 사전예약 절차는 [아이폰 사전예약 방법](https://allthatphone.github.io/iphone-preorder-guide/)에 따로 있습니다.
+'출시일'을 찾는 이유는 대개 둘입니다. 지금 파는 모델이 얼마나 오래됐는지 알고 싶거나, 다음 모델을 기다릴지 정하려는 것입니다. 이 글은 두 질문에 국내 날짜만으로 답합니다. 모델별 지금 가격은 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/)에, 사전예약 절차는 [아이폰 사전예약 방법](https://note.allthatphone.com/iphone-preorder-guide/)에 따로 있습니다.
 
 ## 아이폰 출시일 모델별 표 — 국내 기준(2020~2026)
 
@@ -146,7 +146,7 @@ sources:
 | 아이폰 에어 | 2025년 9월 | 약 1년 2개월 | 256GB 179만원 | 얇고 가벼운 것 우선 |
 | 아이폰16 | 2024년 9월 | 약 2년 2개월 | 128GB 129만원 | 128GB로 충분, 2년 된 모델도 괜찮음 |
 
-가격은 이 사이트 모델별 글에서 애플 공식 스토어 화면 또는 언론 두 곳 이상으로 확인한 값입니다([아이폰18 프로](https://allthatphone.github.io/iphone-18-pro-price-spec/)·[아이폰17e](https://allthatphone.github.io/iphone-17e-price-spec/)·[아이폰17](https://allthatphone.github.io/iphone-17-price-spec/)·[아이폰16](https://allthatphone.github.io/iphone-16-price-spec/)·[아이폰 듀오](https://allthatphone.github.io/iphone-duo-price-spec/)·[아이폰 에어](https://allthatphone.github.io/iphone-air-price-spec/)). 11월 30일 이 글을 쓰며 스토어 화면을 다시 열지는 않았으니 구매 직전 한 번 더 확인하세요. 아이폰15는 2025년 9월 애플 공식 판매가 끝나 재고로만 남았습니다 — [아이폰15 가격](https://allthatphone.github.io/iphone-15-price-spec/).
+가격은 이 사이트 모델별 글에서 애플 공식 스토어 화면 또는 언론 두 곳 이상으로 확인한 값입니다([아이폰18 프로](https://note.allthatphone.com/iphone-18-pro-price-spec/)·[아이폰17e](https://note.allthatphone.com/iphone-17e-price-spec/)·[아이폰17](https://note.allthatphone.com/iphone-17-price-spec/)·[아이폰16](https://note.allthatphone.com/iphone-16-price-spec/)·[아이폰 듀오](https://note.allthatphone.com/iphone-duo-price-spec/)·[아이폰 에어](https://note.allthatphone.com/iphone-air-price-spec/)). 11월 30일 이 글을 쓰며 스토어 화면을 다시 열지는 않았으니 구매 직전 한 번 더 확인하세요. 아이폰15는 2025년 9월 애플 공식 판매가 끝나 재고로만 남았습니다 — [아이폰15 가격](https://note.allthatphone.com/iphone-15-price-spec/).
 
 ## 다음 모델 기다릴까? — 출시일 기준 3가지 함정
 
@@ -156,7 +156,7 @@ sources:
 | "한국은 몇 주 늦게 나온다" | 아이폰16부터 미국과 같은 날 | 해외 리뷰 보고 기다리는 시간이 없어졌다 |
 | "아이폰18도 9월에 나왔다" | 9월에 나온 건 18 프로·프로맥스(9월 18일)와 듀오(10월 23일), 일반 아이폰18은 공식 발표 없음 | 일반형이 필요하면 지금은 아이폰17이 그 자리 |
 
-출시 직후와 그 뒤의 출고가는 같고, 실제로 달라지는 건 통신사 공시지원금과 판매처 조건입니다. 출시 초 지원금·선택약정 계산은 [아이폰 싸게 사는 방법](https://allthatphone.github.io/iphone-buy-cheap-guide/)에, 애플에서 단말만 사는 경우는 [아이폰 자급제 구매 방법](https://allthatphone.github.io/iphone-unlocked-buy-guide/)에 정리했습니다.
+출시 직후와 그 뒤의 출고가는 같고, 실제로 달라지는 건 통신사 공시지원금과 판매처 조건입니다. 출시 초 지원금·선택약정 계산은 [아이폰 싸게 사는 방법](https://note.allthatphone.com/iphone-buy-cheap-guide/)에, 애플에서 단말만 사는 경우는 [아이폰 자급제 구매 방법](https://note.allthatphone.com/iphone-unlocked-buy-guide/)에 정리했습니다.
 
 ## 조건별 결론
 
@@ -165,5 +165,5 @@ sources:
 | 9월 신모델을 출시일에 받고 싶음 | 9월 초 애플 발표 → 그 주 금요일 밤 사전주문(최근 오후 9시) → 다음 주 금요일 수령 |
 | 보급형 아이폰을 기다림 | 2~3월 e 모델 창(2025년 2월 28일·2026년 3월 11일)을 본다 |
 | 일반 아이폰18을 기다림 | 2026년 11월 30일 기준 공식 발표 없음 — 날짜가 나오기 전까지는 아이폰17과 비교해 판단 |
-| 지금 당장 바꿔야 함 | 출시 1년 안쪽 모델(듀오·18 프로·17e) 중 예산에 맞는 것, 출고가 차이는 [아이폰 가격 총정리](https://allthatphone.github.io/iphone-price-lineup/) |
+| 지금 당장 바꿔야 함 | 출시 1년 안쪽 모델(듀오·18 프로·17e) 중 예산에 맞는 것, 출고가 차이는 [아이폰 가격 총정리](https://note.allthatphone.com/iphone-price-lineup/) |
 | 출시일보다 실제 구매가가 중요 | 출시 뒤 통신사 조건이 정리된 시점에 비교 — 공식 출고가·지원금 기준으로 판매처 견적을 맞춰 보기 |
