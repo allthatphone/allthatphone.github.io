@@ -1456,3 +1456,15 @@ IndexNow: 이 실행 환경에서 api.indexnow.org 연결이 막혀(프록시 40
 우편함: R-016 '막힘'(12/22 20:43 구글 URL 검사 용량 초과 — 로그인 문제 아님) → '대기'로 되돌림 · R-055 '수동' 그대로(J열 확인: 구글 태그 값 불일치로 멈춤 → 12:30 새 값 게시됨, GPT 재실행은 사장님 지시 필요) · R-057(티스토리 /30 네이버 수집 요청) 추가 · 새 글 구글 색인 요청은 넣지 않음(11/16 중단 규칙·새 주소 속성 미등록)
 구조 점검: 구글 색인 3·웹검색 색인 0이 7일 넘게 그대로 — 진행 중인 구조 변경은 6절 12/22 줄(자체 도메인 연결), 판정일 1/5·1/19. 새 안은 만들지 않음
 남은 항목: IndexNow 대기 2 · R-055 재실행(사장님) · 12/24 R-016·R-057 결과 확인
+
+## 2026-12-23 19:52 (자동 발행 예약 실행, PC)
+업무명: 자동 발행 1편 / 대상 모델: 갤럭시 Z플립9(upcoming, head_keyword '갤럭시Z플립9' 2,310·중간) — 확인/보도/모르는 것 표 8행, 플립7·플립8 일정 표 3행, 출고가 흐름 표 2행, 폴더블8 사전예약 조건 표 5행, 조건별 판단 표 5행, 준비 5단계, FAQ 7
+lane: upcoming
+선택 사유: 수요일 19:41 → upcoming. todo 3개 모두 p2 — 검색수 큰 플립9(2,310) > 폴드9(1,880) > 아이폰19(미확인). 직전 upcoming은 아이폰18e(애플)라 겹침 없음
+기준 자료시각: 2026-12-23 19:55~20:05 KST(웹검색 'Galaxy Z Flip 9 launch'·'갤럭시 Z플립9 출시' / 원문 확인: 안드로이드 헤드라인스 12/15(2027년 3분기·7월 가능성, 서버 SKU 등록)·위키트리 12/16(2027년 여름, 폴드9·폴드9 울트라와 함께)·안드로이드 헤드라인스 07/31(2027 폴더블 구성 유출) — 보도 2곳 이상 충족 · Gizmochina 05/18 단종설 원문은 403으로 못 읽어 sources에서 뺌 · 플립7·플립8 일정·출고가는 사이트 가격 글 확인값 · 사전예약 조건은 preorder-history.md 폴더블8 줄 · 공동구매 금액은 deals.yml 2026-12-21 플립8 3줄)
+실제 변경내용: content/posts/2026-12-23-galaxy-z-flip9-release-date.md 추가(upcoming: true, prices 없음, 본문 내부 링크 9) · keywords.csv 플립9 done·url·note · sheet-pending.csv 1줄 · indexnow-pending.txt 1줄
+사실 처리: 유출 카메라 화소·생산 계획 수량(230만 대)·모델 번호·가격 추정 미기재 · 위키트리 10/16('2027 클램셸은 플립8')은 다른 보도와 어긋나 쓰지 않음 · 폴더블8 사전예약 조합별 가격표는 자료에 없어 표에서 뺌 · 출시일 계산(7월 말~8월 초)은 '지난 일정 이어 붙인 계산, 발표 아님'으로 표시
+검증 결과: PC 프로그램 실행 — 빌드·검사는 run.ps1 · 눈 검사: 머리말 YAML(S27 울트라 upcoming 글 형식 그대로), slug 중복 없음, 내부 링크 대상(galaxy-z-flip8-price-spec·galaxy-z-flip7-price-spec·galaxy-release-date-guide·galaxy-z-flip8-vs-galaxy-z-flip7·galaxy-z-fold8-vs-galaxy-z-flip8·galaxy-z-flip8-vs-galaxy-s26·phone-penalty-check-guide·galaxy-buy-cheap-guide·phone-seongji-price-guide) 모두 content/posts에 있음, 표 열 수 확인 · slug가 site.yml alert_links에 있음(폴더블9 시리즈 모델 페이지) → 알림 사이트 링크 요청 불필요
+적용한 시험: 출시 예정 글 규칙(11/30), 성지 키워드 규칙(FAQ 1개·조건별 표 1행, 인증 시세표 안내, 링크는 T9 처치 글 phone-seongji-price-guide), T9 시험 중 규칙(대조 성지 3편 링크 0), T11 시험 중 규칙(표본 phone-penalty-check-guide는 새 글에서 링크만 — 허용 범위, 수정 없음), 제목 기본 형식(T6 판정)
+남은 항목: upcoming todo 2(폴드9·아이폰19) · longtail todo 사용 가능 2 · head todo 사용 가능 3 · IndexNow 대기 3(저녁 점검 몫)
+다음 조치: 12/24 08:41 longtail S24 FE vs S25 FE · 13:41 퀀텀7 vs A37 · 다음 수요일(12/30) upcoming 폴드9(플립9와 같은 보도 묶음이라 폴드9만의 보도 2곳 확인 후)
