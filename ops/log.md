@@ -1439,3 +1439,4 @@ lane: longtail
 적용한 시험: 제목 기본 형식(T6 12/07 판정), 성지 키워드 규칙(12/02 — 소제목 '성지에서 S26 FE·아이폰17e 견적 받을 때 맞출 칸'·FAQ 1개, 인증 시세표 안내, 링크는 T9 처치 글 phone-seongji-guide·phone-seongji-price-guide), T9 시험 중 규칙(대조 성지 3편 링크 0), T11 시험 중 규칙(표본 10편 수정·링크 없음), T10 표본 외
 남은 항목: longtail todo 5(사용 가능 2 — S24 FE vs S25 FE·퀀텀7 vs A37(새 보충); A57·아이폰16e·퀀텀5 vs A37 보류) · head todo 5(사용 가능 3) · upcoming 3 · IndexNow 대기 2(저녁 점검 몫)
 다음 조치: 19:41 upcoming(수요일 — 폴드9·플립9 출시일 p2 중 보도 2곳 이상인 것) · 12/24 08:41 longtail S24 FE vs S25 FE · 13:41 퀀텀7 vs A37(발행 전 퀀텀7 SKT 판매 재확인) · longtail 사용 가능 2개라 다음 실행이 보충
+시트 기록: 「가격노트 노출점검」 304행 새 글(푸시 완료 13:51, 303행 S25 FE vs S25 아래·305행 GPT 콘솔 줄 위)·2행 요약·3행 최종 반영 13:53 · 「가격노트 키워드」 대표 행 없음(longtail 보충 vs 키워드, 시트에 없음) · GPT요청 새 행 없음 · main 게시 62a8ebe
