@@ -65,10 +65,13 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;color:var
 def page(title, desc, canonical, body, jsonld=None, extra_head=""):
     v = SITE.get("verification") or {}
     vt = ""
-    if v.get("naver"):
-        vt += f'<meta name="naver-site-verification" content="{esc(v["naver"])}">\n'
-    if v.get("google"):
-        vt += f'<meta name="google-site-verification" content="{esc(v["google"])}">\n'
+    # 확인 태그는 값 하나 또는 목록(주소를 옮기면 옛 값과 새 값을 함께 둔다 — 2026-12-23)
+    for key, meta_name in (("naver", "naver-site-verification"), ("google", "google-site-verification")):
+        vals = v.get(key) or []
+        if isinstance(vals, str):
+            vals = [vals]
+        for val in vals:
+            vt += f'<meta name="{meta_name}" content="{esc(val)}">\n'
     org = {"@context": "https://schema.org", "@type": "Organization", "name": SITE["name"], "url": BASE + "/",
            "description": SITE["description"], "sameAs": [SITE["cafe_url"], "https://htglove.github.io/"]}
     blocks = [org] + (jsonld or [])

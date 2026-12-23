@@ -1420,3 +1420,8 @@ lane: longtail
 남은 항목: longtail todo 5(사용 가능 3 — 퀀텀5 vs A37·S26 FE vs 아이폰17e·S24 FE vs S25 FE(새 보충); A57·아이폰16e 보류) · head todo 5(사용 가능 3 — 에어 vs S26 플러스·샤오미 vs 아이폰18 프로맥스·폴드8 vs 아이폰18 프로맥스; 아이폰18·트라이폴드 보류) · upcoming 3 · IndexNow 대기 1(저녁 점검 몫)
 다음 조치: 13:41 longtail 퀀텀5 vs A37(S26 FE vs 아이폰17e도 가능, S24 FE vs S25 FE는 FE 연속이라 그다음) · 12/23(수) 19:41 upcoming(폴드9·플립9 출시일 p2 중 보도 2곳 이상인 것) · 12/22 19:41 PC 미발행분은 별도 보충하지 않음
 시트 기록: 「가격노트 노출점검」 303행 새 글(푸시 완료 08:46, 302행 A37 vs 17e 아래·305행 GPT 콘솔 줄 위)·2행 요약·3행 최종 반영 08:48 · 「가격노트 키워드」 대표 행 없음(longtail 보충 vs 키워드, 시트에 없음) · GPT요청 새 행 없음 · main 게시 a5afccb
+
+## 2026-12-23 12:30 구글 확인 태그 추가 (가격노트·GEO 채팅, R-055 '막힘' 처리)
+실제 변경내용: 구글 서치 콘솔이 새 주소 속성에 요구한 확인 태그 값(fpQ1L44u…dxE, GPT가 12/23 화면에서 받은 값)을 기존 값과 함께 넣음 — site.yml verification.google 을 목록 2개로, build.py 는 확인 태그를 값 하나 또는 목록으로 받게 고침. 기존 구글·네이버 태그, robots.txt Daum 줄, IndexNow 키는 그대로.
+검증 결과: build 글 152개 · check 156쪽 오류 0 · 모든 쪽 head에 구글 태그 2개·네이버 태그 1개 · CNAME 유지
+그 밖에: 깃허브 Pages 'Enforce HTTPS' 켜짐(12/23 12:20 GPT) — 옛 주소가 https://note.allthatphone.com 으로 넘어가는 것 12:21 확인
