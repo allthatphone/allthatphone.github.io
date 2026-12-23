@@ -216,7 +216,22 @@ if (-not (Test-Path (Join-Path $dist 'index.html'))) { Finish 'FAIL' 'dist\index
 if ($LASTEXITCODE -ge 8) { Finish 'FAIL' 'robocopy failed (source is pushed, site not updated)' }
 & git -C $Wt add -A
 & git -C $Wt -c user.name='Claude (company PC)' -c user.email='noreply@anthropic.com' commit -q -m ('publish ' + $Stamp + ' (company PC)')
-& git -C $Wt push origin HEAD:main
-if ($LASTEXITCODE -ne 0) { Finish 'FAIL' 'git push to main failed (source is pushed, site not updated)' }
+# 2026-12-23: main push failed once with no reason in the log -> log the git message, then fetch + rebuild the commit on the newest origin/main and retry once
+$mp = & git -C $Wt push origin HEAD:main 2>&1 | Out-String
+if ($LASTEXITCODE -ne 0) {
+    Say ('main push failed: ' + (($mp -replace '\s+', ' ').Trim()))
+    Start-Sleep -Seconds 20
+    & git -C $Wt fetch origin
+    & git -C $Wt reset --hard origin/main | Out-Null
+    & robocopy $dist $Wt /MIR /XD .git /XF .git /NFL /NDL /NJH /NJS /NP | Out-Null
+    & git -C $Wt add -A
+    & git -C $Wt -c user.name='Claude (company PC)' -c user.email='noreply@anthropic.com' commit -q -m ('publish ' + $Stamp + ' (company PC, retry)')
+    $mp = & git -C $Wt push origin HEAD:main 2>&1 | Out-String
+    if ($LASTEXITCODE -ne 0) {
+        Say ('main push retry failed: ' + (($mp -replace '\s+', ' ').Trim()))
+        Finish 'FAIL' 'git push to main failed (source is pushed, site not updated)'
+    }
+    Say 'main push ok on retry'
+}
 
 Finish 'OK' 'post published (source and main pushed)'
