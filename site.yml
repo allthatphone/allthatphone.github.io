@@ -8,7 +8,11 @@ cafe_name: 올댓폰 카페
 cafe_url: https://cafe.naver.com/cutebell
 cafe_note: 이 사이트의 공동구매 안내는 운영자와 관련된 올댓폰 카페 게시글을 기준으로 합니다.
 verification:
-  naver: "2703bce6323c7aa40a1235e0706bef356255f895"
+  naver:
+    - "2703bce6323c7aa40a1235e0706bef356255f895"   # 옛 주소 allthatphone.github.io
+    - "6db11d92db80621be3eb173fd582b341b167272b"   # 새 주소 note.allthatphone.com(2026-12-24 GPT가 화면에서 받은 값)
+  bing:
+    - "2605DBEC96303EE786F651E3A2EE57DC"   # 새 주소 Bing 웹마스터(2026-12-24 GPT가 화면에서 받은 값)
   google:
     - "AyAzCFOf589QtsLQY7zokM3lmj9fW28JrjVYQXY7bbU"   # 옛 주소 allthatphone.github.io 속성
     - "fpQ1L44uZEKFKFbxCLveI39Q8wHbplsZejISnRFvdxE"   # 새 주소 note.allthatphone.com 속성(2026-12-23 GPT가 화면에서 받은 값)

@@ -66,7 +66,7 @@ def page(title, desc, canonical, body, jsonld=None, extra_head=""):
     v = SITE.get("verification") or {}
     vt = ""
     # 확인 태그는 값 하나 또는 목록(주소를 옮기면 옛 값과 새 값을 함께 둔다 — 2026-12-23)
-    for key, meta_name in (("naver", "naver-site-verification"), ("google", "google-site-verification")):
+    for key, meta_name in (("naver", "naver-site-verification"), ("google", "google-site-verification"), ("bing", "msvalidate.01")):
         vals = v.get(key) or []
         if isinstance(vals, str):
             vals = [vals]
