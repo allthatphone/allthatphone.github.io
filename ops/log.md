@@ -1516,3 +1516,4 @@ lane: longtail
 적용한 시험: 제목 기본 형식(T6 12/07 판정), 성지 키워드 규칙(12/02 — 소제목 '성지에서 와이드9·A17 견적 받을 때'·FAQ 1개, 인증 시세표 안내, 링크는 T9 처치 글 phone-seongji-price-guide·phone-seongji-guide), T9 시험 중 규칙(대조 성지 3편 링크 0), T11 시험 중 규칙(표본 galaxy-wide-price-spec·galaxy-buddy-price-spec은 새 글에서 링크만 — 수정 없음), T10 표본 외
 남은 항목: longtail todo 6(사용 가능 2 — 버디5 vs A17·갤럭시 점프 가격(새 보충); A57·아이폰16e·퀀텀5 vs A37·S24 FE vs S25 FE 보류) · head todo 5(사용 가능 3) · upcoming 2 · IndexNow 대기 2(저녁 점검 몫)
 다음 조치: 12/25 08:41 longtail 버디5 vs A17(5G vs LTE 설명은 이 글과 문장 겹치지 않게 — 버디5는 A17 5G 기반이라 '같은 뼈대 5G판 vs LTE판' 축) · 다음 longtail 갤럭시 점프 가격 · 19:41 head는 에어 vs S26 플러스 등 사용 가능 3개 중
+시트 기록: 「가격노트 노출점검」 309행 새 글(푸시 완료 13:51, 308행 12/23 콘솔 줄 아래)·2행 요약·3행 최종 반영 13:56 · 와이드9 vs A17은 시트 대표 행 없음(longtail 보충) · GPT요청 새 행 없음 · main 게시 9a9c432c
