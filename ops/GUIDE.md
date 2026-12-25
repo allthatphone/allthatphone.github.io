@@ -76,6 +76,7 @@ title, slug(영문 소문자-하이픈), date, updated, model, brand, keyword, d
 5-2. (종료 12/14) T8 시험 중 규칙은 끝났다 — 네이버 노출 6편·T8 대조 5편으로의 본문 링크 제한 없음. 판정: 처치 1/5 vs 대조 1/5로 차이 없음(LEARNING 4절 12/14).
 5-3. T9 시험 중(12/07~12/28 — 12/21 주간에 판정을 12/28로 미뤄 연장, LEARNING 5-6): Bing에 색인된 글(콘솔 '색인됨')을 고칠 때 T9 대조 성지 글 3편(daegu-phone-seongji-guide·mapo-phone-seongji-guide·phone-seongji-jwapyo-guide)으로 본문 링크를 새로 걸지 않는다. 새 글·미색인 글에서 성지 글끼리 링크하는 것은 그대로 해도 된다.
 5-4. T10 시험 중(12/15~12/21 게시분, LEARNING 5-7): longtail 칸은 keywords.csv priority 순서 그대로 쓴다(guide 보상판매 2편·할부 1편, compare 중저가 3편). 같은 주 안에 6편이 나가도록 longtail을 head로 대체하지 않는다(사용 가능 todo가 있으면).
+1-1. 대기열 보충 때 새 모델 빠짐 확인(12/26 추가 — 10/30 출시 갤럭시 A18 LTE가 두 달 동안 사이트·키워드 자료 어디에도 없었음): longtail 보충 전에 웹검색 '갤럭시 A 국내 출시 출고가'·'보급형 스마트폰 국내 출시'로 최근 3개월 국내 출시 모델을 보고, content/posts에 그 모델 글이 없으면 priority 1 price로 넣는다(시트 검색수가 없어도). head 보충의 '12월 새 출시' 검색은 그 달만 보므로 이것으로 대신하지 않는다.
 5-5. T11 시험 중(12/21~1/4, LEARNING 5-8): 표본 10편(carrier-switch-benefits-guide·galaxy-buddy-price-spec·galaxy-wide-price-spec·iphone-price-lineup·phone-online-activation-guide·folder-phone-activation-guide·galaxy-quantum-price-spec·iphone-18-pro-vs-galaxy-s26-ultra·phone-activation-hours-guide·phone-penalty-check-guide)은 1/4까지 내용·updated를 바꾸지 않고 IndexNow 재제출도 하지 않는다. 새 글 본문에서 이 글들로 링크하는 것은 허용.
 6. 구글 시트 「조성현 실행 로드맵」(ID 1jiaHUUbeZaJF5t76Wh0kYqPFZ3DXomfHgkNuhaJbk_0) 탭 「가격노트 노출점검」 맨 아래에 새 행 추가, 2행 요약·3행 최종 반영 시각 갱신.
 
