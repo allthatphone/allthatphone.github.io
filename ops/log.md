@@ -1739,3 +1739,4 @@ lane: longtail
 적용한 시험: 제목 기본 형식(T6 12/07 판정), 성지 키워드 규칙(12/02 — 소제목 '성지에서 통신사 전용폰 견적 받을 때'·FAQ 1개, 인증 시세표 안내, 링크는 T9 처치 글 phone-seongji-price-guide), T9 시험 중 규칙(대조 성지 3편 링크 0), T11 시험 중 규칙(표본 galaxy-wide-price-spec·galaxy-buddy-price-spec·phone-penalty-check-guide는 새 글에서 링크만 — 수정 없음), T10 표본 외
 남은 항목: longtail todo 7(사용 가능 3 — A18 vs 와이드9·갤럭시 S24 색상·갤럭시 크기 비교(새 보충); A57·아이폰16e·퀀텀5 vs A37·S24 FE vs S25 FE 보류) · head todo 5(사용 가능 3) · upcoming 2 · IndexNow 대기 1(저녁 점검 몫)
 다음 조치: 13:41 longtail 갤럭시 S24 색상(아이폰 색상과 하루 띄움) · A18 vs 와이드9는 12/29 이후(보급형 compare 하루 1편) · 19:41 head 폴드8 울트라 vs S26 울트라 또는 샤오미 vs 아이폰18 프로맥스
+시트 기록: 「가격노트 노출점검」 322행 12/27 PC 글(아이폰 에어 vs Z플립8, sheet-pending에서 옮김 — sheet-pending 비움)·323행 새 글(푸시 완료 08:51, 324행 12/27 콘솔 줄 위)·2행 요약·3행 최종 반영 08:53 · 점프5 vs 와이드9 vs 버디5는 시트 대표 행 없음(12/25 longtail 보충 행) · GPT요청 새 행 없음 · main 게시 4edab94
