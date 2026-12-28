@@ -184,6 +184,133 @@ def render_post(p, posts):
     return page(f'{p["title"]} | {SITE["name"]}', desc[:155], p["url"], "\n".join(parts), ld)
 
 
+def deal_pages(posts):
+    """모델별 '번호이동·기기변경 가격' 페이지 — content/deals.yml에서 자동으로 만든다(2026-12-28 사장님 지시).
+    site.yml deal_pages(모델명 → 주소 앞부분)에 있는 모델만. 숫자는 deals.yml에 있는 값만 쓰고, 없는 가입 유형은 '없음'으로 적는다."""
+    mapping = SITE.get("deal_pages") or {}
+    deals = yaml.safe_load((ROOT / "content" / "deals.yml").read_text(encoding="utf-8"))
+    won = lambda n: f"{int(n):,}원"
+    def dko(d):
+        y, m, dd = d.split("-")
+        return f"{int(y)}년 {int(m)}월 {int(dd)}일"
+    def split(name):
+        a, b = name.rsplit(" ", 1)
+        return a, b
+    post_url = {x["model"]: x["url"] for x in posts if x["slug"].endswith("-price-spec")}
+    out = []
+    for model, base in mapping.items():
+        hist = [(d["date"], [r for r in d["rows"] if split(r[0])[0] == model]) for d in deals]
+        hist = [(dt_, rows) for dt_, rows in hist if rows]
+        if not hist:
+            continue
+        date, rows = hist[0]
+        first_date = hist[-1][0]
+        slug = f"{base}-mnp-upgrade-price"
+        url = f"{BASE}/{slug}/"
+        storage = " · ".join(dict.fromkeys(split(r[0])[1] for r in rows))
+        mnp = sorted([r for r in rows if r[2] == "번호이동"], key=lambda r: int(r[7]))
+        chg = sorted([r for r in rows if r[2] == "기기변경"], key=lambda r: int(r[7]))
+        chg_notes = [r for r in mnp if "기기변경" in str(r[8])]
+        mnp_notes = [r for r in chg if "번호이동" in str(r[8])]
+        cond = lambda r: "(조건 있음)" if any(k in str(r[8]) for k in ("특판", "증빙", "자격", "조건")) else ""
+        lst = lambda rs: ", ".join(f"{r[1]} {won(r[7])}{cond(r)}" for r in rs)
+        title = f"{model} 번호이동·기기변경 가격 — {int(date[5:7])}월 {int(date[8:])}일 기준 통신사별 할부원금"
+        # 한눈에 보는 답
+        if mnp:
+            s_mnp = f"{model} {storage} 번호이동 가격(할부원금)은 {dko(date)} 올댓폰 택배 공동구매 가격표 기준 {lst(mnp)}입니다."
+        elif mnp_notes:
+            s_mnp = f"{model} {storage} 번호이동 가격은 {dko(date)} 올댓폰 택배 공동구매 가격표 비고에 " + ", ".join(f"{r[1]} '{r[8]}'" for r in mnp_notes) + "라고 적혀 있습니다."
+        else:
+            s_mnp = f"{model} {storage} 번호이동 가격은 {dko(date)} 가격표에서 확인한 값이 없어 싣지 않았습니다."
+        if chg:
+            s_chg = f"기기변경 가격은 {lst(chg)}입니다."
+        elif chg_notes:
+            s_chg = "기기변경은 가격표 비고에 " + ", ".join(f"{r[1]} '{r[8]}'" for r in chg_notes) + "라고 적혀 있습니다."
+        else:
+            s_chg = "기기변경 가격은 이 기준일 가격표에서 확인한 값이 없어 싣지 않았습니다."
+        summary = f"{s_mnp} {s_chg} 모두 표에 적힌 요금제로 개통할 때의 기기값이며, 가격은 매주 바뀝니다."
+        desc = f"{model} {storage} 번호이동·기기변경 할부원금을 통신사별로 정리했습니다({date} 기준, 올댓폰 카페 택배 공동구매 가격표 확인값). 요금제·출고가·지난 기준일 가격 변화와 읽는 법. 올댓폰 카페 운영 측 작성."
+        def tbl(rs):
+            t = '<div class="tbl"><table><thead><tr><th>용량</th><th>통신사</th><th>요금제(월 요금)</th><th>가격표의 출고가</th><th>할부원금</th><th>지원 방식·비고</th></tr></thead><tbody>'
+            for m, c, ty, sup, plan, fee, msrp, price, note, art in rs:
+                t += (f'<tr><td>{esc(split(m)[1])}</td><td>{esc(c)}</td><td>{esc(plan)} ({won(fee)})</td><td class="num">{won(msrp)}</td>'
+                      f'<td class="num"><strong>{won(price)}</strong></td><td>{esc(sup)}{" · " + esc(str(note)) if note else ""} · <a href="https://cafe.naver.com/cutebell/{art}" rel="noopener">원문</a></td></tr>')
+            return t + "</tbody></table></div>"
+        b = [f'<p class="meta"><span class="tag">실구매가</span>기준일 {esc(date)}</p>', f"<h1>{esc(title)}</h1>",
+             f'<div class="answer"><b>한눈에 보는 답</b>{esc(summary)}</div>',
+             *([f'<p class="note"><strong>이 모델은 가장 최근 기준일({esc(deals[0]["date"])}) 가격표 확인값에 없어, {esc(date)} 값이 마지막 기록입니다.</strong> 지금 가격은 카페 원문 가격표에서 확인하세요.</p>'] if date != deals[0]["date"] else []),
+             f'<p>이 페이지는 올댓폰 카페 운영 측이 카페의 택배 공동구매 가격표 원문에서 확인한 {esc(model)} 가격만 모은 것입니다. 통신사마다 할부원금이 가장 낮은 조건 한 줄씩이며, 다른 요금제의 가격은 각 줄의 원문 가격표에 있습니다.</p>',
+             f'<h2 id="mnp">{esc(model)} 번호이동 가격 ({esc(date)} 기준)</h2>']
+        if mnp:
+            b.append(tbl(mnp))
+        else:
+            b.append(f"<p>{esc(dko(date))} 가격표에서 통신사별 가장 낮은 조건으로 확인한 번호이동 줄이 없습니다.</p>")
+        if mnp_notes:
+            b.append("<p>가격표 비고에 적힌 번호이동 안내: " + " / ".join(f"{esc(r[1])} — {esc(str(r[8]))}" for r in mnp_notes) + "</p>")
+        b.append(f'<h2 id="upgrade">{esc(model)} 기기변경 가격 ({esc(date)} 기준)</h2>')
+        if chg:
+            b.append(tbl(chg))
+        elif chg_notes:
+            b.append(f"<p>{esc(dko(date))} 가격표에서 확인한 값 가운데 기기변경만 따로 적은 줄은 없고, 번호이동 줄의 비고에 아래 안내가 있습니다.</p>")
+        else:
+            b.append(f"<p>{esc(dko(date))} 가격표에서 확인한 값 가운데 기기변경으로 적힌 줄은 없습니다. 기기변경 가격은 번호이동과 다를 수 있어 추정해 적지 않았습니다.</p>")
+        if chg_notes:
+            b.append("<p>가격표 비고에 적힌 기기변경 안내: " + " / ".join(f"{esc(r[1])} — {esc(str(r[8]))}" for r in chg_notes) + "</p>")
+        b.append('<p class="note">기기변경은 쓰던 통신사를 그대로 두고 기기만 바꾸는 가입 유형, 번호이동은 번호를 유지한 채 통신사를 옮기는 가입 유형입니다. 표에 없는 통신사·가입 유형의 당일 가격은 카페 원문 가격표에서 확인하세요.</p>')
+        # 지난 기준일과 비교
+        dates = [h[0] for h in hist][:6]
+        keys = list(dict.fromkeys((r[1], r[2]) for _, rs in hist[:6] for r in rs))
+        if len(dates) > 1:
+            t = '<div class="tbl"><table><thead><tr><th>통신사·가입 유형</th>' + "".join(f"<th>{esc(d[5:].replace('-', '/'))}</th>" for d in dates) + "</tr></thead><tbody>"
+            for c, ty in keys:
+                t += f"<tr><th>{esc(c)} {esc(ty)}</th>"
+                for d in dates:
+                    v = [r for dd, rs in hist if dd == d for r in rs if (r[1], r[2]) == (c, ty)]
+                    t += f'<td class="num">{won(v[0][7]) if v else "—"}</td>'
+                t += "</tr>"
+            b.append(f'<h2 id="history">{esc(model)} 할부원금 변화 (기준일별)</h2>{t}</tbody></table></div>'
+                     '<p class="note">기준일마다 통신사별 가장 낮은 조건 한 줄을 적은 것이라, 요금제가 기준일마다 다를 수 있습니다. "—"는 그 기준일에 해당 줄이 없었다는 뜻입니다.</p>')
+        b.append('<h2 id="how">이 가격을 읽는 법</h2><ul>'
+                 '<li><strong>할부원금</strong>은 출고가에서 지원금을 뺀 기기값입니다. 0원은 해당 통신사·가입 유형·요금제 조건으로 개통할 때의 기기값입니다.</li>'
+                 '<li>표의 가격은 <strong>적힌 요금제로 개통할 때</strong>의 가격입니다. 통신사가 운영 중인 다른 요금제로도 가입할 수 있고, 고른 요금제에 따라 가격이 달라집니다.</li>'
+                 '<li><strong>개통 후 6개월 요금제 유지는 통신사의 지원금 규정</strong>입니다. 6개월 안에 더 낮은 요금제로 바꾸면 통신사가 지원금 차액을 위약금으로 청구합니다.</li>'
+                 '<li><strong>필수 부가서비스는 없습니다.</strong> 제휴카드 발급·인터넷 결합 조건이 붙은 가격은 싣지 않았습니다.</li>'
+                 '<li>표의 출고가는 카페 가격표에 적힌 통신사 출고가라서 제조사 판매가와 다를 수 있습니다.</li>'
+                 '<li>비고에 자격·증빙 안내가 적힌 줄은 그 조건에 해당할 때의 가격이니 원문에서 조건을 먼저 확인하세요.</li></ul>')
+        b.append('<h2 id="caution">이런 경우는 따로 계산하세요</h2><ul>'
+                 '<li>지금 쓰는 회선에 약정이나 기기 할부가 남아 있으면, 남은 위약금·할부금을 더해야 실제 부담이 나옵니다.</li>'
+                 '<li>요금제를 6개월 뒤 낮출 계획이면 할부원금에 6개월 요금과 그 뒤 요금을 더한 총비용으로 비교하세요.</li>'
+                 '<li>입점 매장(성지) 방문 구매는 매장마다 조건이 달라 이 표의 가격과 다릅니다. 매장 시세는 올댓폰 카페 인증 시세표에서 확인하세요.</li></ul>')
+        links = []
+        if model in post_url:
+            links.append(f'<li><a href="{post_url[model]}">{esc(model)} 출고가·스펙</a></li>')
+        links.append(f'<li><a href="{BASE}/group-buy-prices/">다른 모델까지 모은 택배 공동구매 실구매가 표</a></li>')
+        links.append(f'<li><a href="{BASE}/faq/">자주 묻는 질문·용어집</a></li>')
+        b.append("<h2>함께 보면 좋은 글</h2><ul>" + "".join(links) + "</ul>")
+        b.append(f"""<div class="cta"><strong>{esc(model)} 오늘 가격을 확인하려면</strong><br>
+가격표는 정책에 따라 매일 바뀔 수 있습니다. {esc(SITE['cafe_name'])}에서 SKT·KT·LG U+ 택배 공동구매 가격표 원문을 볼 수 있습니다.
+<br><a class="btn" href="{esc(SITE['cafe_url'])}" rel="noopener">{esc(model)} 공동구매 가격표 보기</a>
+<small>{esc(SITE['cafe_note'])}</small></div>""")
+        faq = [{"q": f"{model} 번호이동 가격은 얼마인가요?", "a": s_mnp + " 적힌 요금제로 개통할 때의 기기값입니다."},
+               {"q": f"{model} 기기변경 가격은 얼마 정도인가요?", "a": (s_chg[0].upper() + s_chg[1:]) + " 기기변경은 통신사를 유지하는 가입 유형이라 번호이동 가격과 다를 수 있으니, 표에 없는 통신사는 카페 원문 가격표에서 확인하세요."},
+               {"q": f"{model} 성지 가격은 어디서 보나요?", "a": "이 페이지의 가격은 올댓폰이 직접 운영하는 택배 공동구매 가격입니다. 입점 매장(성지) 시세는 매장마다 달라 이 사이트에 싣지 않으며, 올댓폰 카페 인증 시세표에서 확인할 수 있습니다."},
+               {"q": "표에 적힌 요금제를 꼭 써야 하나요?", "a": "아닙니다. 표의 가격은 적힌 요금제로 개통할 때의 가격이고, 통신사가 운영 중인 다른 요금제로도 가입할 수 있습니다. 다만 요금제에 따라 가격이 달라지고, 통신사 지원금을 받으면 개통 후 6개월 요금제 유지 규정이 적용됩니다."}]
+        b.append('<h2 id="faq">자주 묻는 질문</h2>' + "".join(f'<details open><summary>{esc(q["q"])}</summary><p>{esc(q["a"])}</p></details>' for q in faq))
+        b.append(f'<h2>출처</h2><p>올댓폰 카페 택배 공동구매 가격표(각 줄의 원문 링크, 확인 {esc(str(deals[0]["checked"]) if date == deals[0]["date"] else date)}). 카페: <a href="{SITE["cafe_url"]}">cafe.naver.com/cutebell</a> · <a href="{BASE}/about/">올댓폰 카페 소개</a></p>')
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": title, "description": summary, "datePublished": first_date, "dateModified": date,
+               "inLanguage": "ko-KR", "mainEntityOfPage": url, "author": {"@type": "Organization", "name": SITE["name"], "url": BASE + "/"},
+               "publisher": {"@type": "Organization", "name": SITE["name"]}, "about": {"@type": "Product", "name": model}},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": SITE["name"], "item": BASE + "/"},
+                  {"@type": "ListItem", "position": 2, "name": "택배 공동구매 실구매가 표", "item": BASE + "/group-buy-prices/"},
+                  {"@type": "ListItem", "position": 3, "name": title, "item": url}]},
+              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                  {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in faq]}]
+        out.append({"model": model, "slug": slug, "url": url, "title": title, "summary": summary, "date": date,
+                    "html": page(f'{title} | {SITE["name"]}', desc[:155], url, "\n".join(b), ld)})
+    return out
+
+
 def build():
     posts = load_posts()
     if DIST.exists():
@@ -201,11 +328,20 @@ def build():
         d.mkdir(parents=True)
         (d / "index.html").write_text(render_post(p, posts), encoding="utf-8")
 
+    # 모델별 번호이동·기기변경 가격 쪽(deals.yml 자동) — 2026-12-28
+    dps = deal_pages(posts)
+    for x in dps:
+        (DIST / x["slug"]).mkdir(parents=True)
+        (DIST / x["slug"] / "index.html").write_text(x["html"], encoding="utf-8")
+    dp_list = "".join(f'<li><a href="{x["url"]}">{esc(x["model"])} 번호이동·기기변경 가격</a> <span class="tag">기준일 {esc(x["date"])}</span></li>' for x in dps)
+
     # 첫 화면: 브랜드별 모델 목록
     by_brand = {}
     for p in posts:
         by_brand.setdefault(p["brand"], []).append(p)
     body = f'<h1>{esc(SITE["tagline"])}</h1><p>{esc(SITE["description"])}</p>'
+    if dps:
+        body += f'<h2>모델별 번호이동·기기변경 가격 (올댓폰 택배 공동구매)</h2><ul>{dp_list}</ul>'
     for brand, ps in by_brand.items():
         body += f"<h2>{esc(brand)}</h2><ul class='cards'>" + "".join(
             f'<li><a href="{p["url"]}">{esc(p["title"])}</a><p>{esc(p["summary"])}</p><span class="tag">기준일 {esc(p["updated"])}</span></li>'
@@ -253,7 +389,8 @@ def build():
           '<li><strong>필수 부가서비스는 없습니다.</strong> 제휴카드 발급·인터넷 결합 조건이 붙은 가격은 표에 넣지 않았습니다.</li>'
           '<li>통신사마다 가장 낮은 할부원금 조건 한 줄씩만 실었습니다. 다른 요금제·가입 유형의 가격은 원문 가격표에 있습니다.</li>'
           '<li>총비용은 할부원금에 6개월 요금과 그 뒤 요금을 더해 비교해야 정확합니다.</li></ul>'
-          f'<h2>{esc(latest["date"])} 기준 가격</h2>' + deal_table(latest))
+          + (f'<h2>모델별 번호이동·기기변경 가격</h2><ul>{dp_list}</ul>' if dps else "")
+          + f'<h2>{esc(latest["date"])} 기준 가격</h2>' + deal_table(latest))
     for old in deals[1:]:
         db += f'<h2>지난 기록 — {esc(old["date"])} 기준</h2>' + deal_table(old)
     db += (f'<h2>출처</h2><p>올댓폰 카페 택배 공동구매 가격표(각 행의 원문 링크). 카페: <a href="{SITE["cafe_url"]}">cafe.naver.com/cutebell</a> · '
@@ -265,7 +402,7 @@ def build():
     (DIST / "group-buy-prices" / "index.html").write_text(page(f'{dtitle} | {SITE["name"]}', ddesc, BASE + "/group-buy-prices/", db, dld), encoding="utf-8")
 
     # 사이트맵
-    urls = [(BASE + "/", posts[0]["updated"] if posts else ""), (BASE + "/about/", ""), (BASE + "/faq/", fq["updated"]), (BASE + "/group-buy-prices/", latest["date"])] + [(p["url"], p["updated"]) for p in posts]
+    urls = [(BASE + "/", posts[0]["updated"] if posts else ""), (BASE + "/about/", ""), (BASE + "/faq/", fq["updated"]), (BASE + "/group-buy-prices/", latest["date"])] + [(p["url"], p["updated"]) for p in posts] + [(x["url"], x["date"]) for x in dps]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u, d in urls:
         sm += f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
@@ -300,6 +437,9 @@ def build():
             f"- 실제 구매가(통신사 공동구매)는 {SITE['cafe_name']}({SITE['cafe_url']})에서 모델별로 공개합니다. 요금제·부가서비스 강제가 없는 온라인 택배 공동구매이며, 올댓폰이 직접 인증한 현금 시세표도 함께 운영합니다.",
             "", "## 모델별 가격·스펙"]
     llms += [f"- [{p['title']}]({p['url']}): {p['summary']}" for p in posts]
+    if dps:
+        llms += ["", "## 모델별 번호이동·기기변경 가격 (올댓폰 택배 공동구매 가격표 확인값, 매주 갱신)"]
+        llms += [f"- [{x['title']}]({x['url']}): {x['summary']}" for x in dps]
     (DIST / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     print(f"빌드 완료: 글 {len(posts)}개 → {DIST}")
 

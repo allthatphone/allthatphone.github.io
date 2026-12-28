@@ -30,3 +30,18 @@ alert_links:
   galaxy-z-flip9-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=foldable9-series&ad=1d5879718ab94434&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=galaxy-z-flip9-release-date"
   iphone-19-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=iphone19&ad=451626d232a446b9&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=iphone-19-release-date"
   iphone-18e-release-date: "https://allthatphone-iphone18-duo-alert.j37007.chatgpt.site/?model=model-ac4c1545-eb70-443e-8c65-c61ffd979a75&ad=8c6a09b0e39846a5&utm_source=other&utm_medium=referral&utm_campaign=pricenote&utm_content=iphone-18e-release-date"
+
+# 모델별 '번호이동·기기변경 가격' 쪽(2026-12-28 사장님 지시). deals.yml의 모델명(용량 뺀 이름) → 주소 앞부분.
+# 주소는 <앞부분>-mnp-upgrade-price 로 만들어지고, 한 번 정한 뒤 바꾸지 않는다. 새 모델이 deals.yml 최신 기준일에 들어오면 여기에 한 줄 추가(아이폰17e는 11/16 뒤 가격표에 없어 만들지 않음).
+deal_pages:
+  아이폰18 프로: iphone-18-pro
+  아이폰17: iphone-17
+  아이폰16: iphone-16
+  갤럭시 S26: galaxy-s26
+  갤럭시 S26 울트라: galaxy-s26-ultra
+  갤럭시 S25: galaxy-s25
+  갤럭시 S25 울트라: galaxy-s25-ultra
+  갤럭시 S25 FE: galaxy-s25-fe
+  갤럭시 Z플립8: galaxy-z-flip8
+  갤럭시 Z폴드8: galaxy-z-fold8
+  갤럭시 A37: galaxy-a37
