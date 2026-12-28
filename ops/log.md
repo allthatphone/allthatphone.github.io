@@ -1813,3 +1813,17 @@ site.yml deal_pages 25줄 추가 → 번호이동·기기변경 가격 페이지
 - 관찰만(LEARNING 1절): 제품 스니펫 경고 — Article about=Product. 주간 분석 몫.
 - 기록: rank-log 20줄 · LEARNING 4절 1줄·6절 12/28 줄 결과 칸 · 시트 「가격노트 노출점검」 F·I·J·K열, 2·3행 · 가격 페이지 36·통신사별 72는 시트 행 없이 329행 묶음으로 봄.
 - 재발 방지: 해당 없음(고친 문제 없음).
+
+## 2026-12-28 19:52 (PC 프로그램 자동 발행)
+업무명: 자동 발행 1편 / 대상 모델: 갤럭시 Z폴드8 울트라 vs 갤럭시 S26 울트라(compare, head_keyword '갤럭시 Z폴드8 울트라 vs S26 울트라', vs 검색수 미확인 · 대표 모델 갤럭시S26울트라 89,700·폴드8울트라 21,420) — 가격 표 4행, 같은 예산 3행, 겹치는 것 7행, 화면 넓이 3행, S26 울트라에만 있는 것 7행, 할부 3행, 공동구매 6행, 상황별 3행, 성지 견적 6행, 옆 선택지 5행, 조건별 결론 8행, FAQ 8
+lane: head
+선택 사유: 19:52 월요일 → head. head todo 5 중 사용 가능 2(폴드8 울트라 vs S26 울트라·플립8 vs 아이폰18 프로, 모두 p3; 아이폰18·트라이폴드·샤오미 vs 18 프로맥스 보류). 플립8 vs 아이폰18 프로는 직전 head(12/27 에어 vs 플립8)와 플립8이 겹쳐 피함 — 12/27 다음 조치 지정 행. 두 모델 모두 카페 판매 목록(deals.yml 12/28)에 있음(GUIDE 1-2)
+기준 자료시각: 2026-12-28 19:55~20:10 KST(웹검색 '갤럭시 Z폴드8 울트라 출고가 257만 7300원' — 뉴스룸·아이뉴스24·뉴스1 256GB 257만 7,300·512GB 283만 300·1TB 345만 1,800원 일치 / '갤럭시 S26 울트라 출고가 194만 7000원 인상' — SBS Biz·인사이트·아이뉴스24 10/1 인상 후 194만 7,000·220만·282만 1,500원, 12월 변경 보도 없음 / '스마트폰 국내 출시 출고가 2026년 12월 신제품' — 12월 새 국내 출시·인하 보도 없음 / 사양은 사이트 폴드8 울트라 vs 폴드8·폴드8 울트라 가격·S26 플러스 vs S26 울트라·폴드8 vs S26 울트라 글 확인값 / 공동구매 content/deals.yml 12/28(10:08 확인) 두 모델 256GB 6줄씩)
+실제 변경내용: content/posts/2026-12-28-galaxy-z-fold8-ultra-vs-galaxy-s26-ultra.md 추가(본문 표 11·FAQ 8·본문 내부 링크 13곳 — 가격 페이지 2 포함) · keywords.csv 폴드8 울트라 vs S26 울트라 done·url·note, head 보충 1행(아이폰17 프로맥스 가격 p2) · sheet-pending.csv 1줄 · indexnow-pending.txt 1줄
+사실 처리: 폴드8 울트라 S펜 지원·무선 충전 W·엿보기 방지는 확인한 발표 자료에 표기가 없어 '표기 없음'으로만(없다고 단정 안 함) · S26 울트라 가로·세로 길이 미확인이라 화면 길이는 대각선·해상도 계산값만 · 공동구매 LG U+ 줄은 소득활동 특판 조건, S26 울트라 줄 가격표 출고가 표기 차이(SKT 194만 7,000원·KT/LG U+ 179만 7,400원) 같이 적음 · LG U+ 기기변경은 요금제가 달라(125 vs 115) 차이 계산 안 함 · '최저가·가장 싼' 0
+계산: 출고가 차이 세 용량 630,300(256GB 기준 32.4%) · 폴드U 256 vs 울트라 512 377,300 · vs 울트라 1TB 244,200 · 폴드U 512 vs 울트라 1TB 8,800 · 화면 넓이 8.0형 15.1×13.6≈205㎠ · 커버 6.5형 15.2×6.5≈99㎠ · 6.9형 15.9×7.3≈117㎠(1.76배·84%) · 5.9% 24개월 114,111 vs 86,205(27,906) · 36개월 78,290 vs 59,143(19,147) · 공동구매 차이 SKT 번호이동 910,300·기변 840,300·KT 번호이동 959,900·기변 999,900·LG U+ 번호이동 619,900
+대기열 보충: head 사용 가능 todo가 1개로 줄어 1행 추가 — 아이폰17 프로맥스 가격(p2, price): 카페 판매 목록에 있는데 사이트에 17 프로맥스 글이 하나도 없음(GUIDE 1-2·1-1 취지). 웹검색에 12월 새 출시·인하 보도 없음
+검증 결과: PC 프로그램 실행 — 빌드·검사는 run.ps1 · 눈 검사: 머리말 YAML 항목(12/14 폴드8 vs S26 울트라 compare 본뜸, 콜론·쉼표 든 값은 따옴표), slug 중복 없음, 본문 내부 링크 대상 모두 content/posts 또는 site.yml deal_pages에 있음(galaxy-z-fold8-ultra-price-spec·galaxy-s26-ultra-price-spec·galaxy-z-fold8-ultra-vs-galaxy-z-fold8·phone-installment-guide·galaxy-s26-ultra-mnp-upgrade-price·galaxy-z-fold8-ultra-mnp-upgrade-price·phone-seongji-price-guide·galaxy-z-fold8-vs-galaxy-s26-ultra·iphone-18-pro-max-vs-galaxy-s26-ultra·galaxy-z-fold8-ultra-vs-iphone-duo·galaxy-s26-plus-vs-galaxy-s26-ultra·galaxy-s27-ultra-release-date), 표 열 수 맞춤
+적용한 시험: 제목 기본 형식(T6 12/07 판정), 성지 키워드 규칙(12/02 — 소제목 '성지에서 폴드8 울트라·S26 울트라 견적 받을 때'·FAQ 1개, 인증 시세표 안내), T11 시험 중 규칙(표본 수정 없음), T12 시험 중 규칙(표본 수정 없음 — 대조 글 galaxy-z-fold8-ultra-vs-galaxy-z-fold8·galaxy-z-fold8-vs-galaxy-s26-ultra·phone-seongji-price-guide로 링크만, 허용), T10 해당 없음(head)
+남은 항목: head todo 5(사용 가능 2 — 플립8 vs 아이폰18 프로·아이폰17 프로맥스 가격(새 보충); 아이폰18·트라이폴드·샤오미 vs 18 프로맥스 보류) · longtail todo 9(사용 가능 5 — A18 vs 와이드9·갤럭시 크기 비교·S25 FE 가격·갤럭시 색상·아이폰16 프로 색상) · upcoming 2 · IndexNow 대기 99(저녁 점검 몫)
+다음 조치: 12/29 08:41 longtail S25 FE 가격(p1) · 12/29 19:41 head 아이폰17 프로맥스 가격(p2, 발행 전 애플 판매 여부 확인) 또는 플립8 vs 아이폰18 프로
