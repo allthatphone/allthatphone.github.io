@@ -624,3 +624,11 @@ checked_at,engine,keyword,url,result,rank,note
 2026-12-28 19:55,gsc,(콘솔),(사이트),색인3,,GPT R-063 12/28 12:40(옛 주소 속성) · 보고서 색인3·미색인11 · 색인3은 11/23부터 35일째 그대로 · 7일(12/20~12/26) 노출6·클릭0 · 28일 노출21·클릭0(R-064) · 출처 GPT
 2026-12-28 19:55,naver,(콘솔),(사이트),진단 정보 없음,,GPT R-063 12/28 · 새 주소 사이트 진단 정보 없음(색인 수 미확인 — 0 아님)·수집 현황 12/28 완료2·제한0 · site:note.allthatphone.com 결과 없음 · 옛 주소 진단 색인0(12/26) · 로그인 상태 참고값 · 출처 GPT
 2026-12-28 19:55,bing,(콘솔),(사이트),새 주소 색인7,,"GPT R-063 12/28 · 새 주소 Site Explorer Indexed7·Excluded1 · 글별 URL Inspection 89건 확인 — 색인15·발견미수집74(요청 과다 안내로 중지, 5건 미확인) · 옛 주소 Indexed71 · 새 주소 사이트맵 Success·발견168·백링크 No data(R-064) · T12 처치 14주소 Indexing requested(R-066) · 출처 GPT"
+2026-12-29 19:50,websearch,site:note.allthatphone.com,(사이트),미색인,,웹검색 기준 · 일일 점검 · 새 주소 D+7 · site: 결과에 이 사이트 0건 — 12/22부터 7일째 그대로 · 콘솔 값은 GPT 20:30 회차 전이라 오늘 값 없음(12/28 12:40 새 속성 URL검사 색인 6이 마지막)
+2026-12-29 19:50,websearch,site:allthatphone.github.io,(사이트),미색인,,웹검색 기준 · 일일 점검 · 옛 주소 · site: 결과에 이 사이트 0건(11/03부터 그대로)
+2026-12-29 19:50,websearch,갤럭시 S25 FE 가격,https://note.allthatphone.com/galaxy-s25-fe-price-spec/,미노출,,웹검색 기준 · head_keyword+가격 · D+0 · 새 주소·옛 주소 모두 없음 · 상위 삼성닷컴 국내 6·삼성 해외 2·다나와·wikidocs·aol
+2026-12-29 19:50,websearch,갤럭시 색상,https://note.allthatphone.com/galaxy-color-guide/,미노출,,웹검색 기준 · head_keyword · D+0 · 새 주소·옛 주소 모두 없음 · 상위 삼성 커뮤니티 2·삼성전자서비스 2·wikitree·모요 2·damoang·meeco 2
+2026-12-29 19:50,websearch,갤럭시 Z폴드8 울트라 vs S26 울트라,https://note.allthatphone.com/galaxy-z-fold8-ultra-vs-galaxy-s26-ultra/,미노출,,웹검색 기준 · head_keyword · D+1 · 새 주소·옛 주소 모두 없음 · 상위 engadget·삼성 해외·gsmarena·quasarzone·phonearena 4·tomsguide 2·nanoreview·wikitree·vodafone·slashgear·beebom·kimovil
+2026-12-29 19:50,websearch,갤럭시 Z플립8 가격 출고가,https://note.allthatphone.com/galaxy-z-flip8-price-spec/,미노출,,웹검색 기준 · 모델명 가격(순번) · D+57 · 새 주소·옛 주소 모두 없음 · 상위 daum 2·inews24 2·삼성 뉴스룸 3·wikitree 3·SBS Biz·wikidocs·mt·pickle.plus 2
+2026-12-29 19:50,websearch-ai,지금 판매 중인 갤럭시 모델별 색상은 무엇이고 삼성닷컴 전용 색상은 어떤 것이 있나?,https://note.allthatphone.com/galaxy-color-guide/,미인용,,웹검색 기준 AI 인용 점검(그날 최신 글) · D+0 · 상위 삼성 커뮤니티 3·모요 4·삼성 뉴스룸 2
+2026-12-29 19:50,websearch-ai,갤럭시 Z플립8 256GB 국내 출고가 얼마? 용량별 가격,https://note.allthatphone.com/galaxy-z-flip8-price-spec/,미인용,,웹검색 기준 AI 인용 점검(순번) · D+57 · 상위 daum 4·wikitree 2·pickle.plus·inews24 2·SBS Biz·삼성 뉴스룸·wikidocs·mt·다나와
