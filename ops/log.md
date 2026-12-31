@@ -1972,3 +1972,4 @@ lane: longtail
 실제 변경내용: content/deals.yml 모든 기준일의 '갤럭시 A37 256GB' 14줄 → '갤럭시 A37 128GB'(금액 그대로) + 맨 위 주석 · galaxy-budget-unlocked-guide 본문 'A37 용량은 원문 확인' 문장을 '128GB 기준(가격표 256GB 표기는 오기)'로 수정 → A37 번호이동·기기변경 가격 페이지(전체·SKT·KT)도 128GB로 바뀜
 검증 결과: build 175편·check 287페이지 오류 0 · robots.txt·확인 태그·IndexNow 키·CNAME 변경 없음
 남은 항목: 서울 성지 시세 글(seoul-phone-seongji-price-guide) 표 2줄에 'A37 256GB'가 남음 — T12 표본(1/11까지 수정 금지)이라 1/11 뒤 고침 · GPT가 다음 가격표를 시트에 넣을 때도 A37을 128GB로 적도록 deals.yml 주석에 남김(재발 방지: content/deals.yml 맨 위 주석)
+- 12/31 12:21 사장님 "추가해" → 「가격노트 GPT요청」 81행 R-075(매주 월 가격표 입력 때 A37 줄을 128GB로 적기, 비고에 '원문 256GB 표기 → 128GB' 덧붙임, 다른 칸·다른 모델은 원문 그대로) 추가, 상태 '대기'. 확인: 1/4(월) 이후 시트 「GEO 실구매가(GPT입력)」 A37 줄이 128GB인지, deals.yml 반영 때도 128GB 유지(content/deals.yml 맨 위 주석)
