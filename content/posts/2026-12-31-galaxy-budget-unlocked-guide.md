@@ -120,7 +120,7 @@ A18 LTE 삼성닷컴 페이지의 무이자 개월은 이번에 확인하지 못
 | A37 | SKT 기기변경 | 베스트109(10만 9,000원) | 28만 8,400원 | −31만원 |
 | A37 | KT 번호이동·기기변경 | 초이스110(11만원) | 16만 7,400원 | −43만 1,000원 |
 
-A37 줄은 가격표에 '256GB'로 적혀 있지만 삼성이 발표한 국내 구성은 6GB+128GB 한 가지라, 용량 표기는 카페 원문 글에서 확인하세요. 키즈 요금제 줄은 가입 연령 조건이 있습니다. 통신사별 전체 줄과 지난 기준일 변화는 [갤럭시 A17 LTE 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a17-mnp-upgrade-price/)·[갤럭시 A18 LTE 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a18-mnp-upgrade-price/)·[갤럭시 A37 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a37-mnp-upgrade-price/) 페이지에 있습니다.
+A37은 국내에 6GB+128GB 한 가지만 나와 있어, 위 A37 줄도 모두 128GB 기준입니다(가격표 원문의 '256GB' 표기는 오기로 확인). 키즈 요금제 줄은 가입 연령 조건이 있습니다. 통신사별 전체 줄과 지난 기준일 변화는 [갤럭시 A17 LTE 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a17-mnp-upgrade-price/)·[갤럭시 A18 LTE 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a18-mnp-upgrade-price/)·[갤럭시 A37 번호이동·기기변경 가격](https://note.allthatphone.com/galaxy-a37-mnp-upgrade-price/) 페이지에 있습니다.
 
 ## 몇 개월이면 같아지나 — 월 요금 차이 한도표
 
